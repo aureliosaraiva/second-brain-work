@@ -1,0 +1,1909 @@
+---
+title: Índice de reuniões — Gemini (Google Meet)
+updated: 2026-12-12
+source: gemini-meet-notes
+---
+
+# Reuniões gravadas pelo Gemini
+
+1822 reuniões · 1196 com transcrição literal · 6.107.666 palavras
+
+Só metadado e ponteiro. O conteúdo vive em `_normalized/reunioes/gemini/`
+e o original em `_raw/reunioes/`.
+
+## 2026-12
+
+- — **2026-12-01** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-12-01_alinhamento-novo-ae-prodtech-e-design/gemini-YunpuZSA.md`
+- — **2026-12-01** · Alinhamento Semanal → `_raw/reunioes/2026-12-01_alinhamento-semanal/gemini-gN5QN0_4.md`
+- 🎙 **2026-12-01** · Comitê Engineering Leadership → `_raw/reunioes/2026-12-01_comite-engineering-leadership/gemini-XNDcD6Vw.md`
+- 🎙 **2026-12-01** · Guilherme / Aurelio → `_raw/reunioes/2026-12-01_guilherme-aurelio/gemini-TVLEOAAs.md`
+- 🎙 **2026-12-01** · KTLO Agent Platform → `_raw/reunioes/2026-12-01_ktlo-agent-platform/gemini-VOAz3MtQ.md`
+- — **2026-12-01** · Novo AE - crédito e risco → `_raw/reunioes/2026-12-01_novo-ae-credito-e-risco/gemini-zgFJRyYQ.md`
+- — **2026-12-01** · [CJ Tools] Refinamento → `_raw/reunioes/2026-12-01_cj-tools-refinamento/gemini-B3xPxTDg.md`
+- 🎙 **2026-12-01** · [Orchestration] Daily → `_raw/reunioes/2026-12-01_orchestration-daily/gemini-fdSpZVfM.md`
+- 🎙 **2026-12-02** · 1:1 — Aurelio Saraiva → `_raw/reunioes/2026-12-02_1-1-aurelio-saraiva/gemini-v03P8IQg.md`
+- 🎙 **2026-12-02** · <AF-SD> Planning → `_raw/reunioes/2026-12-02_af-sd-planning/gemini-eYSUxVkc.md`
+- 🎙 **2026-12-02** · Alinhamento do Fluxo de comprovação de vínculo → `_raw/reunioes/2026-12-02_alinhamento-do-fluxo-de-comprovacao-de-vinculo/gemini-0Hqi-RpY.md`
+- 🎙 **2026-12-02** · Check point Modernização → `_raw/reunioes/2026-12-02_check-point-modernizacao/gemini-WYrn_LFY.md`
+- 🎙 **2026-12-02** · Creditas Agentic Harness: o harness no dia a dia de desenvolvimento → `_raw/reunioes/2026-12-02_creditas-agentic-harness-o-harness-no-dia-a-dia-de-desenvolv/gemini-2pjUfCcg.md`
+- 🎙 **2026-12-02** · Evolução de componentes HomeEquity → `_raw/reunioes/2026-12-02_evolucao-de-componentes-homeequity/gemini-xebFjgTs.md`
+- 🎙 **2026-12-02** · Modernização das Negociações (Collections + EnR) → `_raw/reunioes/2026-12-02_modernizacao-das-negociacoes-collections-enr/gemini-cnWn20os.md`
+- 🎙 **2026-12-02** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-12-02_semanal-creditas-kanastra/gemini-TBJJTb1s.md`
+- 🎙 **2026-12-02** · [Orchestration] Daily → `_raw/reunioes/2026-12-02_orchestration-daily/gemini-VchEJQkE.md`
+- — **2026-12-02** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-12-02_orchestration-refinamento-tecnico/gemini-k9UUerk4.md`
+- 🎙 **2026-12-03** · Arquivos e-guardian → `_raw/reunioes/2026-12-03_arquivos-e-guardian/gemini-C22n0POE.md`
+- — **2026-12-03** · Aurelio / Eduardo → `_raw/reunioes/2026-12-03_aurelio-eduardo/gemini-YQ4ce9FM.md`
+- — **2026-12-03** · Quinzenal Estruturação e Reestruturação <> Business Platform → `_raw/reunioes/2026-12-03_quinzenal-estruturacao-e-reestruturacao-business-platform/gemini-gVEScMdg.md`
+- 🎙 **2026-12-03** · [Orchestration] Daily → `_raw/reunioes/2026-12-03_orchestration-daily/gemini-SYGygXHU.md`
+- 🎙 **2026-12-04** · <AF-SD> Planning → `_raw/reunioes/2026-12-04_af-sd-planning/gemini-jlYkPU3U.md`
+- — **2026-12-04** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-12-04_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-GH_OcrBo.md`
+- 🎙 **2026-12-04** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-12-04_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-mIPgQoDM.md`
+- 🎙 **2026-12-04** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-12-04_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-nw6EaCTI.md`
+- — **2026-12-04** · GT Estratégico Novo AE → `_raw/reunioes/2026-12-04_gt-estrategico-novo-ae/gemini-0AYXsjiI.md`
+- — **2026-12-04** · Sync Eng BUs → `_raw/reunioes/2026-12-04_sync-eng-bus/gemini-2I5NCCWg.md`
+- 🎙 **2026-12-04** · [Orchestration] Daily → `_raw/reunioes/2026-12-04_orchestration-daily/gemini-W8w_69H8.md`
+- 🎙 **2026-12-07** · <AF-SD> Planning → `_raw/reunioes/2026-12-07_af-sd-planning/gemini-69fvG_QM.md`
+- 🎙 **2026-12-07** · Consulta bureaux → `_raw/reunioes/2026-12-07_consulta-bureaux/gemini-J05yNTD0.md`
+- 🎙 **2026-12-07** · Integração AI Factory x Modernização → `_raw/reunioes/2026-12-07_integracao-ai-factory-x-modernizacao/gemini-D2eA2n5I.md`
+- 🎙 **2026-12-07** · [Orchestration] Daily → `_raw/reunioes/2026-12-07_orchestration-daily/gemini-H8WuHA5c.md`
+- — **2026-12-07** · [Orchestration] Monthly Planning → `_raw/reunioes/2026-12-07_orchestration-monthly-planning/gemini-z4nnaAw8.md`
+- 🎙 **2026-12-07** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-12-07_orchestration-refinamento-tecnico/gemini-mKY3f2vY.md`
+- — **2026-12-08** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-12-08_alinhamento-novo-ae-prodtech-e-design/gemini-IpX7l-pE.md`
+- 🎙 **2026-12-08** · Comitê Engineering Leadership → `_raw/reunioes/2026-12-08_comite-engineering-leadership/gemini-iXJ0LOSA.md`
+- 🎙 **2026-12-08** · KTLO Agent Platform → `_raw/reunioes/2026-12-08_ktlo-agent-platform/gemini-yO6V8ATA.md`
+- 🎙 **2026-12-08** · KTLO Prodtech Leadership → `_raw/reunioes/2026-12-08_ktlo-prodtech-leadership/gemini-T-KFcEtI.md`
+- 🎙 **2026-12-08** · Planejamento Squads - Q1'27 → `_raw/reunioes/2026-12-08_planejamento-squads-q1-27/gemini-0zPFzihw.md`
+- 🎙 **2026-12-08** · [Orchestration] Daily → `_raw/reunioes/2026-12-08_orchestration-daily/gemini-CxlLAB0k.md`
+- 🎙 **2026-12-08** · [Orchestration] Daily → `_raw/reunioes/2026-12-08_orchestration-daily/gemini-dK_tKEvk.md`
+- 🎙 **2026-12-09** · Check point Modernização → `_raw/reunioes/2026-12-09_check-point-modernizacao/gemini-wIhxx504.md`
+- 🎙 **2026-12-09** · Check point Modernização → `_raw/reunioes/2026-12-09_check-point-modernizacao/gemini-SQOHSpkM.md`
+- 🎙 **2026-12-09** · Creditas World Model → `_raw/reunioes/2026-12-09_creditas-world-model/gemini-pjRVe1Vw.md`
+- 🎙 **2026-12-09** · Guilherme / Aurelio → `_raw/reunioes/2026-12-09_guilherme-aurelio/gemini-6FcE-ffc.md`
+- 🎙 **2026-12-09** · KTLO Platform Data - Checkpoint → `_raw/reunioes/2026-12-09_ktlo-platform-data-checkpoint/gemini-iY6R9XvY.md`
+- 🎙 **2026-12-09** · [Orchestration] Daily → `_raw/reunioes/2026-12-09_orchestration-daily/gemini-DJFfFuOY.md`
+- 🎙 **2026-12-09** · [Orchestration] Daily → `_raw/reunioes/2026-12-09_orchestration-daily/gemini-f9ow9po8.md`
+- — **2026-12-09** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-12-09_orchestration-refinamento-tecnico/gemini-7GdBuZI4.md`
+- 🎙 **2026-12-10** · [Orchestration] Daily → `_raw/reunioes/2026-12-10_orchestration-daily/gemini-ftmFk9iA.md`
+- 🎙 **2026-12-11** · CCB mãe → `_raw/reunioes/2026-12-11_ccb-mae/gemini-5NOouc8M.md`
+- 🎙 **2026-12-11** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-12-11_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-WlmgR2KY.md`
+- 🎙 **2026-12-11** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-12-11_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-lTuqBvmA.md`
+- — **2026-12-11** · GT Estratégico Novo AE → `_raw/reunioes/2026-12-11_gt-estrategico-novo-ae/gemini-TJHU6248.md`
+- — **2026-12-11** · Sync Eng BUs → `_raw/reunioes/2026-12-11_sync-eng-bus/gemini-bAWZ1UL4.md`
+- 🎙 **2026-12-11** · [Orchestration] Daily → `_raw/reunioes/2026-12-11_orchestration-daily/gemini-ED_ilWYQ.md`
+
+## 2026-11
+
+- 🎙 **2026-11-03** · <AF-SD> Planning → `_raw/reunioes/2026-11-03_af-sd-planning/gemini-xVjaBoEU.md`
+- — **2026-11-03** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-11-03_alinhamento-novo-ae-prodtech-e-design/gemini-98PGcsxo.md`
+- — **2026-11-03** · Alinhamento Semanal → `_raw/reunioes/2026-11-03_alinhamento-semanal/gemini-PN4EWDTs.md`
+- — **2026-11-03** · Aurelio / Eduardo → `_raw/reunioes/2026-11-03_aurelio-eduardo/gemini-WpA7gpF4.md`
+- 🎙 **2026-11-03** · KTLO Agent Platform → `_raw/reunioes/2026-11-03_ktlo-agent-platform/gemini-aP_aCNuE.md`
+- 🎙 **2026-11-03** · Mapeamento Backlog 2027 → `_raw/reunioes/2026-11-03_mapeamento-backlog-2027/gemini-ZsqBWYWY.md`
+- — **2026-11-03** · Novo AE - crédito e risco → `_raw/reunioes/2026-11-03_novo-ae-credito-e-risco/gemini-ppbvWYu8.md`
+- — **2026-11-03** · [CJ Tools] Refinamento → `_raw/reunioes/2026-11-03_cj-tools-refinamento/gemini-RZN2JEjA.md`
+- 🎙 **2026-11-04** · Check point Modernização → `_raw/reunioes/2026-11-04_check-point-modernizacao/gemini-0YDoZZKY.md`
+- 🎙 **2026-11-04** · Check point Modernização → `_raw/reunioes/2026-11-04_check-point-modernizacao/gemini-luRuYt40.md`
+- 🎙 **2026-11-04** · Creditas Agentic Harness: o harness no dia a dia de desenvolvimento → `_raw/reunioes/2026-11-04_creditas-agentic-harness-o-harness-no-dia-a-dia-de-desenvolv/gemini-WFFP6wCA.md`
+- 🎙 **2026-11-04** · Meeting started → `_raw/reunioes/2026-11-04_meeting-started/gemini-qDlrf5tA.md`
+- 🎙 **2026-11-04** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-11-04_semanal-creditas-kanastra/gemini-8ztdsNqo.md`
+- 🎙 **2026-11-04** · [Discovery] Operação de chargeback (Orchestration <> Credit Card) → `_raw/reunioes/2026-11-04_discovery-operacao-de-chargeback-orchestration-credit-card/gemini-Mly_c8fI.md`
+- 🎙 **2026-11-04** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-11-04_orchestration-refinamento-tecnico/gemini-TS-qovsw.md`
+- — **2026-11-05** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-11-05_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-EMZ5XB8E.md`
+- 🎙 **2026-11-05** · Estrategia nova arqutietura HE → `_raw/reunioes/2026-11-05_estrategia-nova-arqutietura-he/gemini-d5Ro4C-k.md`
+- 🎙 **2026-11-05** · Estrategia nova arqutietura HE → `_raw/reunioes/2026-11-05_estrategia-nova-arqutietura-he/gemini-3EwrmoOY.md`
+- 🎙 **2026-11-05** · Estrutura Tech - 2027 → `_raw/reunioes/2026-11-05_estrutura-tech-2027/gemini-qqKqJxKY.md`
+- 🎙 **2026-11-05** · KTLO Agent Platform → `_raw/reunioes/2026-11-05_ktlo-agent-platform/gemini-pTUAf818.md`
+- — **2026-11-05** · Quinzenal Estruturação e Reestruturação <> Business Platform → `_raw/reunioes/2026-11-05_quinzenal-estruturacao-e-reestruturacao-business-platform/gemini-HeRRbdco.md`
+- 🎙 **2026-11-05** · [Orchestration] Daily → `_raw/reunioes/2026-11-05_orchestration-daily/gemini-KFTxjlME.md`
+- 🎙 **2026-11-06** · Aurelio / Renato → `_raw/reunioes/2026-11-06_aurelio-renato/gemini-Psa8m8Q0.md`
+- 🎙 **2026-11-06** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-11-06_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-b4NMZQqs.md`
+- 🎙 **2026-11-06** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-11-06_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-jzBbLwDQ.md`
+- — **2026-11-06** · GT Estratégico Novo AE → `_raw/reunioes/2026-11-06_gt-estrategico-novo-ae/gemini-ddughRKo.md`
+- — **2026-11-06** · Sync Eng BUs → `_raw/reunioes/2026-11-06_sync-eng-bus/gemini-UT0byd20.md`
+- 🎙 **2026-11-09** · <AF-SD> Planning → `_raw/reunioes/2026-11-09_af-sd-planning/gemini-41TKRgHY.md`
+- 🎙 **2026-11-09** · Modelo de autorização → `_raw/reunioes/2026-11-09_modelo-de-autorizacao/gemini-T6eM15kE.md`
+- 🎙 **2026-11-09** · Revisão Material - gestão de portfólio → `_raw/reunioes/2026-11-09_revisao-material-gestao-de-portfolio/gemini-HHVVcTWs.md`
+- 🎙 **2026-11-09** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-11-09_orchestration-refinamento-tecnico/gemini-GRhfOYS0.md`
+- 🎙 **2026-11-10** · KTLO Agent Platform → `_raw/reunioes/2026-11-10_ktlo-agent-platform/gemini-9wa2uEmQ.md`
+- 🎙 **2026-11-10** · KTLO Prodtech Leadership → `_raw/reunioes/2026-11-10_ktlo-prodtech-leadership/gemini-XiMCp6Wg.md`
+- 🎙 **2026-11-10** · Modernização das Negociações (Collections + EnR) → `_raw/reunioes/2026-11-10_modernizacao-das-negociacoes-collections-enr/gemini-RQsotbm4.md`
+- — **2026-11-10** · [CJ Tools] Refinamento → `_raw/reunioes/2026-11-10_cj-tools-refinamento/gemini-M0LyyqZc.md`
+- 🎙 **2026-11-11** · Check point Modernização → `_raw/reunioes/2026-11-11_check-point-modernizacao/gemini-yMQcjMy8.md`
+- 🎙 **2026-11-11** · Check point Modernização → `_raw/reunioes/2026-11-11_check-point-modernizacao/gemini-PBOltMXA.md`
+- 🎙 **2026-11-11** · Check point Modernização → `_raw/reunioes/2026-11-11_check-point-modernizacao/gemini-FyWON7ec.md`
+- 🎙 **2026-11-11** · Check point Modernização → `_raw/reunioes/2026-11-11_check-point-modernizacao/gemini-qqs3d228.md`
+- 🎙 **2026-11-11** · POC Keeper → `_raw/reunioes/2026-11-11_poc-keeper/gemini-w4NJxnwU.md`
+- 🎙 **2026-11-11** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-11-11_semanal-creditas-kanastra/gemini-xI_Szgkc.md`
+- — **2026-11-11** · Technology Leadership Sync → `_raw/reunioes/2026-11-11_technology-leadership-sync/gemini-WYn80Zsk.md`
+- — **2026-11-12** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-11-12_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-PV3XNXdM.md`
+- 🎙 **2026-11-12** · [Orchestration] Daily → `_raw/reunioes/2026-11-12_orchestration-daily/gemini-f1F_tC78.md`
+- 🎙 **2026-11-13** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-11-13_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-OoGu1ePE.md`
+- 🎙 **2026-11-13** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-11-13_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-ODzFkLH8.md`
+- — **2026-11-13** · GT Estratégico Novo AE → `_raw/reunioes/2026-11-13_gt-estrategico-novo-ae/gemini-RMnlB0iw.md`
+- — **2026-11-13** · Sync Eng BUs → `_raw/reunioes/2026-11-13_sync-eng-bus/gemini-3pAdGkT4.md`
+- 🎙 **2026-11-16** · <AF-SD> Planning → `_raw/reunioes/2026-11-16_af-sd-planning/gemini-By6Y0-WQ.md`
+- 🎙 **2026-11-16** · [Orchestration] Daily → `_raw/reunioes/2026-11-16_orchestration-daily/gemini-5mFr24B8.md`
+- 🎙 **2026-11-16** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-11-16_orchestration-refinamento-tecnico/gemini-jCuu9k4M.md`
+- — **2026-11-17** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-11-17_alinhamento-novo-ae-prodtech-e-design/gemini-pqvD8QaI.md`
+- 🎙 **2026-11-17** · Alinhamento Planejamento Q1/27 → `_raw/reunioes/2026-11-17_alinhamento-planejamento-q1-27/gemini-PiDJnYdU.md`
+- 🎙 **2026-11-17** · KTLO Agent Platform → `_raw/reunioes/2026-11-17_ktlo-agent-platform/gemini-BRwyrnzE.md`
+- — **2026-11-17** · Novo AE - crédito e risco → `_raw/reunioes/2026-11-17_novo-ae-credito-e-risco/gemini-1wY4zk7o.md`
+- 🎙 **2026-11-17** · Security HomeFin - status update → `_raw/reunioes/2026-11-17_security-homefin-status-update/gemini-ASmxuOOo.md`
+- 🎙 **2026-11-17** · Security HomeFin - status update → `_raw/reunioes/2026-11-17_security-homefin-status-update/gemini-hXLoU0NI.md`
+- — **2026-11-17** · [CJ Tools] Refinamento → `_raw/reunioes/2026-11-17_cj-tools-refinamento/gemini-ynRPzOmY.md`
+- 🎙 **2026-11-17** · [Orchestration] Daily → `_raw/reunioes/2026-11-17_orchestration-daily/gemini-MvqhAUYQ.md`
+- 🎙 **2026-11-18** · Alinhamento sobre cancelamento de contas → `_raw/reunioes/2026-11-18_alinhamento-sobre-cancelamento-de-contas/gemini-FlwSicEQ.md`
+- 🎙 **2026-11-18** · Alinhamento sobre cancelamento de contas → `_raw/reunioes/2026-11-18_alinhamento-sobre-cancelamento-de-contas/gemini-hLPHFMeg.md`
+- 🎙 **2026-11-18** · Check point Modernização → `_raw/reunioes/2026-11-18_check-point-modernizacao/gemini-JAescW4w.md`
+- 🎙 **2026-11-18** · Check point Modernização → `_raw/reunioes/2026-11-18_check-point-modernizacao/gemini-jZbJgRUk.md`
+- 🎙 **2026-11-18** · Modernização HE - Objetivos → `_raw/reunioes/2026-11-18_modernizacao-he-objetivos/gemini-DYAEmVSw.md`
+- 🎙 **2026-11-18** · Modernização das Negociações (Collections + EnR) → `_raw/reunioes/2026-11-18_modernizacao-das-negociacoes-collections-enr/gemini-ojQrkYjA.md`
+- 🎙 **2026-11-18** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-11-18_semanal-creditas-kanastra/gemini-SvHmpIyM.md`
+- 🎙 **2026-11-18** · [Orchestration] Daily → `_raw/reunioes/2026-11-18_orchestration-daily/gemini-gpW_Yq-w.md`
+- — **2026-11-18** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-11-18_orchestration-refinamento-tecnico/gemini-WCGjwzw4.md`
+- 🎙 **2026-11-19** · <Touch point> AI Factory Software Development → `_raw/reunioes/2026-11-19_touch-point-ai-factory-software-development/gemini-oBX0ZHxE.md`
+- 🎙 **2026-11-19** · BiWeekly - [Change Management] → `_raw/reunioes/2026-11-19_biweekly-change-management/gemini-tBdwS3ck.md`
+- 🎙 **2026-11-23** · Creditas <> Payflow | Tech Workshop → `_raw/reunioes/2026-11-23_creditas-payflow-tech-workshop/gemini-KVguRfWI.md`
+- 🎙 **2026-11-23** · Creditas World Model - Mx → `_raw/reunioes/2026-11-23_creditas-world-model-mx/gemini-KIHHXDLI.md`
+- 🎙 **2026-11-23** · Integração AI Factory x Modernização → `_raw/reunioes/2026-11-23_integracao-ai-factory-x-modernizacao/gemini-ruTz7Thc.md`
+- 🎙 **2026-11-23** · Nalu <> Payflow → `_raw/reunioes/2026-11-23_nalu-payflow/gemini-3gGFXhc8.md`
+- 🎙 **2026-11-23** · [Orchestration] Daily → `_raw/reunioes/2026-11-23_orchestration-daily/gemini-BtyHBZpU.md`
+- 🎙 **2026-11-23** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-11-23_orchestration-refinamento-tecnico/gemini--G5Rws3o.md`
+- — **2026-11-24** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-11-24_alinhamento-novo-ae-prodtech-e-design/gemini-a0-sXEZY.md`
+- — **2026-11-24** · Alinhamento Semanal → `_raw/reunioes/2026-11-24_alinhamento-semanal/gemini-moezWk_U.md`
+- — **2026-11-24** · Aurelio / Eduardo → `_raw/reunioes/2026-11-24_aurelio-eduardo/gemini-fVMuuz2E.md`
+- — **2026-11-24** · Comitê ProdTech Leadership → `_raw/reunioes/2026-11-24_comite-prodtech-leadership/gemini-RXl4ckmc.md`
+- — **2026-11-24** · Comitê ProdTech Leadership → `_raw/reunioes/2026-11-24_comite-prodtech-leadership/gemini-u7AUIK_U.md`
+- 🎙 **2026-11-24** · KTLO Agent Platform → `_raw/reunioes/2026-11-24_ktlo-agent-platform/gemini-FZSFtLzE.md`
+- 🎙 **2026-11-24** · Meeting started → `_raw/reunioes/2026-11-24_meeting-started/gemini-sbZmOKCI.md`
+- — **2026-11-24** · Novo AE - crédito e risco → `_raw/reunioes/2026-11-24_novo-ae-credito-e-risco/gemini-tsqDDySE.md`
+- 🎙 **2026-11-24** · [Orchestration] Daily → `_raw/reunioes/2026-11-24_orchestration-daily/gemini-dDW_ebYo.md`
+- 🎙 **2026-11-25** · 1:1 — Aurelio Saraiva → `_raw/reunioes/2026-11-25_1-1-aurelio-saraiva/gemini-jyUuUYHY.md`
+- 🎙 **2026-11-25** · Check point Modernização → `_raw/reunioes/2026-11-25_check-point-modernizacao/gemini-Zd2Hy0io.md`
+- 🎙 **2026-11-25** · Comitê FinOps - Sync → `_raw/reunioes/2026-11-25_comite-finops-sync/gemini-bK8QV3JU.md`
+- 🎙 **2026-11-25** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-11-25_semanal-creditas-kanastra/gemini-h16Q02Gk.md`
+- — **2026-11-25** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-11-25_orchestration-refinamento-tecnico/gemini-FZcV9Ngs.md`
+- — **2026-11-26** · Arquitetura: Steering Committee → `_raw/reunioes/2026-11-26_arquitetura-steering-committee/gemini-Mhb9lpkE.md`
+- 🎙 **2026-11-26** · Checkpoint - Programas de Funding → `_raw/reunioes/2026-11-26_checkpoint-programas-de-funding/gemini-Qg6GDgOw.md`
+- 🎙 **2026-11-26** · HR Tech - Leadership → `_raw/reunioes/2026-11-26_hr-tech-leadership/gemini-KHZH9--s.md`
+- 🎙 **2026-11-26** · [Orchestration] Daily → `_raw/reunioes/2026-11-26_orchestration-daily/gemini-BNAJmmN4.md`
+- 🎙 **2026-11-27** · CCB mãe → `_raw/reunioes/2026-11-27_ccb-mae/gemini-d_Quemio.md`
+- 🎙 **2026-11-27** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-11-27_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-NfNSukS4.md`
+- — **2026-11-27** · GT Estratégico Novo AE → `_raw/reunioes/2026-11-27_gt-estrategico-novo-ae/gemini-7w3d96YM.md`
+- — **2026-11-27** · Sync Eng BUs → `_raw/reunioes/2026-11-27_sync-eng-bus/gemini-Cg61CQOo.md`
+- — **2026-11-27** · Sync Eng BUs → `_raw/reunioes/2026-11-27_sync-eng-bus/gemini-3V2ubKQ8.md`
+- 🎙 **2026-11-27** · [Orchestration] Daily → `_raw/reunioes/2026-11-27_orchestration-daily/gemini-k0xWgXLo.md`
+- 🎙 **2026-11-30** · <AF-SD> Planning → `_raw/reunioes/2026-11-30_af-sd-planning/gemini-Zp5BaH-c.md`
+- 🎙 **2026-11-30** · HR Tech - Leadership → `_raw/reunioes/2026-11-30_hr-tech-leadership/gemini-pVC93mW4.md`
+- 🎙 **2026-11-30** · [Orchestration] Daily → `_raw/reunioes/2026-11-30_orchestration-daily/gemini-BCg7xdvo.md`
+- 🎙 **2026-11-30** · agente testador checkpoint → `_raw/reunioes/2026-11-30_agente-testador-checkpoint/gemini-vWKh28Ek.md`
+- 🎙 **2026-11-30** · agente testador checkpoint → `_raw/reunioes/2026-11-30_agente-testador-checkpoint/gemini-LEHCanw8.md`
+- 🎙 **2026-11-30** · eGuardian: envio do cadastro VA/VR (PF e PJ) → `_raw/reunioes/2026-11-30_eguardian-envio-do-cadastro-va-vr-pf-e-pj/gemini-nOLI2wH0.md`
+
+## 2026-10
+
+- — **2026-10-01** · Arquitetura: Steering Committee → `_raw/reunioes/2026-10-01_arquitetura-steering-committee/gemini-1kybIUkk.md`
+- — **2026-10-01** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-10-01_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-YM1-Io_4.md`
+- 🎙 **2026-10-01** · Comunicação saída da Fá → `_raw/reunioes/2026-10-01_comunicacao-saida-da-fa/gemini-7YTmuOgU.md`
+- 🎙 **2026-10-01** · Comunicação saída da Fá → `_raw/reunioes/2026-10-01_comunicacao-saida-da-fa/gemini-xdhdYXH4.md`
+- 🎙 **2026-10-01** · Gestão de Portfolio - Arquitetura → `_raw/reunioes/2026-10-01_gestao-de-portfolio-arquitetura/gemini-TWNYiUcA.md`
+- 🎙 **2026-10-01** · Meeting started → `_raw/reunioes/2026-10-01_meeting-started-2026-10-01-19-30-cest-notes-by-gemini/gemini-VJ6Tn_1g.md`
+- 🎙 **2026-10-01** · Ontologia Engenharia & Software Development → `_raw/reunioes/2026-10-01_ontologia-engenharia-software-development/gemini-x6La3FbY.md`
+- 🎙 **2026-10-01** · Rodrigo / Aurelio → `_raw/reunioes/2026-10-01_rodrigo-aurelio/gemini-sPOUp7YM.md`
+- 🎙 **2026-10-01** · Visão das operações agenticas (AgentOps) → `_raw/reunioes/2026-10-01_visao-das-operacoes-agenticas-agentops/gemini-74CSmxg8.md`
+- 🎙 **2026-10-01** · [Orchestration] Daily → `_raw/reunioes/2026-10-01_orchestration-daily/gemini-LbTjfMpk.md`
+- 🎙 **2026-10-02** · Criação de lead em HE → `_raw/reunioes/2026-10-02_criacao-de-lead-em-he/gemini-OlFPUJpY.md`
+- 🎙 **2026-10-02** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-02_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-dLM8TbUE.md`
+- 🎙 **2026-10-02** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-02_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-YEvu9P5U.md`
+- — **2026-10-02** · GT Estratégico Novo AE → `_raw/reunioes/2026-10-02_gt-estrategico-novo-ae/gemini-r5cnWuao.md`
+- 🎙 **2026-10-02** · Monthly Engineering Talks → `_raw/reunioes/2026-10-02_monthly-engineering-talks/gemini-8yLLizUo.md`
+- — **2026-10-02** · Sync Eng BUs → `_raw/reunioes/2026-10-02_sync-eng-bus/gemini-9pXLkp1M.md`
+- 🎙 **2026-10-02** · [Orchestration] Daily → `_raw/reunioes/2026-10-02_orchestration-daily/gemini-60obMMsg.md`
+- 🎙 **2026-10-05** · <AF-SD> Planning → `_raw/reunioes/2026-10-05_af-sd-planning/gemini-zQdgPu-M.md`
+- — **2026-10-05** · [Orchestration] Monthly Planning → `_raw/reunioes/2026-10-05_orchestration-monthly-planning/gemini-8RC78DOE.md`
+- 🎙 **2026-10-05** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-10-05_orchestration-refinamento-tecnico/gemini--Pk8_L_M.md`
+- 🎙 **2026-10-06** · AI Factory Software Developer - Status Atual e Próximos passos → `_raw/reunioes/2026-10-06_ai-factory-software-developer-status-atual-e-proximos-passos/gemini-ir2VhZJ0.md`
+- 🎙 **2026-10-06** · Comitê Engineering Leadership → `_raw/reunioes/2026-10-06_comite-engineering-leadership/gemini-OCuYS4r8.md`
+- 🎙 **2026-10-06** · Comitê Engineering Leadership → `_raw/reunioes/2026-10-06_comite-engineering-leadership/gemini-F0AVP0eE.md`
+- 🎙 **2026-10-06** · Conta AWS de Data → `_raw/reunioes/2026-10-06_conta-aws-de-data/gemini-BZTQscqs.md`
+- 🎙 **2026-10-06** · Fórum - Arquitetura KTLO-Agents → `_raw/reunioes/2026-10-06_forum-arquitetura-ktlo-agents/gemini-fqF1HSe4.md`
+- 🎙 **2026-10-06** · KTLO Agent Platform → `_raw/reunioes/2026-10-06_ktlo-agent-platform/gemini-QF_-oIkg.md`
+- 🎙 **2026-10-06** · MCPs das Aplicações - Para não Técnico → `_raw/reunioes/2026-10-06_mcps-das-aplicacoes-para-nao-tecnico/gemini-uPBdnxzI.md`
+- 🎙 **2026-10-06** · Nova gestão do Portfólio - Arquitetura → `_raw/reunioes/2026-10-06_nova-gestao-do-portfolio-arquitetura/gemini-bHQnMuXA.md`
+- — **2026-10-06** · Novo AE - crédito e risco → `_raw/reunioes/2026-10-06_novo-ae-credito-e-risco/gemini-HZ2XJcdI.md`
+- — **2026-10-06** · Novo AE <> Dados & CRM → `_raw/reunioes/2026-10-06_novo-ae-dados-crm/gemini-hHY250j4.md`
+- — **2026-10-06** · [CJ Tools] Refinamento → `_raw/reunioes/2026-10-06_cj-tools-refinamento/gemini-WahYXAa8.md`
+- 🎙 **2026-10-07** · <IA Factory Backoffice> Plataforma de Agentes - Arquitetura → `_raw/reunioes/2026-10-07_ia-factory-backoffice-plataforma-de-agentes-arquitetura/gemini--bLogmWU.md`
+- — **2026-10-07** · Alinhamento Semanal → `_raw/reunioes/2026-10-07_alinhamento-semanal/gemini-ZNl3bJ6s.md`
+- — **2026-10-07** · Alinhamento Semanal → `_raw/reunioes/2026-10-07_alinhamento-semanal/gemini-XfvhXbzE.md`
+- 🎙 **2026-10-07** · Check point Modernização → `_raw/reunioes/2026-10-07_check-point-modernizacao/gemini-t3Y9_clc.md`
+- 🎙 **2026-10-07** · Check point Modernização → `_raw/reunioes/2026-10-07_check-point-modernizacao/gemini-w_smON78.md`
+- 🎙 **2026-10-07** · Creditas Agentic Harness: o harness no dia a dia de desenvolvimento → `_raw/reunioes/2026-10-07_creditas-agentic-harness-o-harness-no-dia-a-dia-de-desenvolv/gemini-MYUbEcC8.md`
+- 🎙 **2026-10-07** · KTLO Prodtech Leadership → `_raw/reunioes/2026-10-07_ktlo-prodtech-leadership/gemini-qnBXrlOE.md`
+- 🎙 **2026-10-07** · Segregação de redes → `_raw/reunioes/2026-10-07_segregacao-de-redes/gemini-JOyFea9I.md`
+- 🎙 **2026-10-07** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-10-07_semanal-creditas-kanastra/gemini-WaJqv-_I.md`
+- — **2026-10-07** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-10-07_orchestration-refinamento-tecnico/gemini-xndoOIR0.md`
+- 🎙 **2026-10-08** · BiWeekly - [Change Management] → `_raw/reunioes/2026-10-08_biweekly-change-management/gemini-3YHVPf18.md`
+- — **2026-10-08** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-10-08_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-SjI9y6V4.md`
+- 🎙 **2026-10-08** · Senioridade de engenheiros na era de IA → `_raw/reunioes/2026-10-08_senioridade-de-engenheiros-na-era-de-ia/gemini-r2tBEj_o.md`
+- 🎙 **2026-10-09** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-09_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-6eVITiIw.md`
+- 🎙 **2026-10-09** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-09_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-o_KvZMMk.md`
+- — **2026-10-09** · GT Estratégico Novo AE → `_raw/reunioes/2026-10-09_gt-estrategico-novo-ae/gemini-hioIsA1Y.md`
+- — **2026-10-09** · Sync Eng BUs → `_raw/reunioes/2026-10-09_sync-eng-bus/gemini-cMVuu1p8.md`
+- 🎙 **2026-10-09** · Urgente - Leadtime propostas Consignado → `_raw/reunioes/2026-10-09_urgente-leadtime-propostas-consignado/gemini-E4GPcLmo.md`
+- 🎙 **2026-10-13** · <AF-SD> Planning → `_raw/reunioes/2026-10-13_af-sd-planning/gemini-i_M-7jr8.md`
+- — **2026-10-13** · Aurelio / Eduardo → `_raw/reunioes/2026-10-13_aurelio-eduardo/gemini-l753rpSw.md`
+- 🎙 **2026-10-13** · Comitê Engineering Leadership → `_raw/reunioes/2026-10-13_comite-engineering-leadership/gemini-6wNZY5_U.md`
+- 🎙 **2026-10-13** · Integração AI Factory x Modernização → `_raw/reunioes/2026-10-13_integracao-ai-factory-x-modernizacao/gemini-G8gZs0V4.md`
+- 🎙 **2026-10-13** · KTLO Agent Platform → `_raw/reunioes/2026-10-13_ktlo-agent-platform/gemini-sSv8KqxU.md`
+- — **2026-10-13** · Novo AE - crédito e risco → `_raw/reunioes/2026-10-13_novo-ae-credito-e-risco/gemini-E4LzxS0s.md`
+- 🎙 **2026-10-13** · Plug in Creditas World Model → `_raw/reunioes/2026-10-13_plug-in-creditas-world-model/gemini-7xXzzLbY.md`
+- — **2026-10-13** · [CJ Tools] Refinamento → `_raw/reunioes/2026-10-13_cj-tools-refinamento/gemini-ZgBIk8oE.md`
+- 🎙 **2026-10-13** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-10-13_orchestration-refinamento-tecnico/gemini-uO9k2uE8.md`
+- 🎙 **2026-10-14** · Check point Modernização → `_raw/reunioes/2026-10-14_check-point-modernizacao/gemini-bnERPx0Q.md`
+- 🎙 **2026-10-14** · Check point Modernização → `_raw/reunioes/2026-10-14_check-point-modernizacao/gemini-khnopQPU.md`
+- 🎙 **2026-10-14** · FinRisk <> Motores <> AI Factory → `_raw/reunioes/2026-10-14_finrisk-motores-ai-factory/gemini-jUsI_MZY.md`
+- 🎙 **2026-10-14** · Meeting started → `_raw/reunioes/2026-10-14_meeting-started-2026-10-14-13-32-cest-notes-by-gemini/gemini-HuclcT0M.md`
+- 🎙 **2026-10-14** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-10-14_semanal-creditas-kanastra/gemini-8BBO1rtE.md`
+- 🎙 **2026-10-14** · Thiago / Aurelio → `_raw/reunioes/2026-10-14_thiago-aurelio/gemini-YRIqRC1k.md`
+- — **2026-10-14** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-10-14_orchestration-refinamento-tecnico/gemini-k4wRIPus.md`
+- 🎙 **2026-10-14** · [URGENTE] - Consignado - Redução no leadtime de proposta → `_raw/reunioes/2026-10-14_urgente-consignado-reducao-no-leadtime-de-proposta/gemini-OXxznRis.md`
+- 🎙 **2026-10-15** · <Touch point> AI Factory Software Development → `_raw/reunioes/2026-10-15_touch-point-ai-factory-software-development/gemini-dOAPNMMc.md`
+- — **2026-10-15** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-10-15_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-QqXQ4lo8.md`
+- 🎙 **2026-10-15** · Comitê FinOps - Sync → `_raw/reunioes/2026-10-15_comite-finops-sync/gemini-Q2VmdlxM.md`
+- 🎙 **2026-10-15** · Estrategia nova arquitetura HE → `_raw/reunioes/2026-10-15_estrategia-nova-arquitetura-he/gemini--T4P3xVA.md`
+- 🎙 **2026-10-15** · Estrategia nova arquitetura HE → `_raw/reunioes/2026-10-15_estrategia-nova-arquitetura-he/gemini-Uf6uOXL0.md`
+- 🎙 **2026-10-15** · Proposta de Estrutura → `_raw/reunioes/2026-10-15_proposta-de-estrutura/gemini-UtE2TCyc.md`
+- 🎙 **2026-10-16** · <Brainstorming> AI Factory Software Development → `_raw/reunioes/2026-10-16_brainstorming-ai-factory-software-development/gemini-Cz6ii8us.md`
+- 🎙 **2026-10-16** · Estratégia backend multi produto (loan-products) → `_raw/reunioes/2026-10-16_estrategia-backend-multi-produto-loan-products/gemini-oHoIn-Jk.md`
+- 🎙 **2026-10-16** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-16_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-IYGsY7zU.md`
+- — **2026-10-16** · GT Estratégico Novo AE → `_raw/reunioes/2026-10-16_gt-estrategico-novo-ae/gemini-RBNEY0q0.md`
+- 🎙 **2026-10-16** · IA Backoffice <> AE → `_raw/reunioes/2026-10-16_ia-backoffice-ae/gemini-w579-BiI.md`
+- — **2026-10-16** · Sync Eng BUs → `_raw/reunioes/2026-10-16_sync-eng-bus/gemini-ZGgGB8jY.md`
+- 🎙 **2026-10-16** · [URGENTE] - redução no leadtime de proposta Consig → `_raw/reunioes/2026-10-16_urgente-reducao-no-leadtime-de-proposta-consig/gemini-ALgABM4Y.md`
+- 🎙 **2026-10-19** · <AF-SD> Planning → `_raw/reunioes/2026-10-19_af-sd-planning/gemini-Z3Boh6C0.md`
+- 🎙 **2026-10-19** · Alinhamento das fases: AE <> AI Backoffice → `_raw/reunioes/2026-10-19_alinhamento-das-fases-ae-ai-backoffice/gemini-XmfrUTek.md`
+- 🎙 **2026-10-19** · Discovery EnR (parte 4) - Modernização Renegociação → `_raw/reunioes/2026-10-19_discovery-enr-parte-4-modernizacao-renegociacao/gemini-Z9yeAAc0.md`
+- 🎙 **2026-10-19** · Integração AI Factory x Modernização → `_raw/reunioes/2026-10-19_integracao-ai-factory-x-modernizacao/gemini-PEkEyD0Y.md`
+- 🎙 **2026-10-19** · Maria / Aurelio → `_raw/reunioes/2026-10-19_maria-aurelio/gemini-j6sMs9XY.md`
+- 🎙 **2026-10-19** · PLD - Engineering → `_raw/reunioes/2026-10-19_pld-engineering/gemini-dzjZE-iQ.md`
+- 🎙 **2026-10-19** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-10-19_orchestration-refinamento-tecnico/gemini-mg_0rtG0.md`
+- — **2026-10-20** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-10-20_alinhamento-novo-ae-prodtech-e-design/gemini-FzmzzSWA.md`
+- — **2026-10-20** · Alinhamento Semanal → `_raw/reunioes/2026-10-20_alinhamento-semanal/gemini-LnH4jtx0.md`
+- — **2026-10-20** · Aurelio / Eduardo → `_raw/reunioes/2026-10-20_aurelio-eduardo/gemini-9T2t60vI.md`
+- 🎙 **2026-10-20** · Automações portifólio seguros → `_raw/reunioes/2026-10-20_automacoes-portifolio-seguros/gemini-xQpBLrWA.md`
+- 🎙 **2026-10-20** · Comitê Engineering Leadership → `_raw/reunioes/2026-10-20_comite-engineering-leadership/gemini-3Y15jFV8.md`
+- 🎙 **2026-10-20** · Estação IA briefing → `_raw/reunioes/2026-10-20_estacao-ia-briefing/gemini-EnJ84sKo.md`
+- 🎙 **2026-10-20** · KTLO Agent Platform → `_raw/reunioes/2026-10-20_ktlo-agent-platform/gemini-_dii08Fk.md`
+- — **2026-10-20** · Novo AE - crédito e risco → `_raw/reunioes/2026-10-20_novo-ae-credito-e-risco/gemini-_uggWfaQ.md`
+- 🎙 **2026-10-20** · Reserva para Reunião - Conta AWS Data → `_raw/reunioes/2026-10-20_reserva-para-reuniao-conta-aws-data/gemini-J8DlYmsM.md`
+- 🎙 **2026-10-20** · Tracking cliente → `_raw/reunioes/2026-10-20_tracking-cliente/gemini-K4EDv2r4.md`
+- — **2026-10-20** · [CJ Tools] Refinamento → `_raw/reunioes/2026-10-20_cj-tools-refinamento/gemini-N_uBQ7Q4.md`
+- 🎙 **2026-10-21** · Check point Modernização → `_raw/reunioes/2026-10-21_check-point-modernizacao/gemini-f24GNbS0.md`
+- 🎙 **2026-10-21** · Creditas Agentic Harness: o harness no dia a dia de desenvolvimento → `_raw/reunioes/2026-10-21_creditas-agentic-harness-o-harness-no-dia-a-dia-de-desenvolv/gemini-pLdAwoJg.md`
+- 🎙 **2026-10-21** · Creditas Agentic Harness: o harness no dia a dia de desenvolvimento → `_raw/reunioes/2026-10-21_creditas-agentic-harness-o-harness-no-dia-a-dia-de-desenvolv/gemini-hbGbVLYE.md`
+- 🎙 **2026-10-21** · Cópia de Receitas → `_raw/reunioes/2026-10-21_copia-de-receitas/gemini-q2avwauo.md`
+- 🎙 **2026-10-21** · Demo CWM → `_raw/reunioes/2026-10-21_demo-cwm/gemini-agPFgzrc.md`
+- — **2026-10-21** · Entendendo o Antecipo → `_raw/reunioes/2026-10-21_entendendo-o-antecipo/gemini-iRccFG4Q.md`
+- 🎙 **2026-10-21** · Gestão de Portfolio - Continuação → `_raw/reunioes/2026-10-21_gestao-de-portfolio-continuacao/gemini-JVh1ZnhE.md`
+- 🎙 **2026-10-21** · Refinar fluxo de Preview → `_raw/reunioes/2026-10-21_refinar-fluxo-de-preview/gemini-FH_yeiFU.md`
+- 🎙 **2026-10-21** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-10-21_semanal-creditas-kanastra/gemini-NP3qefWs.md`
+- 🎙 **2026-10-21** · Teste anual de acesso direto a AWS → `_raw/reunioes/2026-10-21_teste-anual-de-acesso-direto-a-aws/gemini-sqdeFm1c.md`
+- 🎙 **2026-10-21** · [Orchestration] Daily → `_raw/reunioes/2026-10-21_orchestration-daily/gemini-hMhG9InQ.md`
+- — **2026-10-21** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-10-21_orchestration-refinamento-tecnico/gemini-j4QMyN9A.md`
+- 🎙 **2026-10-22** · Aurelio / Igor → `_raw/reunioes/2026-10-22_aurelio-igor/gemini-r_EU3q8M.md`
+- 🎙 **2026-10-22** · Checkpoint - Programas de Funding → `_raw/reunioes/2026-10-22_checkpoint-programas-de-funding/gemini-Vfc7Dzcc.md`
+- 🎙 **2026-10-22** · Cópia de Receitas → `_raw/reunioes/2026-10-22_copia-de-receitas/gemini-kvIgHa8Q.md`
+- 🎙 **2026-10-22** · Cópia de Receitas → `_raw/reunioes/2026-10-22_copia-de-receitas/gemini-SIOJ4t9o.md`
+- 🎙 **2026-10-22** · Enriquecimento de Dados - Case Assets e CarBigData → `_raw/reunioes/2026-10-22_enriquecimento-de-dados-case-assets-e-carbigdata/gemini-KZK4Ru_E.md`
+- 🎙 **2026-10-22** · MVP Decision Hub - 30min async c/ doc e 30min sync → `_raw/reunioes/2026-10-22_mvp-decision-hub-30min-async-c-doc-e-30min-sync/gemini-TO3j21EI.md`
+- — **2026-10-22** · Quinzenal Estruturação e Reestruturação <> Business Platform → `_raw/reunioes/2026-10-22_quinzenal-estruturacao-e-reestruturacao-business-platform/gemini-gmpQthE4.md`
+- 🎙 **2026-10-22** · [IMPORTANTE] - Falha PHP (Dexter e ecossistema) → `_raw/reunioes/2026-10-22_importante-falha-php-dexter-e-ecossistema/gemini-x7jE1isI.md`
+- 🎙 **2026-10-22** · [Visão engenharia] estrategia de migração de HE → `_raw/reunioes/2026-10-22_visao-engenharia-estrategia-de-migracao-de-he/gemini-j8rkxmgA.md`
+- 🎙 **2026-10-22** · [Visão engenharia] estrategia de migração de HE → `_raw/reunioes/2026-10-22_visao-engenharia-estrategia-de-migracao-de-he/gemini-Vp928N_0.md`
+- 🎙 **2026-10-23** · Cópia de NFs - RECEITAS → `_raw/reunioes/2026-10-23_copia-de-nfs-receitas/gemini-A5Hb_gSc.md`
+- 🎙 **2026-10-23** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-23_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-Mh81A-zA.md`
+- 🎙 **2026-10-23** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-23_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-g0anh_mM.md`
+- — **2026-10-23** · GT Estratégico Novo AE → `_raw/reunioes/2026-10-23_gt-estrategico-novo-ae/gemini-_sLYDNrA.md`
+- 🎙 **2026-10-23** · MCPs & Auth → `_raw/reunioes/2026-10-23_mcps-auth/gemini-vtFNCH1M.md`
+- 🎙 **2026-10-23** · Modernização HE - Alinhamento Estratégico → `_raw/reunioes/2026-10-23_modernizacao-he-alinhamento-estrategico/gemini-sHB9kfGE.md`
+- 🎙 **2026-10-23** · Processo de Sinistro (seguros) → `_raw/reunioes/2026-10-23_processo-de-sinistro-seguros/gemini-NIo_ET64.md`
+- 🎙 **2026-10-23** · Sync - Staging via harness → `_raw/reunioes/2026-10-23_sync-staging-via-harness/gemini-obhcbeG8.md`
+- — **2026-10-23** · Sync Eng BUs → `_raw/reunioes/2026-10-23_sync-eng-bus/gemini-FNONdJHs.md`
+- 🎙 **2026-10-26** · <AF-SD> Planning → `_raw/reunioes/2026-10-26_af-sd-planning/gemini-QIV3CH2I.md`
+- 🎙 **2026-10-26** · Ajuda agente produto → `_raw/reunioes/2026-10-26_ajuda-agente-produto/gemini-u0kQJ6nQ.md`
+- 🎙 **2026-10-26** · Ajuda agente produto → `_raw/reunioes/2026-10-26_ajuda-agente-produto/gemini-VI8snA7g.md`
+- 🎙 **2026-10-26** · Antecipo + Tako → `_raw/reunioes/2026-10-26_antecipo-tako/gemini-R2As-dLM.md`
+- 🎙 **2026-10-26** · Aurelio / Rafael → `_raw/reunioes/2026-10-26_aurelio-rafael/gemini-Lu9ScCxI.md`
+- 🎙 **2026-10-26** · Cópia de NFs - Kanastra → `_raw/reunioes/2026-10-26_copia-de-nfs-kanastra/gemini-gOLEu_Eg.md`
+- 🎙 **2026-10-26** · Sync: filtros e versão reduzida da lista de agentes → `_raw/reunioes/2026-10-26_sync-filtros-e-versao-reduzida-da-lista-de-agentes/gemini-fCK2LB7Q.md`
+- 🎙 **2026-10-26** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-10-26_orchestration-refinamento-tecnico/gemini-I3l2G8y4.md`
+- — **2026-10-27** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-10-27_alinhamento-novo-ae-prodtech-e-design/gemini-HnLgRnaI.md`
+- — **2026-10-27** · Alinhamento Semanal → `_raw/reunioes/2026-10-27_alinhamento-semanal/gemini-l6Bm1q6s.md`
+- 🎙 **2026-10-27** · Aurelio / Rafael → `_raw/reunioes/2026-10-27_aurelio-rafael/gemini-7X71YqUk.md`
+- — **2026-10-27** · Comitê ProdTech Leadership → `_raw/reunioes/2026-10-27_comite-prodtech-leadership/gemini-2hF7hjTk.md`
+- — **2026-10-27** · Comitê ProdTech Leadership → `_raw/reunioes/2026-10-27_comite-prodtech-leadership/gemini-cKBzn4lw.md`
+- 🎙 **2026-10-27** · KTLO Agent Platform → `_raw/reunioes/2026-10-27_ktlo-agent-platform/gemini-HXO0l0U0.md`
+- 🎙 **2026-10-27** · Meeting started → `_raw/reunioes/2026-10-27_meeting-started-2026-10-27-15-14-cet-notes-by-gemini/gemini-vn_s4EyE.md`
+- — **2026-10-27** · Novo AE - crédito e risco → `_raw/reunioes/2026-10-27_novo-ae-credito-e-risco/gemini-5AGfMU1s.md`
+- — **2026-10-27** · [CJ Tools] Refinamento → `_raw/reunioes/2026-10-27_cj-tools-refinamento/gemini-TZesXA6c.md`
+- 🎙 **2026-10-28** · Check point Modernização → `_raw/reunioes/2026-10-28_check-point-modernizacao/gemini-0mfwVbck.md`
+- 🎙 **2026-10-28** · Check point Modernização → `_raw/reunioes/2026-10-28_check-point-modernizacao/gemini-T8-HMmEM.md`
+- 🎙 **2026-10-28** · Devolutiva MR HR Tech - integração com a Tako → `_raw/reunioes/2026-10-28_devolutiva-mr-hr-tech-integracao-com-a-tako/gemini-W3Rh-1Q8.md`
+- 🎙 **2026-10-28** · Review dados funil creditcard/AE → `_raw/reunioes/2026-10-28_review-dados-funil-creditcard-ae/gemini-WAZz09Sw.md`
+- 🎙 **2026-10-28** · Review dados funil creditcard/AE → `_raw/reunioes/2026-10-28_review-dados-funil-creditcard-ae/gemini-9hb9DNnA.md`
+- 🎙 **2026-10-28** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-10-28_semanal-creditas-kanastra/gemini-71sTiWjs.md`
+- — **2026-10-28** · Technology Leadership Sync → `_raw/reunioes/2026-10-28_technology-leadership-sync/gemini-nZC08MQk.md`
+- 🎙 **2026-10-29** · Julia / Aurelio → `_raw/reunioes/2026-10-29_julia-aurelio/gemini-t_S9o6q4.md`
+- 🎙 **2026-10-30** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-30_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-EB1jsw40.md`
+- 🎙 **2026-10-30** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-10-30_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-ep-CKk9c.md`
+- — **2026-10-30** · GT Estratégico Novo AE → `_raw/reunioes/2026-10-30_gt-estrategico-novo-ae/gemini-SbKLbzWk.md`
+- 🎙 **2026-10-30** · Meeting started → `_raw/reunioes/2026-10-30_meeting-started/gemini-Mo6fhjtI.md`
+- 🎙 **2026-10-30** · Renato / Aurelio - café → `_raw/reunioes/2026-10-30_renato-aurelio-cafe/gemini-jSZPoAcI.md`
+- — **2026-10-30** · Sync Eng BUs → `_raw/reunioes/2026-10-30_sync-eng-bus/gemini-aM4BSmdE.md`
+
+## 2026-09
+
+- 🎙 **2026-09-01** · Evolução do produto Credit Card Bill → `_raw/reunioes/2026-09-01_evolucao-do-produto-credit-card-bill/gemini-CQ_QraGA.md`
+- — **2026-09-01** · Novo AE - crédito e risco → `_raw/reunioes/2026-09-01_novo-ae-credito-e-risco/gemini-ytg7IJBI.md`
+- — **2026-09-01** · [CJ Tools] Refinamento → `_raw/reunioes/2026-09-01_cj-tools-refinamento/gemini-z2utZAGM.md`
+- 🎙 **2026-09-01** · [Contracts] Daily → `_raw/reunioes/2026-09-01_contracts-daily/gemini-cvtozjzM.md`
+- 🎙 **2026-09-02** · Check point Modernização → `_raw/reunioes/2026-09-02_check-point-modernizacao/gemini-mWW0_L14.md`
+- — **2026-09-02** · Technology Leadership Sync → `_raw/reunioes/2026-09-02_technology-leadership-sync/gemini-9qILiesw.md`
+- 🎙 **2026-09-02** · [Contracts] Daily → `_raw/reunioes/2026-09-02_contracts-daily/gemini-yFRuSYB4.md`
+- 🎙 **2026-09-02** · [Orchestration] Daily → `_raw/reunioes/2026-09-02_orchestration-daily/gemini-6LkuQZnw.md`
+- — **2026-09-02** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-09-02_orchestration-refinamento-tecnico/gemini-N1lj1_Wc.md`
+- 🎙 **2026-09-02** · [Trust] Daily → `_raw/reunioes/2026-09-02_trust-daily/gemini-xMG5zOUg.md`
+- 🎙 **2026-09-02** · [Trust] Planning → `_raw/reunioes/2026-09-02_trust-planning/gemini-tObH_YBI.md`
+- 🎙 **2026-09-03** · Account & Persons → `_raw/reunioes/2026-09-03_account-persons/gemini-cA90fgZc.md`
+- 🎙 **2026-09-03** · Alinhamento: Planejamento Q4 → `_raw/reunioes/2026-09-03_alinhamento-planejamento-q4/gemini-bEHRpfw4.md`
+- — **2026-09-03** · Arquitetura: Steering Committee → `_raw/reunioes/2026-09-03_arquitetura-steering-committee/gemini-0DtTJ7tw.md`
+- — **2026-09-03** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-09-03_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-KCEj6sO8.md`
+- — **2026-09-03** · Novo AE <> Dados & CRM → `_raw/reunioes/2026-09-03_novo-ae-dados-crm/gemini-eUi8wGWI.md`
+- 🎙 **2026-09-03** · [Contracts] Daily → `_raw/reunioes/2026-09-03_contracts-daily/gemini-Ksej5Gec.md`
+- 🎙 **2026-09-03** · [Monthly] Contracts x Components KTLO → `_raw/reunioes/2026-09-03_monthly-contracts-x-components-ktlo/gemini-erWBrf9k.md`
+- 🎙 **2026-09-03** · [Trust] Daily → `_raw/reunioes/2026-09-03_trust-daily/gemini-GtfBcD6I.md`
+- 🎙 **2026-09-04** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-09-04_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-xPOtcP7Y.md`
+- — **2026-09-04** · GT Estratégico Novo AE → `_raw/reunioes/2026-09-04_gt-estrategico-novo-ae/gemini-KQ_PGF5A.md`
+- — **2026-09-04** · Sync Eng BUs → `_raw/reunioes/2026-09-04_sync-eng-bus/gemini-6uuwcQFg.md`
+- 🎙 **2026-09-04** · [Contracts] Daily → `_raw/reunioes/2026-09-04_contracts-daily/gemini-b9vaH8b4.md`
+- 🎙 **2026-09-04** · [Orchestration] Daily → `_raw/reunioes/2026-09-04_orchestration-daily/gemini-w3IhMm_c.md`
+- 🎙 **2026-09-04** · [Trust] Daily → `_raw/reunioes/2026-09-04_trust-daily/gemini-WwncNNdE.md`
+- 🎙 **2026-09-08** · <AF-SD> Planning → `_raw/reunioes/2026-09-08_af-sd-planning/gemini-kyuEmQQA.md`
+- — **2026-09-08** · Alinhamento Semanal → `_raw/reunioes/2026-09-08_alinhamento-semanal/gemini-XKaLWLSI.md`
+- — **2026-09-08** · Aurelio / Eduardo → `_raw/reunioes/2026-09-08_aurelio-eduardo/gemini-5z64387g.md`
+- 🎙 **2026-09-08** · Aurelio / Tamiris - Benefits card → `_raw/reunioes/2026-09-08_aurelio-tamiris-benefits-card/gemini-O2lGHNqA.md`
+- 🎙 **2026-09-08** · Comitê Engineering Leadership → `_raw/reunioes/2026-09-08_comite-engineering-leadership/gemini-wF8Ws9zA.md`
+- — **2026-09-08** · Novo AE - crédito e risco → `_raw/reunioes/2026-09-08_novo-ae-credito-e-risco/gemini-myYOYNhY.md`
+- 🎙 **2026-09-08** · Renato / Aurelio → `_raw/reunioes/2026-09-08_renato-aurelio/gemini-B6lEVYHI.md`
+- — **2026-09-08** · [CJ Tools] Refinamento → `_raw/reunioes/2026-09-08_cj-tools-refinamento/gemini-Bfz6Ff18.md`
+- 🎙 **2026-09-08** · [Contracts] Daily → `_raw/reunioes/2026-09-08_contracts-daily/gemini-Pt-8ck4k.md`
+- 🎙 **2026-09-08** · [Trust] Daily → `_raw/reunioes/2026-09-08_trust-daily/gemini-sc_uF4yA.md`
+- 🎙 **2026-09-08** · [Trust] Retrospectiva → `_raw/reunioes/2026-09-08_trust-retrospectiva/gemini-NmCR2G4U.md`
+- 🎙 **2026-09-09** · Checkpoint - Consent API → `_raw/reunioes/2026-09-09_checkpoint-consent-api/gemini-9i3bhQHw.md`
+- 🎙 **2026-09-09** · Comitê FinOps - Sync → `_raw/reunioes/2026-09-09_comite-finops-sync/gemini-QtNtPDII.md`
+- 🎙 **2026-09-09** · Creditas Agentic Harness: o harness no dia a dia de desenvolvimento → `_raw/reunioes/2026-09-09_creditas-agentic-harness-o-harness-no-dia-a-dia-de-desenvolv/gemini-24eaygWU.md`
+- 🎙 **2026-09-09** · Integração AI Factory x Modernização → `_raw/reunioes/2026-09-09_integracao-ai-factory-x-modernizacao/gemini-o2Zu7Lq4.md`
+- 🎙 **2026-09-09** · Inventário Aurélio / Espanha → `_raw/reunioes/2026-09-09_inventario-aurelio-espanha/gemini-7sazCF9I.md`
+- 🎙 **2026-09-09** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-09-09_semanal-creditas-kanastra/gemini-W0WJa47A.md`
+- 🎙 **2026-09-09** · [Contracts] Daily → `_raw/reunioes/2026-09-09_contracts-daily/gemini-qkDOyPik.md`
+- 🎙 **2026-09-09** · [Contracts] Planning → `_raw/reunioes/2026-09-09_contracts-planning/gemini-AdxChTJI.md`
+- 🎙 **2026-09-09** · [Trust] Daily → `_raw/reunioes/2026-09-09_trust-daily/gemini-c795ZrF0.md`
+- 🎙 **2026-09-10** · <Touch point> AI Factory Software Development → `_raw/reunioes/2026-09-10_touch-point-ai-factory-software-development/gemini-cIiqgg1k.md`
+- 🎙 **2026-09-10** · Agentes de IA para KTLO → `_raw/reunioes/2026-09-10_agentes-de-ia-para-ktlo/gemini-W-XD1npc.md`
+- 🎙 **2026-09-10** · BiWeekly - [Change Management] → `_raw/reunioes/2026-09-10_biweekly-change-management/gemini-o-CtNAHk.md`
+- 🎙 **2026-09-10** · Checkpoint - Programas de Funding → `_raw/reunioes/2026-09-10_checkpoint-programas-de-funding/gemini-XDS_87oI.md`
+- — **2026-09-10** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-09-10_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-5mzmhEO4.md`
+- — **2026-09-10** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-09-10_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-GVNRDQzY.md`
+- — **2026-09-10** · [Orchestration] Monthly Planning → `_raw/reunioes/2026-09-10_orchestration-monthly-planning/gemini-ZODKVmtE.md`
+- 🎙 **2026-09-10** · [Trust] Daily → `_raw/reunioes/2026-09-10_trust-daily/gemini-lF534QKE.md`
+- 🎙 **2026-09-11** · Aurelio / Deise — divulgação dos resultados de AI em engenharia → `_raw/reunioes/2026-09-11_aurelio-deise-divulgacao-dos-resultados-de-ai-em-engenharia/gemini-kb5qwrCo.md`
+- 🎙 **2026-09-11** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-09-11_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-j2xkL8as.md`
+- 🎙 **2026-09-11** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-09-11_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-xOeWFj_0.md`
+- 🎙 **2026-09-11** · Guidance de observabilidade - pt.2 → `_raw/reunioes/2026-09-11_guidance-de-observabilidade-pt-2/gemini-qzbWNs8s.md`
+- 🎙 **2026-09-11** · Sync Eng BUs → `_raw/reunioes/2026-09-11_sync-eng-bus/gemini-waAN3Mz8.md`
+- 🎙 **2026-09-11** · core-component- tech alignment → `_raw/reunioes/2026-09-11_core-component-tech-alignment/gemini-17iUU6Z8.md`
+- 🎙 **2026-09-14** · (sala 25) First principles Prodtech → `_raw/reunioes/2026-09-14_sala-25-first-principles-prodtech/gemini-EuJf_FHg.md`
+- 🎙 **2026-09-14** · <AF-SD> Planning → `_raw/reunioes/2026-09-14_af-sd-planning/gemini-7HebJH0c.md`
+- 🎙 **2026-09-14** · Gestão de certificados - Monitoramento e alertas → `_raw/reunioes/2026-09-14_gestao-de-certificados-monitoramento-e-alertas/gemini-6fRh8Vy4.md`
+- 🎙 **2026-09-14** · Integração AI Factory x Modernização → `_raw/reunioes/2026-09-14_integracao-ai-factory-x-modernizacao/gemini-77QNWz-g.md`
+- 🎙 **2026-09-14** · [In-person] Memória transversal (Data Assets) para GenAI → `_raw/reunioes/2026-09-14_in-person-memoria-transversal-data-assets-para-genai/gemini-aTjAkUx8.md`
+- 🎙 **2026-09-14** · [In-person] Memória transversal (Data Assets) para GenAI → `_raw/reunioes/2026-09-14_in-person-memoria-transversal-data-assets-para-genai/gemini-m-zHkmoo.md`
+- 🎙 **2026-09-14** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-09-14_orchestration-refinamento-tecnico/gemini-RPz0Pq8Q.md`
+- — **2026-09-15** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-09-15_alinhamento-novo-ae-prodtech-e-design/gemini-LZITLCbg.md`
+- 🎙 **2026-09-15** · POC motor de decisão → `_raw/reunioes/2026-09-15_poc-motor-de-decisao/gemini--AKO_e60.md`
+- — **2026-09-15** · [CJ Tools] Refinamento → `_raw/reunioes/2026-09-15_cj-tools-refinamento/gemini-2vG7-R-g.md`
+- 🎙 **2026-09-16** · Checkpoint - Consent API → `_raw/reunioes/2026-09-16_checkpoint-consent-api/gemini-XnDRk1dY.md`
+- 🎙 **2026-09-16** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-09-16_semanal-creditas-kanastra/gemini-Fq2f66Zo.md`
+- — **2026-09-16** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-09-16_orchestration-refinamento-tecnico/gemini-r_-NfgOQ.md`
+- — **2026-09-17** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-09-17_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-dgAJF4B8.md`
+- 🎙 **2026-09-17** · Discussão de arquitetura Creditas - Rentals → `_raw/reunioes/2026-09-17_discussao-de-arquitetura-creditas-rentals/gemini-ZbKZFw30.md`
+- 🎙 **2026-09-17** · Discussão de arquitetura Creditas - Rentals → `_raw/reunioes/2026-09-17_discussao-de-arquitetura-creditas-rentals/gemini-2AblO27Y.md`
+- 🎙 **2026-09-17** · KTLO Prodtech Leadership → `_raw/reunioes/2026-09-17_ktlo-prodtech-leadership/gemini-zZ5YMBzM.md`
+- 🎙 **2026-09-18** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-09-18_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-U4qFvQME.md`
+- 🎙 **2026-09-18** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-09-18_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-TK72mHUo.md`
+- — **2026-09-18** · GT Estratégico Novo AE → `_raw/reunioes/2026-09-18_gt-estrategico-novo-ae/gemini-83V8Hwm4.md`
+- — **2026-09-18** · Sync Eng BUs → `_raw/reunioes/2026-09-18_sync-eng-bus/gemini-ezRtOo50.md`
+- 🎙 **2026-09-18** · claude with me - harness edition → `_raw/reunioes/2026-09-18_claude-with-me-harness-edition/gemini-UlD4Igao.md`
+- 🎙 **2026-09-21** · <AF-SD> Planning → `_raw/reunioes/2026-09-21_af-sd-planning/gemini-TnCAREVM.md`
+- 🎙 **2026-09-21** · Aurelio / Igor → `_raw/reunioes/2026-09-21_aurelio-igor/gemini--UKPfges.md`
+- 🎙 **2026-09-21** · Estrutura Rentals → `_raw/reunioes/2026-09-21_estrutura-rentals/gemini-VjmtcPXs.md`
+- 🎙 **2026-09-21** · Integração AI Factory x Modernização → `_raw/reunioes/2026-09-21_integracao-ai-factory-x-modernizacao/gemini-Y25AP0EA.md`
+- 🎙 **2026-09-21** · Modernização Insurance → `_raw/reunioes/2026-09-21_modernizacao-insurance/gemini-lt4W-hj4.md`
+- 🎙 **2026-09-21** · [Orchestration] Daily → `_raw/reunioes/2026-09-21_orchestration-daily/gemini-leFFJZTw.md`
+- 🎙 **2026-09-21** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-09-21_orchestration-refinamento-tecnico/gemini-e9CJodgk.md`
+- — **2026-09-22** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-09-22_alinhamento-novo-ae-prodtech-e-design/gemini-6-OSlBzI.md`
+- — **2026-09-22** · Alinhamento Semanal → `_raw/reunioes/2026-09-22_alinhamento-semanal/gemini-G4Q6u-kk.md`
+- — **2026-09-22** · Aurelio / Eduardo → `_raw/reunioes/2026-09-22_aurelio-eduardo/gemini-43Xhhv2g.md`
+- 🎙 **2026-09-22** · Aurelio / Igor → `_raw/reunioes/2026-09-22_aurelio-igor/gemini-6p6cmBEM.md`
+- — **2026-09-22** · Novo AE - crédito e risco → `_raw/reunioes/2026-09-22_novo-ae-credito-e-risco/gemini-jFfMno9o.md`
+- — **2026-09-22** · [CJ Tools] Refinamento → `_raw/reunioes/2026-09-22_cj-tools-refinamento/gemini-btG--Avw.md`
+- 🎙 **2026-09-23** · Check point Modernização → `_raw/reunioes/2026-09-23_check-point-modernizacao/gemini-vgkKxbYo.md`
+- 🎙 **2026-09-23** · Check point Modernização → `_raw/reunioes/2026-09-23_check-point-modernizacao/gemini-FjRMCGJ0.md`
+- 🎙 **2026-09-23** · Creditas Agentic Harness: o harness no dia a dia de desenvolvimento → `_raw/reunioes/2026-09-23_creditas-agentic-harness-o-harness-no-dia-a-dia-de-desenvolv/gemini-fe8Ah9WI.md`
+- 🎙 **2026-09-23** · Meeting started → `_raw/reunioes/2026-09-23_meeting-started-2026-09-23-18-02-cest-notes-by-gemini/gemini-YXg8vW3k.md`
+- 🎙 **2026-09-23** · Meeting started → `_raw/reunioes/2026-09-23_meeting-started-2026-09-23-17-49-cest-notes-by-gemini/gemini-m2voMr3w.md`
+- 🎙 **2026-09-23** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-09-23_semanal-creditas-kanastra/gemini-r_8kQU-0.md`
+- — **2026-09-23** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-09-23_orchestration-refinamento-tecnico/gemini-iqqg-Jfo.md`
+- 🎙 **2026-09-24** · BiWeekly - [Change Management] → `_raw/reunioes/2026-09-24_biweekly-change-management/gemini-tX8rwy98.md`
+- — **2026-09-24** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-09-24_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-y-WaQYiw.md`
+- 🎙 **2026-09-24** · Meeting started → `_raw/reunioes/2026-09-24_meeting-started-2026-09-24-10-36-gmt-03-00-notes-by-gemini/gemini-D4w4lZag.md`
+- 🎙 **2026-09-25** · Daniel / Aurelio → `_raw/reunioes/2026-09-25_daniel-aurelio/gemini-bv3GQHAA.md`
+- 🎙 **2026-09-25** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-09-25_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-Gi--9Epw.md`
+- 🎙 **2026-09-25** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-09-25_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-z59ZfJoo.md`
+- — **2026-09-25** · GT Estratégico Novo AE → `_raw/reunioes/2026-09-25_gt-estrategico-novo-ae/gemini-ud9v_ukU.md`
+- 🎙 **2026-09-25** · Gestão de Portfolio - Arquitetura → `_raw/reunioes/2026-09-25_gestao-de-portfolio-arquitetura/gemini-wHqEjj8U.md`
+- 🎙 **2026-09-25** · Meeting started → `_raw/reunioes/2026-09-25_meeting-started-2026-09-25-15-22-cest-notes-by-gemini/gemini-vhNUevzs.md`
+- 🎙 **2026-09-25** · Meeting started → `_raw/reunioes/2026-09-25_meeting-started-2026-09-25-12-29-cest-notes-by-gemini/gemini-Jplhh9Po.md`
+- 🎙 **2026-09-25** · Recap - Home nova arquitetura → `_raw/reunioes/2026-09-25_recap-home-nova-arquitetura/gemini-9OIWPQ_s.md`
+- — **2026-09-25** · Sync Eng BUs → `_raw/reunioes/2026-09-25_sync-eng-bus/gemini-gZpgF_1Q.md`
+- 🎙 **2026-09-25** · core-component- tech alignment → `_raw/reunioes/2026-09-25_core-component-tech-alignment/gemini-lSrJmWjs.md`
+- 🎙 **2026-09-28** · <AF-SD> Planning → `_raw/reunioes/2026-09-28_af-sd-planning/gemini-Wg_vRRKo.md`
+- — **2026-09-29** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-09-29_alinhamento-novo-ae-prodtech-e-design/gemini-g5UqQc2E.md`
+- 🎙 **2026-09-29** · Arquitetura ktlo-agents → `_raw/reunioes/2026-09-29_arquitetura-ktlo-agents/gemini-9PMPYiVM.md`
+- — **2026-09-29** · Aurelio / Eduardo → `_raw/reunioes/2026-09-29_aurelio-eduardo/gemini--WNtv9Ok.md`
+- — **2026-09-29** · Comitê ProdTech Leadership → `_raw/reunioes/2026-09-29_comite-prodtech-leadership/gemini-J9Q9V6Dw.md`
+- 🎙 **2026-09-29** · Gestão de Portfólio - Arquitetura → `_raw/reunioes/2026-09-29_gestao-de-portfolio-arquitetura/gemini-_ypqaJHE.md`
+- 🎙 **2026-09-29** · Meeting started → `_raw/reunioes/2026-09-29_meeting-started-2026-09-29-14-42-cest-notes-by-gemini/gemini-WwFOOX38.md`
+- — **2026-09-29** · Novo AE - crédito e risco → `_raw/reunioes/2026-09-29_novo-ae-credito-e-risco/gemini-i0Lcq7WI.md`
+- — **2026-09-30** · Análise manual de crédito no portal de operações → `_raw/reunioes/2026-09-30_analise-manual-de-credito-no-portal-de-operacoes/gemini-3ifei-t4.md`
+- 🎙 **2026-09-30** · Check point Modernização → `_raw/reunioes/2026-09-30_check-point-modernizacao/gemini-8AJGNHZE.md`
+- 🎙 **2026-09-30** · Check point Modernização → `_raw/reunioes/2026-09-30_check-point-modernizacao/gemini-oHATXSj0.md`
+- 🎙 **2026-09-30** · Conta AWS de dados → `_raw/reunioes/2026-09-30_conta-aws-de-dados/gemini-4iz-ZU1Y.md`
+- 🎙 **2026-09-30** · Gestão de Portfolio - Arquitetura → `_raw/reunioes/2026-09-30_gestao-de-portfolio-arquitetura/gemini-CYmsKRdY.md`
+- 🎙 **2026-09-30** · Introdução ao produto de Home Equity → `_raw/reunioes/2026-09-30_introducao-ao-produto-de-home-equity/gemini-XZ2xq0WE.md`
+- 🎙 **2026-09-30** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-09-30_semanal-creditas-kanastra/gemini-_nVffwKA.md`
+- — **2026-09-30** · Technology Leadership Sync → `_raw/reunioes/2026-09-30_technology-leadership-sync/gemini-iPjJa1zA.md`
+- — **2026-09-30** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-09-30_orchestration-refinamento-tecnico/gemini-PFdojcFc.md`
+
+## 2026-08
+
+- 🎙 **2026-08-03** · <AF-SD> Planning → `_raw/reunioes/2026-08-03_af-sd-planning/gemini-zdq5zQYk.md`
+- 🎙 **2026-08-03** · <AF-SD> Planning → `_raw/reunioes/2026-08-03_af-sd-planning/gemini-9eP3Ers0.md`
+- 🎙 **2026-08-03** · Aurelio / Gianpiero → `_raw/reunioes/2026-08-03_aurelio-gianpiero/gemini-hbYg1UJ0.md`
+- — **2026-08-03** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-03_daily-cj-tools-backoffice-platform-squad/gemini-Gqls5lG8.md`
+- 🎙 **2026-08-03** · Integração AI Factory x Modernização → `_raw/reunioes/2026-08-03_integracao-ai-factory-x-modernizacao/gemini-cpiVylN8.md`
+- 🎙 **2026-08-03** · Pressure Test → `_raw/reunioes/2026-08-03_pressure-test/gemini-aXteAYks.md`
+- 🎙 **2026-08-03** · Pressure Test → `_raw/reunioes/2026-08-03_pressure-test/gemini-gy__j2HM.md`
+- 🎙 **2026-08-03** · Pressure test refluxos → `_raw/reunioes/2026-08-03_pressure-test-refluxos/gemini-jQFHikr8.md`
+- 🎙 **2026-08-03** · [Contracts] Daily → `_raw/reunioes/2026-08-03_contracts-daily/gemini-49bDSAlk.md`
+- — **2026-08-03** · [Orchestration] Monthly Planning → `_raw/reunioes/2026-08-03_orchestration-monthly-planning/gemini-wVDjqOW0.md`
+- — **2026-08-03** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-08-03_orchestration-refinamento-tecnico/gemini-q3AJNPOE.md`
+- 🎙 **2026-08-03** · [Trust] Daily → `_raw/reunioes/2026-08-03_trust-daily/gemini-h0l4ggWY.md`
+- 🎙 **2026-08-03** · core-component- tech alignment → `_raw/reunioes/2026-08-03_core-component-tech-alignment/gemini-Qt1qnSrk.md`
+- — **2026-08-04** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-08-04_alinhamento-novo-ae-prodtech-e-design/gemini-oxGsbsBE.md`
+- 🎙 **2026-08-04** · Alinhamento Semanal → `_raw/reunioes/2026-08-04_alinhamento-semanal/gemini-d9mSkYAc.md`
+- — **2026-08-04** · Aurelio / Eduardo → `_raw/reunioes/2026-08-04_aurelio-eduardo/gemini-kv6QEHMg.md`
+- — **2026-08-04** · Aurelio / Eduardo → `_raw/reunioes/2026-08-04_aurelio-eduardo/gemini-WUXrd-H0.md`
+- 🎙 **2026-08-04** · Comitê Engineering Leadership → `_raw/reunioes/2026-08-04_comite-engineering-leadership/gemini-WQC1TeL4.md`
+- 🎙 **2026-08-04** · Comitê Engineering Leadership → `_raw/reunioes/2026-08-04_comite-engineering-leadership/gemini-BKROvE0c.md`
+- — **2026-08-04** · Novo AE - crédito e risco → `_raw/reunioes/2026-08-04_novo-ae-credito-e-risco/gemini-OJZvOxIc.md`
+- 🎙 **2026-08-04** · Pressure Test → `_raw/reunioes/2026-08-04_pressure-test/gemini-RBV3F3mw.md`
+- — **2026-08-04** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-08-04_semanal-cj-tools-business-platform/gemini-pzrIs-vU.md`
+- — **2026-08-04** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-08-04_semanal-cj-tools-business-platform/gemini-ppesxY_8.md`
+- — **2026-08-04** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-08-04_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-SX84GhfU.md`
+- 🎙 **2026-08-04** · [Contracts] Daily → `_raw/reunioes/2026-08-04_contracts-daily/gemini-4jOdghiU.md`
+- 🎙 **2026-08-05** · Agent autonomo de manutenção → `_raw/reunioes/2026-08-05_agent-autonomo-de-manutencao/gemini-cUvaRNCA.md`
+- 🎙 **2026-08-05** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-08-05_semanal-creditas-kanastra/gemini-9bVAbQdA.md`
+- 🎙 **2026-08-05** · Visão comercial nova esteira de AE → `_raw/reunioes/2026-08-05_visao-comercial-nova-esteira-de-ae/gemini-Wxg9G--U.md`
+- 🎙 **2026-08-05** · [Contracts] Daily → `_raw/reunioes/2026-08-05_contracts-daily/gemini-Ry13tSOw.md`
+- — **2026-08-05** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-08-05_orchestration-refinamento-tecnico/gemini-qe0l2vy4.md`
+- 🎙 **2026-08-05** · [Trust] Daily → `_raw/reunioes/2026-08-05_trust-daily/gemini-64C-yuwM.md`
+- — **2026-08-06** · Arquitetura: Steering Committee → `_raw/reunioes/2026-08-06_arquitetura-steering-committee/gemini-wH0Izp1w.md`
+- — **2026-08-06** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-08-06_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-Fl4QW894.md`
+- — **2026-08-06** · Novo AE <> dados → `_raw/reunioes/2026-08-06_novo-ae-dados/gemini-mfuqjOdQ.md`
+- 🎙 **2026-08-06** · Weekly - [Change Management] → `_raw/reunioes/2026-08-06_weekly-change-management/gemini-8JXUcxT8.md`
+- — **2026-08-06** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-08-06_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-mZZqdmO0.md`
+- 🎙 **2026-08-06** · [Monthly] Contracts x Components KTLO → `_raw/reunioes/2026-08-06_monthly-contracts-x-components-ktlo/gemini-EIi2pxs4.md`
+- 🎙 **2026-08-06** · [Trust] Daily → `_raw/reunioes/2026-08-06_trust-daily/gemini-7zuoecjA.md`
+- — **2026-08-07** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-08-07_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-uQhWfE60.md`
+- 🎙 **2026-08-07** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-08-07_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-4AVeqXOA.md`
+- — **2026-08-07** · GT Estratégico Novo AE → `_raw/reunioes/2026-08-07_gt-estrategico-novo-ae/gemini-bIbv7ZzY.md`
+- — **2026-08-07** · Sync Eng BUs → `_raw/reunioes/2026-08-07_sync-eng-bus/gemini-I5tFzmks.md`
+- 🎙 **2026-08-07** · [Contracts] Daily → `_raw/reunioes/2026-08-07_contracts-daily/gemini-EdF9NTC4.md`
+- 🎙 **2026-08-07** · [Trust] Daily → `_raw/reunioes/2026-08-07_trust-daily/gemini-bUEdDqMQ.md`
+- 🎙 **2026-08-10** · <AF-SD> Planning → `_raw/reunioes/2026-08-10_af-sd-planning/gemini-Oxl-WITY.md`
+- 🎙 **2026-08-10** · Agent Autonomo de manutenção → `_raw/reunioes/2026-08-10_agent-autonomo-de-manutencao/gemini-fk20fzzc.md`
+- 🎙 **2026-08-10** · Agentes de IA para KTLO → `_raw/reunioes/2026-08-10_agentes-de-ia-para-ktlo/gemini-e2K8fPhQ.md`
+- 🎙 **2026-08-10** · Alinhamento material MR Arquitetura → `_raw/reunioes/2026-08-10_alinhamento-material-mr-arquitetura/gemini-Qxtdqb74.md`
+- 🎙 **2026-08-10** · Integração AI Factory x Modernização → `_raw/reunioes/2026-08-10_integracao-ai-factory-x-modernizacao/gemini-Cg__XKJo.md`
+- 🎙 **2026-08-10** · ProdTech AllHands → `_raw/reunioes/2026-08-10_prodtech-allhands/gemini-a-jBqhus.md`
+- 🎙 **2026-08-10** · [Contracts] Daily → `_raw/reunioes/2026-08-10_contracts-daily/gemini-hxeRdBcM.md`
+- 🎙 **2026-08-10** · [Orchestration] Daily → `_raw/reunioes/2026-08-10_orchestration-daily/gemini-LeJS1NNU.md`
+- 🎙 **2026-08-10** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-08-10_orchestration-refinamento-tecnico/gemini-UrrxeXO4.md`
+- 🎙 **2026-08-10** · [Trust] Daily → `_raw/reunioes/2026-08-10_trust-daily/gemini-fC1Cq6ag.md`
+- 🎙 **2026-08-10** · core-component- tech alignment → `_raw/reunioes/2026-08-10_core-component-tech-alignment/gemini-mv5Tyo4E.md`
+- — **2026-08-11** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-08-11_alinhamento-novo-ae-prodtech-e-design/gemini-nByJQFEY.md`
+- — **2026-08-11** · Alinhamento Semanal → `_raw/reunioes/2026-08-11_alinhamento-semanal/gemini-Cdz5oTuM.md`
+- — **2026-08-11** · Aurelio / Eduardo → `_raw/reunioes/2026-08-11_aurelio-eduardo/gemini---63eT7A.md`
+- 🎙 **2026-08-11** · Comitê Engineering Leadership → `_raw/reunioes/2026-08-11_comite-engineering-leadership/gemini-PpESAMws.md`
+- 🎙 **2026-08-11** · Comitê Engineering Leadership → `_raw/reunioes/2026-08-11_comite-engineering-leadership/gemini-TuMLozgA.md`
+- — **2026-08-11** · Novo AE - crédito e risco → `_raw/reunioes/2026-08-11_novo-ae-credito-e-risco/gemini-wfCP6XHM.md`
+- — **2026-08-11** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-08-11_semanal-cj-tools-business-platform/gemini-5mfws9Yc.md`
+- — **2026-08-11** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-08-11_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-1_nuUOxM.md`
+- 🎙 **2026-08-11** · [Contracts] Daily → `_raw/reunioes/2026-08-11_contracts-daily/gemini-vmvh1SaE.md`
+- 🎙 **2026-08-11** · [Trust] Daily → `_raw/reunioes/2026-08-11_trust-daily/gemini-HCOSp5Zk.md`
+- 🎙 **2026-08-11** · [Trust] Daily → `_raw/reunioes/2026-08-11_trust-daily/gemini-Jrjxf2kY.md`
+- 🎙 **2026-08-12** · Bloqueio de Eventos CDP → `_raw/reunioes/2026-08-12_bloqueio-de-eventos-cdp/gemini-67zItLok.md`
+- 🎙 **2026-08-12** · Check point Modernização → `_raw/reunioes/2026-08-12_check-point-modernizacao/gemini-CThdki9E.md`
+- 🎙 **2026-08-12** · Checkpoint - Consent API → `_raw/reunioes/2026-08-12_checkpoint-consent-api/gemini-K0xZQuCE.md`
+- 🎙 **2026-08-12** · Checkpoint Mid-year: Modernização AE → `_raw/reunioes/2026-08-12_checkpoint-mid-year-modernizacao-ae/gemini-WOxKmzmU.md`
+- 🎙 **2026-08-12** · Checkpoint: Pré AllHands → `_raw/reunioes/2026-08-12_checkpoint-pre-allhands/gemini-SQ4iUHRw.md`
+- 🎙 **2026-08-12** · Gestao de certificados - Mapeamento/Processo → `_raw/reunioes/2026-08-12_gestao-de-certificados-mapeamento-processo/gemini-VQ-04BXQ.md`
+- 🎙 **2026-08-12** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-08-12_semanal-creditas-kanastra/gemini-DJuPWOLQ.md`
+- 🎙 **2026-08-12** · [Contracts] Daily → `_raw/reunioes/2026-08-12_contracts-daily/gemini-itCAtXDY.md`
+- 🎙 **2026-08-12** · [Contracts] Planning → `_raw/reunioes/2026-08-12_contracts-planning/gemini-y7mqJ0ag.md`
+- — **2026-08-12** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-08-12_orchestration-refinamento-tecnico/gemini-e6K_jYFg.md`
+- 🎙 **2026-08-13** · Arquitetura - Pós-originação → `_raw/reunioes/2026-08-13_arquitetura-pos-originacao/gemini-bNO8IwoI.md`
+- — **2026-08-13** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-08-13_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-yzMqiFeU.md`
+- — **2026-08-13** · Comitê FinOps - Sync → `_raw/reunioes/2026-08-13_comite-finops-sync/gemini-4Ck9826A.md`
+- — **2026-08-13** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-13_daily-cj-tools-backoffice-platform-squad/gemini-un-7Q5RI.md`
+- 🎙 **2026-08-13** · Mapeamento → `_raw/reunioes/2026-08-13_mapeamento/gemini-0gCnKA3U.md`
+- 🎙 **2026-08-13** · [Contracts] Daily → `_raw/reunioes/2026-08-13_contracts-daily/gemini-_xMVaOgA.md`
+- 🎙 **2026-08-13** · [Monthly] Contracts x Components KTLO → `_raw/reunioes/2026-08-13_monthly-contracts-x-components-ktlo/gemini-JLRftdvE.md`
+- 🎙 **2026-08-13** · [Orchestration] Daily → `_raw/reunioes/2026-08-13_orchestration-daily/gemini-KfHTRrto.md`
+- 🎙 **2026-08-13** · [Trust] Daily → `_raw/reunioes/2026-08-13_trust-daily/gemini-sV4abCJ8.md`
+- 🎙 **2026-08-14** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-08-14_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-sMblexiM.md`
+- 🎙 **2026-08-14** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-08-14_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-RF10RC6U.md`
+- — **2026-08-14** · GT Estratégico Novo AE → `_raw/reunioes/2026-08-14_gt-estrategico-novo-ae/gemini-LCNr9O-g.md`
+- 🎙 **2026-08-14** · Mapeamento → `_raw/reunioes/2026-08-14_mapeamento/gemini-LRjv9K0Q.md`
+- — **2026-08-14** · Sync Eng BUs → `_raw/reunioes/2026-08-14_sync-eng-bus/gemini-i6kSyRCI.md`
+- 🎙 **2026-08-14** · [Contracts] Daily → `_raw/reunioes/2026-08-14_contracts-daily/gemini-80LO81Yk.md`
+- 🎙 **2026-08-14** · [Trust] Daily → `_raw/reunioes/2026-08-14_trust-daily/gemini-Yh-oBwRM.md`
+- 🎙 **2026-08-14** · [Trust] Daily → `_raw/reunioes/2026-08-14_trust-daily/gemini-UbrOI3b0.md`
+- 🎙 **2026-08-17** · <AF-SD> Brainstorming & Roadmap → `_raw/reunioes/2026-08-17_af-sd-brainstorming-roadmap/gemini-Op1TYM6M.md`
+- — **2026-08-17** · CJ Tools - Objetivo e backlog → `_raw/reunioes/2026-08-17_cj-tools-objetivo-e-backlog/gemini-n2GVl3rk.md`
+- 🎙 **2026-08-17** · Checkpoint - levantamento legado de Benefícios → `_raw/reunioes/2026-08-17_checkpoint-levantamento-legado-de-beneficios/gemini-TnMrSTb8.md`
+- — **2026-08-17** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-17_daily-cj-tools-backoffice-platform-squad/gemini-l3EV-F4s.md`
+- 🎙 **2026-08-17** · FUP - Ambiente de testes → `_raw/reunioes/2026-08-17_fup-ambiente-de-testes/gemini-YwhMD4QQ.md`
+- 🎙 **2026-08-17** · Integração AI Factory x Modernização → `_raw/reunioes/2026-08-17_integracao-ai-factory-x-modernizacao/gemini-IWT9hUNE.md`
+- — **2026-08-17** · Perfis de cliente Auto Equity - Definição de Engenharia → `_raw/reunioes/2026-08-17_perfis-de-cliente-auto-equity-definicao-de-engenharia/gemini-dnstNmbU.md`
+- 🎙 **2026-08-17** · [Contracts] Daily → `_raw/reunioes/2026-08-17_contracts-daily/gemini-VHi4JNtM.md`
+- 🎙 **2026-08-17** · [Orchestration] Daily → `_raw/reunioes/2026-08-17_orchestration-daily/gemini-Cyh6UNXg.md`
+- 🎙 **2026-08-17** · [Trust] Daily → `_raw/reunioes/2026-08-17_trust-daily/gemini-J2ScM7iA.md`
+- 🎙 **2026-08-17** · core-component- tech alignment → `_raw/reunioes/2026-08-17_core-component-tech-alignment/gemini-Kj2KXpKE.md`
+- 🎙 **2026-08-18** · Agente autonomo → `_raw/reunioes/2026-08-18_agente-autonomo/gemini-vdZaNhj0.md`
+- — **2026-08-18** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-08-18_alinhamento-novo-ae-prodtech-e-design/gemini-y-D7PDP8.md`
+- — **2026-08-18** · Alinhamento Semanal → `_raw/reunioes/2026-08-18_alinhamento-semanal/gemini-UoFtNc1c.md`
+- — **2026-08-18** · Aurelio / Eduardo → `_raw/reunioes/2026-08-18_aurelio-eduardo/gemini-nn8atkJA.md`
+- 🎙 **2026-08-18** · Checkpoint final - visão modernização de Benefícios → `_raw/reunioes/2026-08-18_checkpoint-final-visao-modernizacao-de-beneficios/gemini-2xJa67YE.md`
+- 🎙 **2026-08-18** · Comitê Engineering Leadership → `_raw/reunioes/2026-08-18_comite-engineering-leadership/gemini-glUdMdbs.md`
+- — **2026-08-18** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-18_daily-cj-tools-backoffice-platform-squad/gemini-IL6bRSsg.md`
+- — **2026-08-18** · Novo AE - crédito e risco → `_raw/reunioes/2026-08-18_novo-ae-credito-e-risco/gemini-FXLKNQ_8.md`
+- — **2026-08-18** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-08-18_semanal-cj-tools-business-platform/gemini-tmluLAfQ.md`
+- — **2026-08-18** · [CJ Tools] Refinamento → `_raw/reunioes/2026-08-18_cj-tools-refinamento/gemini-kE99Wx5M.md`
+- — **2026-08-18** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-08-18_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-NGv3rc7c.md`
+- 🎙 **2026-08-18** · [Contracts] Daily → `_raw/reunioes/2026-08-18_contracts-daily/gemini-dAnXNB7M.md`
+- 🎙 **2026-08-18** · [Trust] Daily → `_raw/reunioes/2026-08-18_trust-daily/gemini-IXbEgf1Y.md`
+- 🎙 **2026-08-19** · Check point Modernização → `_raw/reunioes/2026-08-19_check-point-modernizacao/gemini-H9cK9TcM.md`
+- 🎙 **2026-08-19** · Check point Modernização → `_raw/reunioes/2026-08-19_check-point-modernizacao/gemini-u_lZbJdQ.md`
+- 🎙 **2026-08-19** · Checkpoint - Consent API → `_raw/reunioes/2026-08-19_checkpoint-consent-api/gemini-7zrQKNFU.md`
+- — **2026-08-19** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-19_daily-cj-tools-backoffice-platform-squad/gemini-Ofs-PIiE.md`
+- 🎙 **2026-08-19** · Mapeamento → `_raw/reunioes/2026-08-19_mapeamento/gemini-xxo3XWKc.md`
+- 🎙 **2026-08-19** · Technology Leadership Sync → `_raw/reunioes/2026-08-19_technology-leadership-sync/gemini-OQjrFtWc.md`
+- 🎙 **2026-08-19** · [Contracts] Daily → `_raw/reunioes/2026-08-19_contracts-daily/gemini-5phQ01vE.md`
+- 🎙 **2026-08-19** · [Orchestration] Daily → `_raw/reunioes/2026-08-19_orchestration-daily/gemini-rqlownCc.md`
+- 🎙 **2026-08-19** · [Trust] Daily → `_raw/reunioes/2026-08-19_trust-daily/gemini-oM56pxFc.md`
+- 🎙 **2026-08-19** · [Trust] Planning → `_raw/reunioes/2026-08-19_trust-planning/gemini-5eLOjuWs.md`
+- 🎙 **2026-08-20** · Appsec e safe-settings → `_raw/reunioes/2026-08-20_appsec-e-safe-settings/gemini-YC4MKwKA.md`
+- — **2026-08-20** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-08-20_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-NO4E_sMg.md`
+- — **2026-08-20** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-20_daily-cj-tools-backoffice-platform-squad/gemini-kY49jKX8.md`
+- — **2026-08-20** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-08-20_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-nSZ_AtS4.md`
+- — **2026-08-20** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-08-20_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-hERPBCUU.md`
+- 🎙 **2026-08-20** · [Contracts] Daily → `_raw/reunioes/2026-08-20_contracts-daily/gemini-Wm0HYbxA.md`
+- 🎙 **2026-08-20** · [Orchestration] Daily → `_raw/reunioes/2026-08-20_orchestration-daily/gemini-JoBue2n4.md`
+- 🎙 **2026-08-20** · [Trust] Daily → `_raw/reunioes/2026-08-20_trust-daily/gemini-aTjSkzyE.md`
+- — **2026-08-21** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-08-21_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-nRBSWrfI.md`
+- 🎙 **2026-08-21** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-21_daily-cj-tools-backoffice-platform-squad/gemini-ZG5UeeFA.md`
+- 🎙 **2026-08-21** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-08-21_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-1JCGPovo.md`
+- 🎙 **2026-08-21** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-08-21_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-NJk_BgaM.md`
+- — **2026-08-21** · GT Estratégico Novo AE → `_raw/reunioes/2026-08-21_gt-estrategico-novo-ae/gemini-oobHTb_0.md`
+- 🎙 **2026-08-21** · Mapeamento → `_raw/reunioes/2026-08-21_mapeamento/gemini-sQEtCAX0.md`
+- — **2026-08-21** · Sync Eng BUs → `_raw/reunioes/2026-08-21_sync-eng-bus/gemini-Xlkcu8XM.md`
+- 🎙 **2026-08-21** · Weekly - [Change Management] → `_raw/reunioes/2026-08-21_weekly-change-management/gemini-01VkkMYQ.md`
+- 🎙 **2026-08-21** · [Contracts] Daily → `_raw/reunioes/2026-08-21_contracts-daily/gemini-8km9TgL4.md`
+- 🎙 **2026-08-21** · [Trust] Daily → `_raw/reunioes/2026-08-21_trust-daily/gemini-SrDvYwI0.md`
+- 🎙 **2026-08-24** · <AF-SD> Planning → `_raw/reunioes/2026-08-24_af-sd-planning/gemini-B6F8eySc.md`
+- 🎙 **2026-08-24** · Agentes de IA para KTLO → `_raw/reunioes/2026-08-24_agentes-de-ia-para-ktlo/gemini-QKEwPy8c.md`
+- 🎙 **2026-08-24** · Alinhamento Semanal → `_raw/reunioes/2026-08-24_alinhamento-semanal/gemini-wye341RI.md`
+- 🎙 **2026-08-24** · Aurelio / Mateus → `_raw/reunioes/2026-08-24_aurelio-mateus/gemini-otqauPZA.md`
+- — **2026-08-24** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-24_daily-cj-tools-backoffice-platform-squad/gemini-xs8l4NtY.md`
+- 🎙 **2026-08-24** · Guidance de observabilidade → `_raw/reunioes/2026-08-24_guidance-de-observabilidade/gemini-3neyoww0.md`
+- 🎙 **2026-08-24** · Meeting started → `_raw/reunioes/2026-08-24_meeting-started-2026-08-24-14-09-gmt-03-00-notes-by-gemini/gemini-1LfIF9t4.md`
+- 🎙 **2026-08-24** · [Contracts] Daily → `_raw/reunioes/2026-08-24_contracts-daily/gemini-cnSPpiws.md`
+- 🎙 **2026-08-24** · [Orchestration] Daily → `_raw/reunioes/2026-08-24_orchestration-daily/gemini-PNI2HZBw.md`
+- 🎙 **2026-08-24** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-08-24_orchestration-refinamento-tecnico/gemini-s5UXptb4.md`
+- 🎙 **2026-08-24** · [Trust] Daily → `_raw/reunioes/2026-08-24_trust-daily/gemini-dzm4rAXU.md`
+- 🎙 **2026-08-24** · core-component- tech alignment → `_raw/reunioes/2026-08-24_core-component-tech-alignment/gemini-yP8Ks5a8.md`
+- — **2026-08-25** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-08-25_alinhamento-novo-ae-prodtech-e-design/gemini-_b2jqigg.md`
+- — **2026-08-25** · Aurelio / Eduardo → `_raw/reunioes/2026-08-25_aurelio-eduardo/gemini-xGpVyJco.md`
+- — **2026-08-25** · Comitê ProdTech Leadership → `_raw/reunioes/2026-08-25_comite-prodtech-leadership/gemini-vDSoNd5k.md`
+- — **2026-08-25** · Comitê ProdTech Leadership → `_raw/reunioes/2026-08-25_comite-prodtech-leadership/gemini-1Br_bwHU.md`
+- — **2026-08-25** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-25_daily-cj-tools-backoffice-platform-squad/gemini-D6p2X_-E.md`
+- — **2026-08-25** · Novo AE - crédito e risco → `_raw/reunioes/2026-08-25_novo-ae-credito-e-risco/gemini-0ej6BTVc.md`
+- — **2026-08-25** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-08-25_semanal-cj-tools-business-platform/gemini-y95vqflA.md`
+- — **2026-08-25** · [CJ Tools] Refinamento → `_raw/reunioes/2026-08-25_cj-tools-refinamento/gemini-S3WIl6Lg.md`
+- 🎙 **2026-08-25** · [Contracts] Daily → `_raw/reunioes/2026-08-25_contracts-daily/gemini-ieACcpok.md`
+- 🎙 **2026-08-25** · [Home] Fluxo as IS | To be Contracts → `_raw/reunioes/2026-08-25_home-fluxo-as-is-to-be-contracts/gemini-INA9dOgQ.md`
+- 🎙 **2026-08-25** · [Orchestration] Daily → `_raw/reunioes/2026-08-25_orchestration-daily/gemini-MKHm0nbs.md`
+- 🎙 **2026-08-25** · [Trust] Daily → `_raw/reunioes/2026-08-25_trust-daily/gemini-DohGpgSE.md`
+- 🎙 **2026-08-25** · [Trust] Refinamento (Discovery, negócio, técnico, PRD) → `_raw/reunioes/2026-08-25_trust-refinamento-discovery-negocio-tecnico-prd/gemini-ygF4rOLg.md`
+- 🎙 **2026-08-26** · Check point Modernização → `_raw/reunioes/2026-08-26_check-point-modernizacao/gemini-y9K_bCCw.md`
+- 🎙 **2026-08-26** · Check point Modernização → `_raw/reunioes/2026-08-26_check-point-modernizacao/gemini-eAklcizg.md`
+- — **2026-08-26** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-26_daily-cj-tools-backoffice-platform-squad/gemini-CKpkydAU.md`
+- 🎙 **2026-08-26** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-08-26_semanal-creditas-kanastra/gemini-LHyaiwkY.md`
+- 🎙 **2026-08-26** · [Contracts] Daily → `_raw/reunioes/2026-08-26_contracts-daily/gemini-XHXsnpdc.md`
+- 🎙 **2026-08-26** · [Contracts] Planning → `_raw/reunioes/2026-08-26_contracts-planning/gemini-2Deyutn4.md`
+- — **2026-08-26** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-08-26_orchestration-refinamento-tecnico/gemini-cxVtkYGU.md`
+- 🎙 **2026-08-26** · [Trust] Daily → `_raw/reunioes/2026-08-26_trust-daily/gemini-H0GDkNr4.md`
+- 🎙 **2026-08-27** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-08-27_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-dtvLLKs8.md`
+- — **2026-08-27** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-27_daily-cj-tools-backoffice-platform-squad/gemini-Jn99EDr4.md`
+- — **2026-08-27** · Quinzenal Estruturação e Reestruturação <> Business Platform → `_raw/reunioes/2026-08-27_quinzenal-estruturacao-e-reestruturacao-business-platform/gemini-BUHfyqYY.md`
+- 🎙 **2026-08-27** · SOZO - Estratégia AI → `_raw/reunioes/2026-08-27_sozo-estrategia-ai/gemini-teFKg9VA.md`
+- 🎙 **2026-08-27** · Weekly - [Change Management] → `_raw/reunioes/2026-08-27_weekly-change-management/gemini-3hrZCAxo.md`
+- — **2026-08-27** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-08-27_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-HPBDfrSg.md`
+- 🎙 **2026-08-27** · [Contracts] Daily → `_raw/reunioes/2026-08-27_contracts-daily/gemini-pzLKnZ28.md`
+- 🎙 **2026-08-27** · [Monthly] Trust x Components KTLO → `_raw/reunioes/2026-08-27_monthly-trust-x-components-ktlo/gemini-3TH2XlAw.md`
+- 🎙 **2026-08-27** · [Trust] Daily → `_raw/reunioes/2026-08-27_trust-daily/gemini-bU4tq6k0.md`
+- 🎙 **2026-08-28** · Apresentação Opt-in (Consent API) → `_raw/reunioes/2026-08-28_apresentacao-opt-in-consent-api/gemini-ogO6JoxU.md`
+- 🎙 **2026-08-28** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-08-28_daily-cj-tools-backoffice-platform-squad/gemini-GpqHTCKw.md`
+- 🎙 **2026-08-28** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-08-28_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-J7c74xIo.md`
+- 🎙 **2026-08-28** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-08-28_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-Dk2hY8bM.md`
+- — **2026-08-28** · GT Estratégico Novo AE → `_raw/reunioes/2026-08-28_gt-estrategico-novo-ae/gemini-AyzuP70M.md`
+- 🎙 **2026-08-28** · Steering Committee: Accounts & OptIns → `_raw/reunioes/2026-08-28_steering-committee-accounts-optins/gemini-ojanHuaQ.md`
+- — **2026-08-28** · Sync Eng BUs → `_raw/reunioes/2026-08-28_sync-eng-bus/gemini-Lwm5XSvo.md`
+- 🎙 **2026-08-28** · [Contracts] Daily → `_raw/reunioes/2026-08-28_contracts-daily/gemini-B4lpQ0Eg.md`
+- 🎙 **2026-08-28** · [Trust] Daily → `_raw/reunioes/2026-08-28_trust-daily/gemini-qTrQAiYY.md`
+- 🎙 **2026-08-31** · <AF-SD> Planning → `_raw/reunioes/2026-08-31_af-sd-planning/gemini-6ooasc-A.md`
+- 🎙 **2026-08-31** · [Contracts] Daily → `_raw/reunioes/2026-08-31_contracts-daily/gemini-WdaFzvHs.md`
+- 🎙 **2026-08-31** · [Trust] Daily → `_raw/reunioes/2026-08-31_trust-daily/gemini-F9Or0HHg.md`
+- 🎙 **2026-08-31** · core-component- tech alignment → `_raw/reunioes/2026-08-31_core-component-tech-alignment/gemini-EqMyZXSc.md`
+
+## 2026-07
+
+- 🎙 **2026-07-01** · Ambiente de testes → `_raw/reunioes/2026-07-01_ambiente-de-testes/gemini-XpE2LSvg.md`
+- 🎙 **2026-07-01** · Ana / Aurelio → `_raw/reunioes/2026-07-01_ana-aurelio/gemini-ETT8aQzY.md`
+- 🎙 **2026-07-01** · Aurelio / Hugo → `_raw/reunioes/2026-07-01_aurelio-hugo/gemini-JsRTeZ98.md`
+- — **2026-07-01** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-07-01_daily-cj-tools-backoffice-platform-squad/gemini-3HXV71xM.md`
+- 🎙 **2026-07-01** · FinCore + Projeto Kanastra → `_raw/reunioes/2026-07-01_fincore-projeto-kanastra/gemini-RXB6Fb5c.md`
+- 🎙 **2026-07-01** · [Contracts] Daily → `_raw/reunioes/2026-07-01_contracts-daily/gemini-xrGDoc6U.md`
+- 🎙 **2026-07-01** · [Contracts] Planning → `_raw/reunioes/2026-07-01_contracts-planning/gemini-qvbplFGI.md`
+- 🎙 **2026-07-01** · [Contracts] Planning → `_raw/reunioes/2026-07-01_contracts-planning/gemini-TcR5TEvQ.md`
+- 🎙 **2026-07-01** · [Trust] Daily → `_raw/reunioes/2026-07-01_trust-daily/gemini-d7OVIAsQ.md`
+- 🎙 **2026-07-02** · AI Software Developer (plano Q3) → `_raw/reunioes/2026-07-02_ai-software-developer-plano-q3/gemini-PuAuS4tA.md`
+- 🎙 **2026-07-02** · Aurelio / Renato → `_raw/reunioes/2026-07-02_aurelio-renato/gemini-5BQXhU0Y.md`
+- — **2026-07-02** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-07-02_daily-cj-tools-backoffice-platform-squad/gemini-g_Gd-gnw.md`
+- 🎙 **2026-07-02** · Débitos veiculares → `_raw/reunioes/2026-07-02_debitos-veiculares/gemini-xnAIyhG0.md`
+- 🎙 **2026-07-02** · Fluxo pagamento → `_raw/reunioes/2026-07-02_fluxo-pagamento/gemini-WbgmCIpo.md`
+- 🎙 **2026-07-02** · Meeting started → `_raw/reunioes/2026-07-02_meeting-started-2026-07-02-15-18-cest-notes-by-gemini/gemini-Rzg8M-wY.md`
+- — **2026-07-02** · Novo AE <> dados → `_raw/reunioes/2026-07-02_novo-ae-dados/gemini-g0oDDWkg.md`
+- 🎙 **2026-07-02** · Quinzenal Estruturação e Reestruturação <> Business Platform → `_raw/reunioes/2026-07-02_quinzenal-estruturacao-e-reestruturacao-business-platform/gemini-lCMibg9E.md`
+- 🎙 **2026-07-02** · Teste integrado 2o Milestone - novos componentes → `_raw/reunioes/2026-07-02_teste-integrado-2o-milestone-novos-componentes/gemini-ETZZnLBk.md`
+- 🎙 **2026-07-02** · Weekly - [Change Management] → `_raw/reunioes/2026-07-02_weekly-change-management/gemini-TgWq1EOE.md`
+- 🎙 **2026-07-02** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-07-02_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-fDgQzcVQ.md`
+- 🎙 **2026-07-02** · [Contracts] Daily → `_raw/reunioes/2026-07-02_contracts-daily/gemini--B0SVV9o.md`
+- — **2026-07-03** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-07-03_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-ZtW2YQmU.md`
+- — **2026-07-03** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-07-03_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-LGR2xYkA.md`
+- 🎙 **2026-07-03** · Débitos Nova Arquitetura → `_raw/reunioes/2026-07-03_debitos-nova-arquitetura/gemini-S0A-9MZI.md`
+- — **2026-07-03** · GT Estratégico Novo AE → `_raw/reunioes/2026-07-03_gt-estrategico-novo-ae/gemini-9zzPG48A.md`
+- 🎙 **2026-07-03** · Incidente 26/06 - Passagem de Conhecimento → `_raw/reunioes/2026-07-03_incidente-26-06-passagem-de-conhecimento/gemini-bcI6HqS0.md`
+- 🎙 **2026-07-03** · Meeting started → `_raw/reunioes/2026-07-03_meeting-started-2026-07-03-18-25-cest-notes-by-gemini/gemini-tC2SslMA.md`
+- — **2026-07-03** · Sync Eng BUs → `_raw/reunioes/2026-07-03_sync-eng-bus/gemini-wuKzTZjk.md`
+- 🎙 **2026-07-03** · [Contracts] Daily → `_raw/reunioes/2026-07-03_contracts-daily/gemini-LOhWDVkU.md`
+- 🎙 **2026-07-03** · [Orchestration] Daily → `_raw/reunioes/2026-07-03_orchestration-daily/gemini-KrZ8UVmM.md`
+- 🎙 **2026-07-03** · [Trust] Daily → `_raw/reunioes/2026-07-03_trust-daily/gemini-6tCQKltM.md`
+- 🎙 **2026-07-03** · [to be confirmed] FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-03_to-be-confirmed-fup-semanal-aprofundamento-projeto-kanastra-/gemini-FPSaqZrE.md`
+- — **2026-07-06** · Asset - Garantias de Consignado → `_raw/reunioes/2026-07-06_asset-garantias-de-consignado/gemini-g_nhW4HI.md`
+- 🎙 **2026-07-06** · Fluxo técnico débitos veiculares → `_raw/reunioes/2026-07-06_fluxo-tecnico-debitos-veiculares/gemini-Rr1ng4Dg.md`
+- 🎙 **2026-07-06** · Jornada de consideração → `_raw/reunioes/2026-07-06_jornada-de-consideracao/gemini-McHRwZXE.md`
+- 🎙 **2026-07-06** · Luccas / Aurelio → `_raw/reunioes/2026-07-06_luccas-aurelio/gemini-sDVtouTI.md`
+- 🎙 **2026-07-06** · Outputs política débitos veiculares → `_raw/reunioes/2026-07-06_outputs-politica-debitos-veiculares/gemini-MWp0OdgM.md`
+- 🎙 **2026-07-06** · Rafael / Aurelio - Café → `_raw/reunioes/2026-07-06_rafael-aurelio-cafe/gemini-A5dUmwrc.md`
+- 🎙 **2026-07-06** · Rentals <> Creditas → `_raw/reunioes/2026-07-06_rentals-creditas/gemini-Wpzp4u5A.md`
+- 🎙 **2026-07-06** · [Contracts] Daily → `_raw/reunioes/2026-07-06_contracts-daily/gemini-k7tUMmfM.md`
+- 🎙 **2026-07-06** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-07-06_orchestration-refinamento-tecnico/gemini-q4XzRq0E.md`
+- 🎙 **2026-07-06** · [Trust] Planning → `_raw/reunioes/2026-07-06_trust-planning/gemini-2KUMwc7o.md`
+- 🎙 **2026-07-06** · core-component- tech alignment → `_raw/reunioes/2026-07-06_core-component-tech-alignment/gemini-_RGhngCw.md`
+- — **2026-07-07** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-07-07_alinhamento-novo-ae-prodtech-e-design/gemini-kJOCbHnk.md`
+- — **2026-07-07** · Alinhamento Semanal → `_raw/reunioes/2026-07-07_alinhamento-semanal/gemini-bAbFx0hA.md`
+- — **2026-07-07** · Aurelio / Eduardo → `_raw/reunioes/2026-07-07_aurelio-eduardo/gemini-_mNJ26io.md`
+- 🎙 **2026-07-07** · Aurelio / Renato → `_raw/reunioes/2026-07-07_aurelio-renato/gemini-Hx4zOuys.md`
+- 🎙 **2026-07-07** · Comitê Engineering Leadership → `_raw/reunioes/2026-07-07_comite-engineering-leadership/gemini-GRdPPIzg.md`
+- 🎙 **2026-07-07** · Comitê Engineering Leadership → `_raw/reunioes/2026-07-07_comite-engineering-leadership/gemini-A8H0ZXgw.md`
+- — **2026-07-07** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-07-07_daily-cj-tools-backoffice-platform-squad/gemini-ZGI2b78g.md`
+- 🎙 **2026-07-07** · Evolução - Processos de Data Science → `_raw/reunioes/2026-07-07_evolucao-processos-de-data-science/gemini-vGs5-aFI.md`
+- — **2026-07-07** · Novo AE - crédito e risco → `_raw/reunioes/2026-07-07_novo-ae-credito-e-risco/gemini-2-JzgPc0.md`
+- 🎙 **2026-07-07** · [Acq + AE] Evolução Novo AE → `_raw/reunioes/2026-07-07_acq-ae-evolucao-novo-ae/gemini-_sS8XNuM.md`
+- 🎙 **2026-07-07** · [Contracts] Daily → `_raw/reunioes/2026-07-07_contracts-daily/gemini-sothIONA.md`
+- 🎙 **2026-07-07** · [Trust] Daily → `_raw/reunioes/2026-07-07_trust-daily/gemini-V4uI7uW4.md`
+- 🎙 **2026-07-07** · [Trust] Retrospectiva → `_raw/reunioes/2026-07-07_trust-retrospectiva/gemini-7qsu-jY8.md`
+- — **2026-07-08** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-07-08_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-emZmXSkA.md`
+- 🎙 **2026-07-08** · Checkpoint Mid-year: Modernização AE → `_raw/reunioes/2026-07-08_checkpoint-mid-year-modernizacao-ae/gemini-FPUXSZTQ.md`
+- 🎙 **2026-07-08** · Checkpoint Mid-year: Modernização AE → `_raw/reunioes/2026-07-08_checkpoint-mid-year-modernizacao-ae/gemini-_IuHaOT4.md`
+- — **2026-07-08** · Comitê FinOps - Sync → `_raw/reunioes/2026-07-08_comite-finops-sync/gemini-H8LMHyZQ.md`
+- — **2026-07-08** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-07-08_daily-cj-tools-backoffice-platform-squad/gemini-5O5zJHGk.md`
+- 🎙 **2026-07-08** · Renato / Aurelio → `_raw/reunioes/2026-07-08_renato-aurelio/gemini-ZyBQKkdU.md`
+- — **2026-07-08** · Repasse processos Natan → `_raw/reunioes/2026-07-08_repasse-processos-natan/gemini-75e7yltE.md`
+- — **2026-07-08** · Repasse processos Natan → `_raw/reunioes/2026-07-08_repasse-processos-natan/gemini-Fo1C7MNA.md`
+- 🎙 **2026-07-08** · [Contracts] Daily → `_raw/reunioes/2026-07-08_contracts-daily/gemini-IGkhVjKE.md`
+- 🎙 **2026-07-08** · [Contracts] Planning → `_raw/reunioes/2026-07-08_contracts-planning/gemini--Fiu5U0c.md`
+- 🎙 **2026-07-08** · [MCP]LiteLLM → `_raw/reunioes/2026-07-08_mcp-litellm/gemini-7ufrz34Q.md`
+- — **2026-07-08** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-07-08_orchestration-refinamento-tecnico/gemini-SKDuPJdI.md`
+- 🎙 **2026-07-08** · [Trust] Daily → `_raw/reunioes/2026-07-08_trust-daily/gemini-kL5-C7k0.md`
+- — **2026-07-10** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-07-10_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-17cXT1mM.md`
+- 🎙 **2026-07-10** · Ambiente de testes - plano → `_raw/reunioes/2026-07-10_ambiente-de-testes-plano/gemini-ShULr1E0.md`
+- 🎙 **2026-07-10** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-10_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-6LbICnNg.md`
+- 🎙 **2026-07-10** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-10_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-MiKp0RHc.md`
+- — **2026-07-10** · GT Estratégico Novo AE → `_raw/reunioes/2026-07-10_gt-estrategico-novo-ae/gemini-VKtQ_QkE.md`
+- 🎙 **2026-07-10** · Separação das politicas | Biometria → `_raw/reunioes/2026-07-10_separacao-das-politicas-biometria/gemini-fqM1LU8E.md`
+- — **2026-07-10** · Sync Eng BUs → `_raw/reunioes/2026-07-10_sync-eng-bus/gemini-F-VS8sq8.md`
+- 🎙 **2026-07-10** · [Contracts] Daily → `_raw/reunioes/2026-07-10_contracts-daily/gemini-8S0iGKBs.md`
+- 🎙 **2026-07-10** · [Trust] Daily → `_raw/reunioes/2026-07-10_trust-daily/gemini-IvFTvqzQ.md`
+- 🎙 **2026-07-10** · [to be confirmed] FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-10_to-be-confirmed-fup-semanal-aprofundamento-projeto-kanastra-/gemini-EGf7B1Cs.md`
+- 🎙 **2026-07-13** · Arquitetura evolução componente débitos veiculares → `_raw/reunioes/2026-07-13_arquitetura-evolucao-componente-debitos-veiculares/gemini-lPLs_4p0.md`
+- — **2026-07-13** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-07-13_daily-cj-tools-backoffice-platform-squad/gemini-bWRQtRdE.md`
+- 🎙 **2026-07-13** · Iniciativas Otimização de Cessão + Kanastra → `_raw/reunioes/2026-07-13_iniciativas-otimizacao-de-cessao-kanastra/gemini-GlRyW-24.md`
+- 🎙 **2026-07-13** · [Contracts] Daily → `_raw/reunioes/2026-07-13_contracts-daily/gemini-hpbK6Uns.md`
+- 🎙 **2026-07-13** · [Online] Fala, People: Remuneração & Reconhecimentos | Heads+ → `_raw/reunioes/2026-07-13_online-fala-people-remuneracao-reconhecimentos-heads/gemini-Q6os9t78.md`
+- 🎙 **2026-07-13** · [Trust] Daily → `_raw/reunioes/2026-07-13_trust-daily/gemini-aUClp1f8.md`
+- 🎙 **2026-07-13** · core-component- tech alignment → `_raw/reunioes/2026-07-13_core-component-tech-alignment/gemini-nTe8O-D0.md`
+- — **2026-07-14** · Aurelio / Eduardo → `_raw/reunioes/2026-07-14_aurelio-eduardo/gemini-IsV-rTVE.md`
+- 🎙 **2026-07-14** · Comitê Engineering Leadership → `_raw/reunioes/2026-07-14_comite-engineering-leadership/gemini--rrwSIp0.md`
+- 🎙 **2026-07-14** · Comitê Engineering Leadership → `_raw/reunioes/2026-07-14_comite-engineering-leadership/gemini-p8rW4FWM.md`
+- — **2026-07-14** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-07-14_daily-cj-tools-backoffice-platform-squad/gemini-3PbEoGFM.md`
+- 🎙 **2026-07-14** · Jornada de consideração - discussão 2 → `_raw/reunioes/2026-07-14_jornada-de-consideracao-discussao-2/gemini-uX0GsMNs.md`
+- 🎙 **2026-07-14** · Meeting started → `_raw/reunioes/2026-07-14_meeting-started-2026-07-14-19-52-cest-notes-by-gemini/gemini-JbGp3xi4.md`
+- — **2026-07-14** · Novo AE - crédito e risco → `_raw/reunioes/2026-07-14_novo-ae-credito-e-risco/gemini-8p9Zaky0.md`
+- 🎙 **2026-07-14** · Papo de Desenho Técnico l AI Factory Nova Arquitetura → `_raw/reunioes/2026-07-14_papo-de-desenho-tecnico-l-ai-factory-nova-arquitetura/gemini-pbRHL-Pw.md`
+- 🎙 **2026-07-14** · [Acq + AE] Evolução Novo AE → `_raw/reunioes/2026-07-14_acq-ae-evolucao-novo-ae/gemini-MHR3SpBE.md`
+- 🎙 **2026-07-14** · [Contracts] Daily → `_raw/reunioes/2026-07-14_contracts-daily/gemini-0JwqiWM8.md`
+- 🎙 **2026-07-14** · [Trust] Daily → `_raw/reunioes/2026-07-14_trust-daily/gemini-Bx7-yNAw.md`
+- 🎙 **2026-07-14** · [Trust] Planning → `_raw/reunioes/2026-07-14_trust-planning/gemini-ofXgFQn0.md`
+- 🎙 **2026-07-15** · Checkpoint Mid-year: Modernização AE → `_raw/reunioes/2026-07-15_checkpoint-mid-year-modernizacao-ae/gemini-uvmFEJz4.md`
+- 🎙 **2026-07-15** · Checkpoint Modernização → `_raw/reunioes/2026-07-15_checkpoint-modernizacao/gemini-5gzS9NV0.md`
+- 🎙 **2026-07-15** · Checkpoint Modernização → `_raw/reunioes/2026-07-15_checkpoint-modernizacao/gemini-zeNUMbMo.md`
+- 🎙 **2026-07-15** · Pré-calibração - JR, PL, SR → `_raw/reunioes/2026-07-15_pre-calibracao-jr-pl-sr/gemini-hc3w_qdk.md`
+- 🎙 **2026-07-15** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-07-15_semanal-creditas-kanastra/gemini-POINopT0.md`
+- 🎙 **2026-07-15** · [Contracts] Daily → `_raw/reunioes/2026-07-15_contracts-daily/gemini-t25sNWjA.md`
+- — **2026-07-15** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-07-15_orchestration-refinamento-tecnico/gemini-rgi99l48.md`
+- — **2026-07-16** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-07-16_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-mvALthlA.md`
+- 🎙 **2026-07-16** · Kanastra - Alinhamento interno → `_raw/reunioes/2026-07-16_kanastra-alinhamento-interno/gemini-DX_cTHME.md`
+- 🎙 **2026-07-16** · Pré-calibração - Plenos e Seniores → `_raw/reunioes/2026-07-16_pre-calibracao-plenos-e-seniores/gemini--Y0yBEk8.md`
+- 🎙 **2026-07-16** · Weekly - [Change Management] → `_raw/reunioes/2026-07-16_weekly-change-management/gemini-vV5eFLFE.md`
+- — **2026-07-16** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-07-16_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-IkFXa184.md`
+- 🎙 **2026-07-16** · [Trust] Daily → `_raw/reunioes/2026-07-16_trust-daily/gemini-QFyznABI.md`
+- — **2026-07-17** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-07-17_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-ghr-Cy_A.md`
+- 🎙 **2026-07-17** · Checkpoint - Ambiente de Testes → `_raw/reunioes/2026-07-17_checkpoint-ambiente-de-testes/gemini-BamdO7WU.md`
+- 🎙 **2026-07-17** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-17_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-u3FrWz2Q.md`
+- 🎙 **2026-07-17** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-17_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-Xq6Z5Qx0.md`
+- — **2026-07-17** · GT Estratégico Novo AE → `_raw/reunioes/2026-07-17_gt-estrategico-novo-ae/gemini-9fm4n5ts.md`
+- 🎙 **2026-07-17** · Novas esteiras - LAP - person: v1 <> v2 <> v2 full → `_raw/reunioes/2026-07-17_novas-esteiras-lap-person-v1-v2-v2-full/gemini-8ZQa82EI.md`
+- — **2026-07-17** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-07-17_semanal-cj-tools-business-platform/gemini-Hk1o0akQ.md`
+- 🎙 **2026-07-17** · [Contracts] Daily → `_raw/reunioes/2026-07-17_contracts-daily/gemini-Ybkh-iHw.md`
+- 🎙 **2026-07-17** · [Trust] Daily → `_raw/reunioes/2026-07-17_trust-daily/gemini-tDt8__t0.md`
+- 🎙 **2026-07-20** · Alinhamento rápido → `_raw/reunioes/2026-07-20_alinhamento-rapido/gemini-WNSZhd3Y.md`
+- — **2026-07-20** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-07-20_daily-cj-tools-backoffice-platform-squad/gemini-5PfX9Ul4.md`
+- 🎙 **2026-07-20** · Meeting started → `_raw/reunioes/2026-07-20_meeting-started-2026-07-20-14-45-cest-notes-by-gemini/gemini-Mp5ZIjNQ.md`
+- 🎙 **2026-07-20** · Renovação Crivo → `_raw/reunioes/2026-07-20_renovacao-crivo/gemini-de1Dr7Fc.md`
+- 🎙 **2026-07-20** · [Contracts] Daily → `_raw/reunioes/2026-07-20_contracts-daily/gemini-yQWdz5Uw.md`
+- 🎙 **2026-07-20** · [Trust] Daily → `_raw/reunioes/2026-07-20_trust-daily/gemini-3pTZAXXs.md`
+- 🎙 **2026-07-20** · core-component- tech alignment → `_raw/reunioes/2026-07-20_core-component-tech-alignment/gemini-6QLb1Eh0.md`
+- — **2026-07-21** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-07-21_alinhamento-novo-ae-prodtech-e-design/gemini-qg9rjckg.md`
+- — **2026-07-21** · Alinhamento Semanal → `_raw/reunioes/2026-07-21_alinhamento-semanal/gemini-Gs-yqpUo.md`
+- 🎙 **2026-07-21** · Arquitetura - Opt-In → `_raw/reunioes/2026-07-21_arquitetura-opt-in/gemini-9CJiTNnA.md`
+- 🎙 **2026-07-21** · Baixa de gravame → `_raw/reunioes/2026-07-21_baixa-de-gravame/gemini-SFknct1k.md`
+- 🎙 **2026-07-21** · Comitê Engineering Leadership → `_raw/reunioes/2026-07-21_comite-engineering-leadership/gemini-pwbW5HnY.md`
+- 🎙 **2026-07-21** · Comitê Engineering Leadership → `_raw/reunioes/2026-07-21_comite-engineering-leadership/gemini-QkZ8zsm8.md`
+- — **2026-07-21** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-07-21_daily-cj-tools-backoffice-platform-squad/gemini-Oy_mHRwQ.md`
+- 🎙 **2026-07-21** · Iniciativa Kanastra → `_raw/reunioes/2026-07-21_iniciativa-kanastra/gemini-BS8tlV3Q.md`
+- 🎙 **2026-07-21** · Jornada de consideração - componentes e skills → `_raw/reunioes/2026-07-21_jornada-de-consideracao-componentes-e-skills/gemini-d3PeTHIg.md`
+- — **2026-07-21** · Novo AE - crédito e risco → `_raw/reunioes/2026-07-21_novo-ae-credito-e-risco/gemini-I1-75Bn4.md`
+- — **2026-07-21** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-07-21_semanal-cj-tools-business-platform/gemini-hxG4ESJI.md`
+- 🎙 **2026-07-21** · [Calibração] Check-In Janeiro/26: Design, PPMA & Product → `_raw/reunioes/2026-07-21_calibracao-check-in-janeiro-26-design-ppma-product/gemini-R7-WitbY.md`
+- 🎙 **2026-07-21** · [Calibração] Check-In Janeiro/26: Design, PPMA & Product → `_raw/reunioes/2026-07-21_calibracao-check-in-janeiro-26-design-ppma-product/gemini--Y4fdygU.md`
+- — **2026-07-21** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-07-21_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-XSWdwH_0.md`
+- 🎙 **2026-07-21** · [Contracts] Daily → `_raw/reunioes/2026-07-21_contracts-daily/gemini-dE1jCSag.md`
+- 🎙 **2026-07-22** · Check point Modernização → `_raw/reunioes/2026-07-22_check-point-modernizacao/gemini-l3SQRWhQ.md`
+- 🎙 **2026-07-22** · Check point Modernização → `_raw/reunioes/2026-07-22_check-point-modernizacao/gemini-QHh21lM8.md`
+- — **2026-07-22** · Comitê FinOps - Sync → `_raw/reunioes/2026-07-22_comite-finops-sync/gemini-hqjljvKg.md`
+- 🎙 **2026-07-22** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-07-22_semanal-creditas-kanastra/gemini-hOcUxfYQ.md`
+- 🎙 **2026-07-22** · [Calibração] Check-In Julho/26: Foundation + InfoSec + IT OPS → `_raw/reunioes/2026-07-22_calibracao-check-in-julho-26-foundation-infosec-it-ops/gemini-7lCTr3s0.md`
+- 🎙 **2026-07-22** · [Contracts] Daily → `_raw/reunioes/2026-07-22_contracts-daily/gemini-UnRzU0Kk.md`
+- — **2026-07-22** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-07-22_orchestration-refinamento-tecnico/gemini-oK8MB1AM.md`
+- 🎙 **2026-07-22** · [Trust] Daily → `_raw/reunioes/2026-07-22_trust-daily/gemini-HiTOV_-Q.md`
+- 🎙 **2026-07-22** · [Trust] Planning → `_raw/reunioes/2026-07-22_trust-planning/gemini-4hauzTBo.md`
+- 🎙 **2026-07-23** · 1:1 - Aurelio / Daniel → `_raw/reunioes/2026-07-23_1-1-aurelio-daniel/gemini-XIibcER4.md`
+- — **2026-07-23** · Aurelio / Eduardo → `_raw/reunioes/2026-07-23_aurelio-eduardo/gemini-ZF09qRUY.md`
+- 🎙 **2026-07-23** · Baixa de gravame → `_raw/reunioes/2026-07-23_baixa-de-gravame/gemini-alny92Uc.md`
+- — **2026-07-23** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-07-23_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-q89ui_Ac.md`
+- 🎙 **2026-07-23** · Projeto MTA → `_raw/reunioes/2026-07-23_projeto-mta/gemini-tz_LQ0Oo.md`
+- 🎙 **2026-07-23** · Remover conta de usuário → `_raw/reunioes/2026-07-23_remover-conta-de-usuario/gemini-HC49Ji1g.md`
+- — **2026-07-23** · Time Comercial no Backoffice → `_raw/reunioes/2026-07-23_time-comercial-no-backoffice/gemini-PZLRTDUg.md`
+- 🎙 **2026-07-23** · [Calibração] Check-In Julho/26: Engineering → `_raw/reunioes/2026-07-23_calibracao-check-in-julho-26-engineering/gemini-h678TVug.md`
+- 🎙 **2026-07-23** · [Contracts] Daily → `_raw/reunioes/2026-07-23_contracts-daily/gemini-9hG3__VQ.md`
+- 🎙 **2026-07-23** · [Trust] Daily → `_raw/reunioes/2026-07-23_trust-daily/gemini-CNeDr_Ec.md`
+- — **2026-07-24** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-07-24_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-No4Fvwvg.md`
+- 🎙 **2026-07-24** · Evolução Kanastra - Checkpoint interno → `_raw/reunioes/2026-07-24_evolucao-kanastra-checkpoint-interno/gemini-CSc00vYY.md`
+- 🎙 **2026-07-24** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-24_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-riUu7DnM.md`
+- 🎙 **2026-07-24** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-24_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-QBhJ6mYQ.md`
+- — **2026-07-24** · GT Estratégico Novo AE → `_raw/reunioes/2026-07-24_gt-estrategico-novo-ae/gemini-kVTWlRak.md`
+- — **2026-07-24** · Sync Eng BUs → `_raw/reunioes/2026-07-24_sync-eng-bus/gemini-Ks_x1HVA.md`
+- 🎙 **2026-07-24** · Willian / Aurelio → `_raw/reunioes/2026-07-24_willian-aurelio/gemini-YpNTm5DA.md`
+- 🎙 **2026-07-24** · [Calibração II] Check-In Julho/26: Engineering → `_raw/reunioes/2026-07-24_calibracao-ii-check-in-julho-26-engineering/gemini-valRjc50.md`
+- 🎙 **2026-07-24** · [Trust] Daily → `_raw/reunioes/2026-07-24_trust-daily/gemini-lWOmcF4w.md`
+- 🎙 **2026-07-27** · <AF-SD> Planning → `_raw/reunioes/2026-07-27_af-sd-planning/gemini-kozwyZAo.md`
+- 🎙 **2026-07-27** · <AF-SD> Planning → `_raw/reunioes/2026-07-27_af-sd-planning/gemini-TzTFkUBo.md`
+- 🎙 **2026-07-27** · Agentes de IA para KTLO → `_raw/reunioes/2026-07-27_agentes-de-ia-para-ktlo/gemini-EcbU7zTk.md`
+- 🎙 **2026-07-27** · [Calibração] Check-In Julho/26: Product Technology (Staffs & Leads) → `_raw/reunioes/2026-07-27_calibracao-check-in-julho-26-product-technology-staffs-leads/gemini-w2DcBrng.md`
+- 🎙 **2026-07-27** · [Orchestration] Daily → `_raw/reunioes/2026-07-27_orchestration-daily/gemini-rK3kVlEA.md`
+- 🎙 **2026-07-27** · [Trust] Daily → `_raw/reunioes/2026-07-27_trust-daily/gemini-3htEudcw.md`
+- 🎙 **2026-07-27** · core-component- tech alignment → `_raw/reunioes/2026-07-27_core-component-tech-alignment/gemini-xm0Wruag.md`
+- — **2026-07-28** · Alinhamento Semanal → `_raw/reunioes/2026-07-28_alinhamento-semanal/gemini-gRQIRxf8.md`
+- — **2026-07-28** · Comitê ProdTech Leadership → `_raw/reunioes/2026-07-28_comite-prodtech-leadership/gemini-4yafcUww.md`
+- — **2026-07-28** · Novo AE - crédito e risco → `_raw/reunioes/2026-07-28_novo-ae-credito-e-risco/gemini-pCPWVaVk.md`
+- — **2026-07-28** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-07-28_semanal-cj-tools-business-platform/gemini-OUlKCiJo.md`
+- — **2026-07-28** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-07-28_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-kQ30rHXo.md`
+- 🎙 **2026-07-28** · [Contracts] Daily → `_raw/reunioes/2026-07-28_contracts-daily/gemini-UGQq46dU.md`
+- 🎙 **2026-07-28** · [Trust] Daily → `_raw/reunioes/2026-07-28_trust-daily/gemini-5OGUuhs8.md`
+- 🎙 **2026-07-28** · jornada de consideração e agent sales → `_raw/reunioes/2026-07-28_jornada-de-consideracao-e-agent-sales/gemini-QLvryyVw.md`
+- 🎙 **2026-07-29** · Check point Modernização → `_raw/reunioes/2026-07-29_check-point-modernizacao/gemini-1iB4fDGU.md`
+- 🎙 **2026-07-29** · Checkpoint Mid-year: Modernização AE → `_raw/reunioes/2026-07-29_checkpoint-mid-year-modernizacao-ae/gemini-ugA5KsTg.md`
+- — **2026-07-29** · Novo AE <> dados → `_raw/reunioes/2026-07-29_novo-ae-dados/gemini-4Ct_6kvI.md`
+- 🎙 **2026-07-29** · Semanal Creditas <> Kanastra → `_raw/reunioes/2026-07-29_semanal-creditas-kanastra/gemini-zhxEX3s0.md`
+- 🎙 **2026-07-29** · [Contracts] Daily → `_raw/reunioes/2026-07-29_contracts-daily/gemini-ZIQnux28.md`
+- 🎙 **2026-07-29** · [Contracts] Planning → `_raw/reunioes/2026-07-29_contracts-planning/gemini-Edm833X0.md`
+- — **2026-07-29** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-07-29_orchestration-refinamento-tecnico/gemini-gv7mc83M.md`
+- 🎙 **2026-07-29** · [Trust] Daily → `_raw/reunioes/2026-07-29_trust-daily/gemini-ulqIDF0A.md`
+- — **2026-07-30** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-07-30_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-Ho64xfGY.md`
+- 🎙 **2026-07-30** · Kanastra → `_raw/reunioes/2026-07-30_kanastra/gemini-_-m6-ztY.md`
+- 🎙 **2026-07-30** · [Calibração II] Check-In Julho/26: Product Technology (Staffs & Leads) → `_raw/reunioes/2026-07-30_calibracao-ii-check-in-julho-26-product-technology-staffs-le/gemini-uz48vbwA.md`
+- — **2026-07-30** · [Contracts] - Refinamento (Discovery, Pre-refin, PRD, refin) → `_raw/reunioes/2026-07-30_contracts-refinamento-discovery-pre-refin-prd-refin/gemini-mvpNt-0M.md`
+- 🎙 **2026-07-30** · [Contracts] Daily → `_raw/reunioes/2026-07-30_contracts-daily/gemini-NEkgjoDw.md`
+- 🎙 **2026-07-30** · [Monthly] Trust x Components KTLO → `_raw/reunioes/2026-07-30_monthly-trust-x-components-ktlo/gemini-wv-py190.md`
+- 🎙 **2026-07-30** · [Trust] Daily → `_raw/reunioes/2026-07-30_trust-daily/gemini-l2yPDAMM.md`
+- — **2026-07-31** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-07-31_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-Nc6DJ6Yo.md`
+- 🎙 **2026-07-31** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-07-31_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-Q4kUf3Xw.md`
+- — **2026-07-31** · GT Estratégico Novo AE → `_raw/reunioes/2026-07-31_gt-estrategico-novo-ae/gemini-wDgwsUos.md`
+- — **2026-07-31** · Sync Eng BUs → `_raw/reunioes/2026-07-31_sync-eng-bus/gemini-21KD7y08.md`
+- 🎙 **2026-07-31** · [Contracts] Daily → `_raw/reunioes/2026-07-31_contracts-daily/gemini-py_TP6T8.md`
+- 🎙 **2026-07-31** · [Contracts] Retrospectiva → `_raw/reunioes/2026-07-31_contracts-retrospectiva/gemini-xUahd-S4.md`
+- 🎙 **2026-07-31** · [Trust] Daily → `_raw/reunioes/2026-07-31_trust-daily/gemini-Al514EoU.md`
+
+## 2026-06
+
+- — **2026-06-01** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-01_daily-cj-tools-backoffice-platform-squad/gemini-3LkKREwI.md`
+- 🎙 **2026-06-01** · Nova arquitetura Consignado → `_raw/reunioes/2026-06-01_nova-arquitetura-consignado/gemini-3XLPE_b0.md`
+- 🎙 **2026-06-01** · Solução IA Backoffice → `_raw/reunioes/2026-06-01_solucao-ia-backoffice/gemini-D_4UDChk.md`
+- 🎙 **2026-06-01** · Solução IA CX → `_raw/reunioes/2026-06-01_solucao-ia-cx/gemini-DE-a9TxA.md`
+- 🎙 **2026-06-01** · [Contracts] Daily → `_raw/reunioes/2026-06-01_contracts-daily/gemini-_wBQv7vI.md`
+- 🎙 **2026-06-01** · [Trust] Daily → `_raw/reunioes/2026-06-01_trust-daily/gemini-ZRUmZeuc.md`
+- — **2026-06-01** · [User Account] Daily → `_raw/reunioes/2026-06-01_user-account-daily/gemini-rfH33f5Y.md`
+- — **2026-06-01** · [Weekly] - User Account tática → `_raw/reunioes/2026-06-01_weekly-user-account-tatica/gemini-oxgTaPng.md`
+- 🎙 **2026-06-01** · core-component- tech alignment → `_raw/reunioes/2026-06-01_core-component-tech-alignment/gemini-JSjV_z6g.md`
+- 🎙 **2026-06-02** · AE <> Contracts → `_raw/reunioes/2026-06-02_ae-contracts/gemini-YAPLUVEI.md`
+- — **2026-06-02** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-06-02_alinhamento-novo-ae-prodtech-e-design/gemini-oAm009io.md`
+- 🎙 **2026-06-02** · Arquitetura Consideração → `_raw/reunioes/2026-06-02_arquitetura-consideracao/gemini-xox_cohg.md`
+- — **2026-06-02** · Carteirização Decisões Assistidas → `_raw/reunioes/2026-06-02_carteirizacao-decisoes-assistidas/gemini-eJFqI4wM.md`
+- 🎙 **2026-06-02** · Comitê Engineering Leadership → `_raw/reunioes/2026-06-02_comite-engineering-leadership/gemini-Qcangg58.md`
+- — **2026-06-02** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-02_daily-cj-tools-backoffice-platform-squad/gemini-sOHALkdo.md`
+- 🎙 **2026-06-02** · Fabio / Aurelio → `_raw/reunioes/2026-06-02_fabio-aurelio/gemini-KwELrBPo.md`
+- — **2026-06-02** · Novo AE - crédito → `_raw/reunioes/2026-06-02_novo-ae-credito/gemini-P2OxwaXw.md`
+- — **2026-06-02** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-06-02_semanal-cj-tools-business-platform/gemini-Q-rBvpr8.md`
+- 🎙 **2026-06-02** · [Contracts] Daily → `_raw/reunioes/2026-06-02_contracts-daily/gemini-QJbHR1j8.md`
+- 🎙 **2026-06-02** · [Trust] Daily → `_raw/reunioes/2026-06-02_trust-daily/gemini-yW1b8xt4.md`
+- — **2026-06-02** · [User Account] Daily → `_raw/reunioes/2026-06-02_user-account-daily/gemini-FAEY5-hI.md`
+- — **2026-06-03** · Comitê FinOps - Sync → `_raw/reunioes/2026-06-03_comite-finops-sync/gemini-KnN1AJ5o.md`
+- — **2026-06-03** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-03_daily-cj-tools-backoffice-platform-squad/gemini-OrFE-VVs.md`
+- 🎙 **2026-06-03** · [Contracts] Daily → `_raw/reunioes/2026-06-03_contracts-daily/gemini-DJSuBBuc.md`
+- — **2026-06-03** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-06-03_ol-aah-refinamento-tecnico/gemini-V2z_g8V0.md`
+- 🎙 **2026-06-03** · [Trust] Daily → `_raw/reunioes/2026-06-03_trust-daily/gemini-3BazuZmw.md`
+- — **2026-06-03** · [User Account] Daily → `_raw/reunioes/2026-06-03_user-account-daily/gemini-fv1Bn7jg.md`
+- — **2026-06-05** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-06-05_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-G7ewV9qg.md`
+- — **2026-06-05** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-05_daily-cj-tools-backoffice-platform-squad/gemini-oEZLIK7I.md`
+- — **2026-06-05** · GT Estratégico Novo AE → `_raw/reunioes/2026-06-05_gt-estrategico-novo-ae/gemini-7u4WjwaY.md`
+- 🎙 **2026-06-05** · Sync Eng BUs → `_raw/reunioes/2026-06-05_sync-eng-bus/gemini-8-HOGD4w.md`
+- 🎙 **2026-06-05** · [Contracts] Daily → `_raw/reunioes/2026-06-05_contracts-daily/gemini-TNopJWmg.md`
+- 🎙 **2026-06-05** · [Trust] Daily → `_raw/reunioes/2026-06-05_trust-daily/gemini-mmpHSpcs.md`
+- — **2026-06-05** · [User Account] Daily → `_raw/reunioes/2026-06-05_user-account-daily/gemini-8ZyR0SzM.md`
+- 🎙 **2026-06-06** · Meeting started → `_raw/reunioes/2026-06-06_meeting-started-2026-06-06-23-00-cest-notes-by-gemini/gemini-g313uugE.md`
+- 🎙 **2026-06-06** · Status da situação → `_raw/reunioes/2026-06-06_status-da-situacao/gemini-JoMalvRo.md`
+- 🎙 **2026-06-07** · Status da situação → `_raw/reunioes/2026-06-07_status-da-situacao/gemini-QMyihzUU.md`
+- 🎙 **2026-06-08** · Checkpoint Alerta Segurança (SALA 16 - 30 ANDAR) → `_raw/reunioes/2026-06-08_checkpoint-alerta-seguranca-sala-16-30-andar/gemini-lcMUVsOE.md`
+- — **2026-06-08** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-08_daily-cj-tools-backoffice-platform-squad/gemini-Op1EnBH8.md`
+- 🎙 **2026-06-08** · [Contracts] Daily → `_raw/reunioes/2026-06-08_contracts-daily/gemini-DIMTwDWU.md`
+- — **2026-06-08** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-06-08_ol-aah-refinamento-tecnico/gemini-36D2nPrI.md`
+- 🎙 **2026-06-08** · [Trust] Daily → `_raw/reunioes/2026-06-08_trust-daily/gemini-24zf2dy4.md`
+- — **2026-06-08** · [User Account] Daily → `_raw/reunioes/2026-06-08_user-account-daily/gemini-wYi4PHdw.md`
+- — **2026-06-08** · [Weekly] - User Account tática → `_raw/reunioes/2026-06-08_weekly-user-account-tatica/gemini-64MxvEb8.md`
+- — **2026-06-08** · core-component- tech alignment → `_raw/reunioes/2026-06-08_core-component-tech-alignment/gemini-UxQn39FY.md`
+- — **2026-06-09** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-06-09_alinhamento-novo-ae-prodtech-e-design/gemini-tZCLKtX4.md`
+- 🎙 **2026-06-09** · Checkpoint | Alerta Segurança → `_raw/reunioes/2026-06-09_checkpoint-alerta-seguranca/gemini-SUEDIoSk.md`
+- — **2026-06-09** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-09_daily-cj-tools-backoffice-platform-squad/gemini-MaJQYWpw.md`
+- 🎙 **2026-06-09** · Métricas AndBank → `_raw/reunioes/2026-06-09_metricas-andbank/gemini-9-BMkLcU.md`
+- — **2026-06-09** · Novo AE - crédito → `_raw/reunioes/2026-06-09_novo-ae-credito/gemini-68whmz0o.md`
+- — **2026-06-09** · Orquestração para Refluxo → `_raw/reunioes/2026-06-09_orquestracao-para-refluxo/gemini-V13Ussro.md`
+- 🎙 **2026-06-09** · Papo de Desenho AI Factory Nova Arquitetura → `_raw/reunioes/2026-06-09_papo-de-desenho-ai-factory-nova-arquitetura/gemini-wj8-sMKg.md`
+- 🎙 **2026-06-09** · [Contracts] Daily → `_raw/reunioes/2026-06-09_contracts-daily/gemini-KjtCxFHM.md`
+- 🎙 **2026-06-09** · [Trust] Daily → `_raw/reunioes/2026-06-09_trust-daily/gemini-bmS9ocIQ.md`
+- — **2026-06-09** · [User Account] Daily → `_raw/reunioes/2026-06-09_user-account-daily/gemini-ITx_zsMU.md`
+- 🎙 **2026-06-10** · Brainstorm Modernização Arquitetura HE → `_raw/reunioes/2026-06-10_brainstorm-modernizacao-arquitetura-he/gemini-QdwGyVJg.md`
+- 🎙 **2026-06-10** · CJ Tools → `_raw/reunioes/2026-06-10_cj-tools/gemini-4QG5yCRY.md`
+- 🎙 **2026-06-10** · Checkpoint | Alerta Segurança → `_raw/reunioes/2026-06-10_checkpoint-alerta-seguranca/gemini-jbH1JuOA.md`
+- — **2026-06-10** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-10_daily-cj-tools-backoffice-platform-squad/gemini-A5TZir34.md`
+- 🎙 **2026-06-10** · Discussão sobre Optin → `_raw/reunioes/2026-06-10_discussao-sobre-optin/gemini-xEVMmRUI.md`
+- 🎙 **2026-06-10** · [Contracts] Daily → `_raw/reunioes/2026-06-10_contracts-daily/gemini-Tu66bvFY.md`
+- — **2026-06-10** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-06-10_ol-aah-refinamento-tecnico/gemini-loRqxXsA.md`
+- 🎙 **2026-06-10** · [Trust] Daily → `_raw/reunioes/2026-06-10_trust-daily/gemini-2EYLjDzU.md`
+- 🎙 **2026-06-10** · [Trust] Planning → `_raw/reunioes/2026-06-10_trust-planning/gemini-8ufDBihc.md`
+- 🎙 **2026-06-10** · [Trust] Planning → `_raw/reunioes/2026-06-10_trust-planning/gemini-SY0Pio80.md`
+- — **2026-06-10** · [User Account] Daily → `_raw/reunioes/2026-06-10_user-account-daily/gemini-42Z1VOkc.md`
+- — **2026-06-11** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-11_daily-cj-tools-backoffice-platform-squad/gemini-rDvuANvM.md`
+- — **2026-06-11** · Novo AE <> dados → `_raw/reunioes/2026-06-11_novo-ae-dados/gemini-iz9Qm3JI.md`
+- 🎙 **2026-06-11** · Weekly - [Change Management] → `_raw/reunioes/2026-06-11_weekly-change-management/gemini-m3yUrhx4.md`
+- 🎙 **2026-06-11** · [Contracts] Daily → `_raw/reunioes/2026-06-11_contracts-daily/gemini-s1YxrsDk.md`
+- 🎙 **2026-06-11** · [Trust] Daily → `_raw/reunioes/2026-06-11_trust-daily/gemini-GsfFYHDA.md`
+- — **2026-06-11** · [User Account] Daily → `_raw/reunioes/2026-06-11_user-account-daily/gemini-7_1D3N_c.md`
+- — **2026-06-12** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-06-12_alinhamento-core-components-l-novo-auto-equity/gemini-9ZfAkzm0.md`
+- 🎙 **2026-06-12** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-06-12_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-9E8csjZ4.md`
+- 🎙 **2026-06-12** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-06-12_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-Dd5GjfWo.md`
+- 🎙 **2026-06-12** · Fronteiras Loan Application → `_raw/reunioes/2026-06-12_fronteiras-loan-application/gemini-6DDMbNr8.md`
+- — **2026-06-12** · GT Estratégico Novo AE → `_raw/reunioes/2026-06-12_gt-estrategico-novo-ae/gemini-j6OopvLY.md`
+- — **2026-06-12** · Sync Eng BUs → `_raw/reunioes/2026-06-12_sync-eng-bus/gemini-B9DQpN14.md`
+- 🎙 **2026-06-12** · [Contracts] Retrospectiva → `_raw/reunioes/2026-06-12_contracts-retrospectiva/gemini-k3v7lox8.md`
+- 🎙 **2026-06-12** · [Trust] Daily → `_raw/reunioes/2026-06-12_trust-daily/gemini-Q6VAxQJQ.md`
+- 🎙 **2026-06-12** · [Trust] Daily → `_raw/reunioes/2026-06-12_trust-daily/gemini-T5zCb8B0.md`
+- — **2026-06-12** · [User Account] Daily → `_raw/reunioes/2026-06-12_user-account-daily/gemini-UME5SMIQ.md`
+- — **2026-06-12** · claude with me → `_raw/reunioes/2026-06-12_claude-with-me/gemini-TEaM-fT8.md`
+- — **2026-06-15** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-15_daily-cj-tools-backoffice-platform-squad/gemini-2UYNAB0k.md`
+- 🎙 **2026-06-15** · Garantias do Consignado como Assets → `_raw/reunioes/2026-06-15_garantias-do-consignado-como-assets/gemini-j-5UgRrE.md`
+- 🎙 **2026-06-15** · [Contracts] Daily → `_raw/reunioes/2026-06-15_contracts-daily/gemini-XwiOHdAo.md`
+- 🎙 **2026-06-15** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-06-15_ol-aah-refinamento-tecnico/gemini-kKNCPrxk.md`
+- 🎙 **2026-06-15** · [Orchestrator/Arq. AE/HE] Daily → `_raw/reunioes/2026-06-15_orchestrator-arq-ae-he-daily/gemini-dUzimyRI.md`
+- 🎙 **2026-06-15** · [Trust] Daily → `_raw/reunioes/2026-06-15_trust-daily/gemini-_J8ielxM.md`
+- — **2026-06-15** · [User Account] Daily → `_raw/reunioes/2026-06-15_user-account-daily/gemini-Bx9Ql8P8.md`
+- — **2026-06-16** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-06-16_alinhamento-novo-ae-prodtech-e-design/gemini-EG-PMY84.md`
+- 🎙 **2026-06-16** · Alinhamento Portal Operações - Crédito e Comercial → `_raw/reunioes/2026-06-16_alinhamento-portal-operacoes-credito-e-comercial/gemini-ZjMqlE04.md`
+- 🎙 **2026-06-16** · Comitê Engineering Leadership → `_raw/reunioes/2026-06-16_comite-engineering-leadership/gemini-TwDBYH3k.md`
+- — **2026-06-16** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-16_daily-cj-tools-backoffice-platform-squad/gemini-I6wfQmi0.md`
+- — **2026-06-16** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-16_daily-cj-tools-backoffice-platform-squad/gemini-vnboAkpo.md`
+- 🎙 **2026-06-16** · Kanastra → `_raw/reunioes/2026-06-16_kanastra/gemini-VtO8-xYI.md`
+- — **2026-06-16** · Novo AE - crédito → `_raw/reunioes/2026-06-16_novo-ae-credito/gemini-k5AlJ4RQ.md`
+- 🎙 **2026-06-16** · Refining politica de documentoscopia manager → `_raw/reunioes/2026-06-16_refining-politica-de-documentoscopia-manager/gemini-_BC5leLw.md`
+- 🎙 **2026-06-16** · [Contracts] Daily → `_raw/reunioes/2026-06-16_contracts-daily/gemini-V4wuCnTU.md`
+- 🎙 **2026-06-16** · [Orchestrator/Arq. AE/HE] Daily → `_raw/reunioes/2026-06-16_orchestrator-arq-ae-he-daily/gemini-tc2jbaoE.md`
+- 🎙 **2026-06-16** · [Trust] Daily → `_raw/reunioes/2026-06-16_trust-daily/gemini-AW1waNMg.md`
+- 🎙 **2026-06-17** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-06-17_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-3dAS6zhA.md`
+- 🎙 **2026-06-17** · Métricas de Engenharia → `_raw/reunioes/2026-06-17_metricas-de-engenharia/gemini-33PzjpEE.md`
+- — **2026-06-17** · Refluxos no Orquestrador → `_raw/reunioes/2026-06-17_refluxos-no-orquestrador/gemini-Vdbk8rYs.md`
+- 🎙 **2026-06-17** · [Contracts] Daily → `_raw/reunioes/2026-06-17_contracts-daily/gemini--ZniQUPc.md`
+- 🎙 **2026-06-17** · [Contracts] Planning → `_raw/reunioes/2026-06-17_contracts-planning/gemini-YxCH6nzY.md`
+- — **2026-06-17** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-06-17_ol-aah-refinamento-tecnico/gemini-yN8cMxyE.md`
+- — **2026-06-18** · Aurelio / Eduardo → `_raw/reunioes/2026-06-18_aurelio-eduardo/gemini-XHh-KxkM.md`
+- — **2026-06-18** · Comitê FinOps - Sync → `_raw/reunioes/2026-06-18_comite-finops-sync/gemini-O2x99PZM.md`
+- 🎙 **2026-06-18** · Creditas <> Kanastra → `_raw/reunioes/2026-06-18_creditas-kanastra/gemini-JO0AHckc.md`
+- — **2026-06-18** · Novo AE <> dados → `_raw/reunioes/2026-06-18_novo-ae-dados/gemini-DV6fC89I.md`
+- 🎙 **2026-06-18** · Pós-Incidente -  Próximos Passos → `_raw/reunioes/2026-06-18_pos-incidente-proximos-passos/gemini-iwvo-TXM.md`
+- 🎙 **2026-06-18** · Weekly - [Change Management] → `_raw/reunioes/2026-06-18_weekly-change-management/gemini-kFoy1Jho.md`
+- 🎙 **2026-06-18** · [Contracts] Daily → `_raw/reunioes/2026-06-18_contracts-daily/gemini-QLDgkReo.md`
+- 🎙 **2026-06-18** · [Orchestrator/Arq. AE/HE] Daily → `_raw/reunioes/2026-06-18_orchestrator-arq-ae-he-daily/gemini-R0KrjHiM.md`
+- 🎙 **2026-06-18** · [Trust] Daily → `_raw/reunioes/2026-06-18_trust-daily/gemini-Bt6ftKv0.md`
+- 🎙 **2026-06-18** · [Trust] Planning → `_raw/reunioes/2026-06-18_trust-planning/gemini-nqT6Imu0.md`
+- 🎙 **2026-06-19** · Alinhamento sobre backoffice dos motivos → `_raw/reunioes/2026-06-19_alinhamento-sobre-backoffice-dos-motivos/gemini-7hDF-iR0.md`
+- — **2026-06-19** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-06-19_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-tV_9fOls.md`
+- 🎙 **2026-06-19** · Continuação: Arquitetura Referência - Andbank/Creditas/SCD → `_raw/reunioes/2026-06-19_continuacao-arquitetura-referencia-andbank-creditas-scd/gemini-x1kLmDLU.md`
+- 🎙 **2026-06-19** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-06-19_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-IFJAgoE0.md`
+- 🎙 **2026-06-19** · Gestão de Dependências - Nova Arq Insurance → `_raw/reunioes/2026-06-19_gestao-de-dependencias-nova-arq-insurance/gemini-uRh5MgOQ.md`
+- 🎙 **2026-06-19** · Inner source (PI Planning) → `_raw/reunioes/2026-06-19_inner-source-pi-planning/gemini-AGnxBD5Q.md`
+- 🎙 **2026-06-19** · Meeting started → `_raw/reunioes/2026-06-19_meeting-started-2026-06-19-15-35-cest-notes-by-gemini/gemini-_JeS2V50.md`
+- — **2026-06-19** · Sync Eng BUs → `_raw/reunioes/2026-06-19_sync-eng-bus/gemini-VymRTCcc.md`
+- 🎙 **2026-06-19** · Sync: design <> eng novo DS → `_raw/reunioes/2026-06-19_sync-design-eng-novo-ds/gemini-1nLC9o_g.md`
+- 🎙 **2026-06-19** · [Contracts] Daily → `_raw/reunioes/2026-06-19_contracts-daily/gemini-OWu8cfPs.md`
+- 🎙 **2026-06-19** · [Orchestrator/Arq. AE/HE] Daily → `_raw/reunioes/2026-06-19_orchestrator-arq-ae-he-daily/gemini-UiCw1Dbo.md`
+- 🎙 **2026-06-19** · [Trust] Daily → `_raw/reunioes/2026-06-19_trust-daily/gemini-mh8KgGCE.md`
+- 🎙 **2026-06-22** · Cessão e Conciliação → `_raw/reunioes/2026-06-22_cessao-e-conciliacao/gemini-HuZpVMQI.md`
+- — **2026-06-22** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-22_daily-cj-tools-backoffice-platform-squad/gemini-0VUDroCU.md`
+- 🎙 **2026-06-22** · FUP semanal - Aprofundamento projeto Kanastra-Creditas → `_raw/reunioes/2026-06-22_fup-semanal-aprofundamento-projeto-kanastra-creditas/gemini-7OUYHpR0.md`
+- 🎙 **2026-06-22** · Renato / Aurelio → `_raw/reunioes/2026-06-22_renato-aurelio/gemini-olNcfCbo.md`
+- — **2026-06-22** · Semanal Contracts, Trust <> Business Platform → `_raw/reunioes/2026-06-22_semanal-contracts-trust-business-platform/gemini-Q5l8HXXo.md`
+- 🎙 **2026-06-22** · Visão Geral - Backoffice decisões assistidas → `_raw/reunioes/2026-06-22_visao-geral-backoffice-decisoes-assistidas/gemini-uE_VKkAs.md`
+- 🎙 **2026-06-22** · [Contracts] Daily → `_raw/reunioes/2026-06-22_contracts-daily/gemini-DIkHeMzs.md`
+- 🎙 **2026-06-22** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-06-22_orchestration-refinamento-tecnico/gemini-zKsBsww0.md`
+- 🎙 **2026-06-22** · [Trust] Daily → `_raw/reunioes/2026-06-22_trust-daily/gemini-BvO4QUz4.md`
+- 🎙 **2026-06-22** · core-component- tech alignment → `_raw/reunioes/2026-06-22_core-component-tech-alignment/gemini-dC8xDd40.md`
+- — **2026-06-23** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-06-23_alinhamento-novo-ae-prodtech-e-design/gemini-a-L_RE4E.md`
+- 🎙 **2026-06-23** · Aurelio / Thiago - Inner Source em DE → `_raw/reunioes/2026-06-23_aurelio-thiago-inner-source-em-de/gemini-wnluQ8x8.md`
+- 🎙 **2026-06-23** · Backoffice - Decisões Assistidas → `_raw/reunioes/2026-06-23_backoffice-decisoes-assistidas/gemini-JPRc5zTc.md`
+- 🎙 **2026-06-23** · Comitê Engineering Leadership → `_raw/reunioes/2026-06-23_comite-engineering-leadership/gemini--eNlDTT8.md`
+- 🎙 **2026-06-23** · Comitê Engineering Leadership → `_raw/reunioes/2026-06-23_comite-engineering-leadership/gemini-GHLLkXh8.md`
+- — **2026-06-23** · Novo AE - crédito e risco → `_raw/reunioes/2026-06-23_novo-ae-credito-e-risco/gemini-YI9hGjQU.md`
+- 🎙 **2026-06-23** · Refining de Spike — Decisões Assistidas de Residência no Portal de Operações → `_raw/reunioes/2026-06-23_refining-de-spike-decisoes-assistidas-de-residencia-no-porta/gemini-Gi63sMr4.md`
+- — **2026-06-23** · Spike documento de Renda → `_raw/reunioes/2026-06-23_spike-documento-de-renda/gemini-9EfTOBgM.md`
+- 🎙 **2026-06-23** · Sync MR Arquitetura → `_raw/reunioes/2026-06-23_sync-mr-arquitetura/gemini-kyOC4pQs.md`
+- 🎙 **2026-06-23** · [Contracts] Daily → `_raw/reunioes/2026-06-23_contracts-daily/gemini-QBu8XZDU.md`
+- — **2026-06-24** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-24_daily-cj-tools-backoffice-platform-squad/gemini-Iry-mgxI.md`
+- 🎙 **2026-06-24** · Kanastra interno → `_raw/reunioes/2026-06-24_kanastra-interno/gemini-vTHo2-68.md`
+- — **2026-06-24** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-06-24_semanal-cj-tools-business-platform/gemini-NYPaJ1yk.md`
+- 🎙 **2026-06-24** · [Contracts] Daily → `_raw/reunioes/2026-06-24_contracts-daily/gemini-ZFYj0IZw.md`
+- 🎙 **2026-06-24** · [Orchestration] Refinamento Técnico → `_raw/reunioes/2026-06-24_orchestration-refinamento-tecnico/gemini-l7fWb_3k.md`
+- 🎙 **2026-06-24** · [Trust] Daily → `_raw/reunioes/2026-06-24_trust-daily/gemini-Dn17unG0.md`
+- 🎙 **2026-06-25** · Alinhamento material MR → `_raw/reunioes/2026-06-25_alinhamento-material-mr/gemini-3B_S6g2U.md`
+- 🎙 **2026-06-25** · Alinhamento material MR → `_raw/reunioes/2026-06-25_alinhamento-material-mr/gemini-YtNceH4c.md`
+- — **2026-06-25** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-25_daily-cj-tools-backoffice-platform-squad/gemini-8wJ2p7rE.md`
+- 🎙 **2026-06-25** · Weekly - [Change Management] → `_raw/reunioes/2026-06-25_weekly-change-management/gemini-7SS0y0Ac.md`
+- 🎙 **2026-06-25** · [Contracts] Daily → `_raw/reunioes/2026-06-25_contracts-daily/gemini-kCDjnP6k.md`
+- 🎙 **2026-06-25** · [Trust] Daily → `_raw/reunioes/2026-06-25_trust-daily/gemini-gRrq8pKI.md`
+- 🎙 **2026-06-26** · Alinhamento do futuro dos componentes de Contracts e Trust → `_raw/reunioes/2026-06-26_alinhamento-do-futuro-dos-componentes-de-contracts-e-trust/gemini-IkmWU9Sc.md`
+- 🎙 **2026-06-26** · Alinhamentos WebPeak: Carteirização Decisões Assistidas → `_raw/reunioes/2026-06-26_alinhamentos-webpeak-carteirizacao-decisoes-assistidas/gemini-6TYCvtAU.md`
+- — **2026-06-26** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-06-26_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-5h93MBhY.md`
+- — **2026-06-26** · GT Estratégico Novo AE → `_raw/reunioes/2026-06-26_gt-estrategico-novo-ae/gemini-5dKpR7Zs.md`
+- 🎙 **2026-06-26** · Integração Renda/Residência → `_raw/reunioes/2026-06-26_integracao-renda-residencia/gemini-ey0yTbCw.md`
+- 🎙 **2026-06-26** · MR Modernização de Arquitetura → `_raw/reunioes/2026-06-26_mr-modernizacao-de-arquitetura/gemini-GOoC_kdw.md`
+- — **2026-06-26** · Novo AE <> dados → `_raw/reunioes/2026-06-26_novo-ae-dados/gemini-SKpL54hU.md`
+- — **2026-06-26** · Sync Eng BUs → `_raw/reunioes/2026-06-26_sync-eng-bus/gemini-UXm8ifJo.md`
+- 🎙 **2026-06-26** · [Contracts] Daily → `_raw/reunioes/2026-06-26_contracts-daily/gemini-CZx3u2Vk.md`
+- 🎙 **2026-06-26** · [Trust] Daily → `_raw/reunioes/2026-06-26_trust-daily/gemini-XMAt-Gh4.md`
+- — **2026-06-29** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-29_daily-cj-tools-backoffice-platform-squad/gemini-YGczRn-Y.md`
+- 🎙 **2026-06-29** · [Contracts] Daily → `_raw/reunioes/2026-06-29_contracts-daily/gemini-0v_pQGHI.md`
+- 🎙 **2026-06-29** · [Orchestration] Daily → `_raw/reunioes/2026-06-29_orchestration-daily/gemini-hkcYeCy4.md`
+- — **2026-06-29** · [Orchestration] Monthly Planning → `_raw/reunioes/2026-06-29_orchestration-monthly-planning/gemini-K7rL6Ngg.md`
+- 🎙 **2026-06-29** · [Trust] Daily → `_raw/reunioes/2026-06-29_trust-daily/gemini-h2n3MhE8.md`
+- 🎙 **2026-06-29** · core-component- tech alignment → `_raw/reunioes/2026-06-29_core-component-tech-alignment/gemini-LldYig9k.md`
+- — **2026-06-30** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-06-30_alinhamento-novo-ae-prodtech-e-design/gemini-RlQ1ZIfE.md`
+- — **2026-06-30** · Alinhamento Semanal → `_raw/reunioes/2026-06-30_alinhamento-semanal/gemini-xLOielx0.md`
+- — **2026-06-30** · Comitê ProdTech Leadership → `_raw/reunioes/2026-06-30_comite-prodtech-leadership/gemini-bEgV7cMA.md`
+- — **2026-06-30** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-06-30_daily-cj-tools-backoffice-platform-squad/gemini-LT8Jz0MM.md`
+- — **2026-06-30** · Novo AE - crédito e risco → `_raw/reunioes/2026-06-30_novo-ae-credito-e-risco/gemini-umrKzC9A.md`
+- 🎙 **2026-06-30** · Plano Pressure Test → `_raw/reunioes/2026-06-30_plano-pressure-test/gemini-UuMdbf-I.md`
+- — **2026-06-30** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-06-30_semanal-cj-tools-business-platform/gemini-PX5mQnzk.md`
+- 🎙 **2026-06-30** · [Acq + AE] Evolução Novo AE → `_raw/reunioes/2026-06-30_acq-ae-evolucao-novo-ae/gemini-y9kbTLe4.md`
+- 🎙 **2026-06-30** · [Contracts] Daily → `_raw/reunioes/2026-06-30_contracts-daily/gemini-FGO3AEBo.md`
+- 🎙 **2026-06-30** · [Trust] Daily → `_raw/reunioes/2026-06-30_trust-daily/gemini-usmuayJ0.md`
+- 🎙 **2026-06-30** · novo harness design e AI Factory SD → `_raw/reunioes/2026-06-30_novo-harness-design-e-ai-factory-sd/gemini-DwMPMrWA.md`
+
+## 2026-05
+
+- — **2026-05-04** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-04_daily-cj-tools-backoffice-platform-squad/gemini-B5o2cCuw.md`
+- — **2026-05-04** · Refining - Migração para Monorepo → `_raw/reunioes/2026-05-04_refining-migracao-para-monorepo/gemini-w_XaVghs.md`
+- 🎙 **2026-05-04** · Review DS Refactor → `_raw/reunioes/2026-05-04_review-ds-refactor/gemini-W1Xmibus.md`
+- 🎙 **2026-05-04** · [Contracts] Daily → `_raw/reunioes/2026-05-04_contracts-daily/gemini-REkedDbg.md`
+- 🎙 **2026-05-04** · [Trust] Daily → `_raw/reunioes/2026-05-04_trust-daily/gemini-kg4zUy7I.md`
+- — **2026-05-04** · [User Account] Daily → `_raw/reunioes/2026-05-04_user-account-daily/gemini-ldmJRIxE.md`
+- — **2026-05-04** · [Weekly] - User Account tática → `_raw/reunioes/2026-05-04_weekly-user-account-tatica/gemini-4OESDvWs.md`
+- — **2026-05-05** · Alinhamento Semanal → `_raw/reunioes/2026-05-05_alinhamento-semanal/gemini-KHuNqrqM.md`
+- — **2026-05-05** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-05_daily-cj-tools-backoffice-platform-squad/gemini-Rwfoos0k.md`
+- — **2026-05-05** · Novo AE - crédito → `_raw/reunioes/2026-05-05_novo-ae-credito/gemini-5hGAOuek.md`
+- 🎙 **2026-05-05** · Refining Tecnico - Tarefador backoffice → `_raw/reunioes/2026-05-05_refining-tecnico-tarefador-backoffice/gemini-qyex_TC4.md`
+- 🎙 **2026-05-05** · Refining Tecnico - Tarefador backoffice → `_raw/reunioes/2026-05-05_refining-tecnico-tarefador-backoffice/gemini-Q5-GfTSI.md`
+- 🎙 **2026-05-05** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-05-05_semanal-cj-tools-business-platform/gemini-n9rfDSGg.md`
+- 🎙 **2026-05-05** · [Contracts] Daily → `_raw/reunioes/2026-05-05_contracts-daily/gemini-Tt750zk8.md`
+- 🎙 **2026-05-05** · [Trust] Daily → `_raw/reunioes/2026-05-05_trust-daily/gemini-g1V5qRpg.md`
+- — **2026-05-05** · [User Account] Daily → `_raw/reunioes/2026-05-05_user-account-daily/gemini-qLb-OvC0.md`
+- — **2026-05-06** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-05-06_alinhamento-core-components-l-novo-auto-equity/gemini-RyMpBmiE.md`
+- — **2026-05-06** · Comitê FinOps - Sync → `_raw/reunioes/2026-05-06_comite-finops-sync/gemini-Uky_bvYk.md`
+- — **2026-05-06** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-06_daily-cj-tools-backoffice-platform-squad/gemini-Ay6KCBQY.md`
+- 🎙 **2026-05-06** · Estratégia de atualização de Persons na LAP e estrutura de Grayzone → `_raw/reunioes/2026-05-06_estrategia-de-atualizacao-de-persons-na-lap-e-estrutura-de-g/gemini-Oh1u7ls0.md`
+- 🎙 **2026-05-06** · Luccas / Tatiana → `_raw/reunioes/2026-05-06_luccas-tatiana/gemini-HsX8uBoA.md`
+- 🎙 **2026-05-06** · [Contracts] Daily → `_raw/reunioes/2026-05-06_contracts-daily/gemini-VHXA2vGo.md`
+- 🎙 **2026-05-06** · [Contracts] Planning → `_raw/reunioes/2026-05-06_contracts-planning/gemini-lDK9Uv3Q.md`
+- 🎙 **2026-05-06** · [Trust] Daily → `_raw/reunioes/2026-05-06_trust-daily/gemini-XfEYcRIU.md`
+- — **2026-05-06** · [User Account] Daily → `_raw/reunioes/2026-05-06_user-account-daily/gemini-e8dkmgog.md`
+- — **2026-05-07** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-05-07_alinhamento-novo-ae-prodtech-e-design/gemini-1zfXWG8o.md`
+- 🎙 **2026-05-07** · Alinhamento e Definição - Novo Fluxo GMUD  (SCD) → `_raw/reunioes/2026-05-07_alinhamento-e-definicao-novo-fluxo-gmud-scd/gemini-HUICgrVM.md`
+- — **2026-05-07** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-07_daily-cj-tools-backoffice-platform-squad/gemini-lg4cgKUo.md`
+- — **2026-05-07** · EnR-Checkpoint-Roadmap e dúvidas → `_raw/reunioes/2026-05-07_enr-checkpoint-roadmap-e-duvidas/gemini-qf9qIQGM.md`
+- 🎙 **2026-05-07** · [Contracts] Daily → `_raw/reunioes/2026-05-07_contracts-daily/gemini-2MYyYH4E.md`
+- 🎙 **2026-05-07** · [Trust] Daily → `_raw/reunioes/2026-05-07_trust-daily/gemini-Wd72vuHc.md`
+- — **2026-05-07** · [User Account] Daily → `_raw/reunioes/2026-05-07_user-account-daily/gemini-Z0pdussU.md`
+- 🎙 **2026-05-08** · Alinhamento - novo campo na LAP (cartão de crédito) → `_raw/reunioes/2026-05-08_alinhamento-novo-campo-na-lap-cartao-de-credito/gemini-rMGbJggI.md`
+- 🎙 **2026-05-08** · Alinhamento CCB mãe <> novo AE → `_raw/reunioes/2026-05-08_alinhamento-ccb-mae-novo-ae/gemini-k9wFY0ZM.md`
+- — **2026-05-08** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-08_daily-cj-tools-backoffice-platform-squad/gemini-XTJ8mDSs.md`
+- — **2026-05-08** · GT Estratégico Novo AE → `_raw/reunioes/2026-05-08_gt-estrategico-novo-ae/gemini-M3s0bmjI.md`
+- 🎙 **2026-05-08** · Gestão de Dependências - Nova Arq Auto Equity → `_raw/reunioes/2026-05-08_gestao-de-dependencias-nova-arq-auto-equity/gemini-XPUNHVEA.md`
+- 🎙 **2026-05-08** · [Contracts] Daily → `_raw/reunioes/2026-05-08_contracts-daily/gemini-LG_pP0QI.md`
+- 🎙 **2026-05-08** · [Trust] Daily → `_raw/reunioes/2026-05-08_trust-daily/gemini-jhnErNOk.md`
+- — **2026-05-08** · [User Account] Daily → `_raw/reunioes/2026-05-08_user-account-daily/gemini-_IAa8VQY.md`
+- — **2026-05-11** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-11_daily-cj-tools-backoffice-platform-squad/gemini-26AJ_dQA.md`
+- 🎙 **2026-05-11** · Dependências Novo AE <> dados → `_raw/reunioes/2026-05-11_dependencias-novo-ae-dados/gemini-H-0VWBu0.md`
+- 🎙 **2026-05-11** · [Contracts] Daily → `_raw/reunioes/2026-05-11_contracts-daily/gemini-6EoaXRfg.md`
+- 🎙 **2026-05-11** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-05-11_ol-aah-refinamento-tecnico/gemini-zZHynfo4.md`
+- — **2026-05-11** · [OLAAH] Monthly Planning → `_raw/reunioes/2026-05-11_olaah-monthly-planning/gemini-4BvbSl3g.md`
+- 🎙 **2026-05-11** · [Trust] Daily → `_raw/reunioes/2026-05-11_trust-daily/gemini-gaQ50b0k.md`
+- — **2026-05-11** · [User Account] Daily → `_raw/reunioes/2026-05-11_user-account-daily/gemini-aDwIULxE.md`
+- — **2026-05-11** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-05-11_user-account-refinamento-tecnico/gemini-Y_tcECTg.md`
+- — **2026-05-11** · [Weekly] - User Account tática → `_raw/reunioes/2026-05-11_weekly-user-account-tatica/gemini-v2voFxuA.md`
+- — **2026-05-12** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-05-12_alinhamento-novo-ae-prodtech-e-design/gemini-lIgv8lPQ.md`
+- — **2026-05-12** · Alinhamento Semanal → `_raw/reunioes/2026-05-12_alinhamento-semanal/gemini-MNIkHZr0.md`
+- 🎙 **2026-05-12** · Comitê Engineering Leadership → `_raw/reunioes/2026-05-12_comite-engineering-leadership/gemini-nOYYOeks.md`
+- 🎙 **2026-05-12** · Comitê Engineering Leadership → `_raw/reunioes/2026-05-12_comite-engineering-leadership/gemini-O0t3ZLRg.md`
+- — **2026-05-12** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-12_daily-cj-tools-backoffice-platform-squad/gemini-Mkd6e_dI.md`
+- — **2026-05-12** · Novo AE - crédito → `_raw/reunioes/2026-05-12_novo-ae-credito/gemini-L7_-Z9C0.md`
+- 🎙 **2026-05-12** · [Contracts] Daily → `_raw/reunioes/2026-05-12_contracts-daily/gemini-xaSd6-6c.md`
+- 🎙 **2026-05-12** · [Trust] Daily → `_raw/reunioes/2026-05-12_trust-daily/gemini-u-YjXoBw.md`
+- 🎙 **2026-05-12** · [Trust] Daily → `_raw/reunioes/2026-05-12_trust-daily/gemini-9x_d9Lbc.md`
+- 🎙 **2026-05-12** · [Trust] Planning → `_raw/reunioes/2026-05-12_trust-planning/gemini-OnMWYeCM.md`
+- — **2026-05-12** · [User Account] Daily → `_raw/reunioes/2026-05-12_user-account-daily/gemini-uhclkfyc.md`
+- — **2026-05-13** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-13_daily-cj-tools-backoffice-platform-squad/gemini-gKh3COZw.md`
+- 🎙 **2026-05-13** · [Contracts] Daily → `_raw/reunioes/2026-05-13_contracts-daily/gemini-P42tNMe0.md`
+- 🎙 **2026-05-13** · [Contracts] Planning → `_raw/reunioes/2026-05-13_contracts-planning/gemini-Y13NC_aY.md`
+- — **2026-05-13** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-05-13_ol-aah-refinamento-tecnico/gemini-d5HTea6k.md`
+- 🎙 **2026-05-13** · [Trust] Daily → `_raw/reunioes/2026-05-13_trust-daily/gemini-g4yjU2uk.md`
+- — **2026-05-13** · [User Account] Daily → `_raw/reunioes/2026-05-13_user-account-daily/gemini-4UOFqAkE.md`
+- — **2026-05-14** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-05-14_alinhamento-novo-ae-prodtech-e-design/gemini-GkXErmyU.md`
+- — **2026-05-14** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-05-14_alinhamento-novo-ae-prodtech-e-design/gemini-8XJvuZs4.md`
+- — **2026-05-14** · Arquitetura: Steering Committee → `_raw/reunioes/2026-05-14_arquitetura-steering-committee/gemini-R3fLFnBU.md`
+- — **2026-05-14** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-14_daily-cj-tools-backoffice-platform-squad/gemini-yNjp1Kkg.md`
+- 🎙 **2026-05-14** · IMPORTANTE- Esforço Q2 CCB Mãe/TopUp AE → `_raw/reunioes/2026-05-14_importante-esforco-q2-ccb-mae-topup-ae/gemini-thjMi1bk.md`
+- 🎙 **2026-05-14** · Novo AE <> dados → `_raw/reunioes/2026-05-14_novo-ae-dados/gemini-0iqUpX_A.md`
+- 🎙 **2026-05-14** · Prep: Visão de negocio Novo AE → `_raw/reunioes/2026-05-14_prep-visao-de-negocio-novo-ae/gemini-DJjrY_Jg.md`
+- 🎙 **2026-05-14** · Prep: Visão de negocio Novo AE → `_raw/reunioes/2026-05-14_prep-visao-de-negocio-novo-ae/gemini-JS3foFEw.md`
+- 🎙 **2026-05-14** · Retorno sobre TopUp AE e CCB Mãe → `_raw/reunioes/2026-05-14_retorno-sobre-topup-ae-e-ccb-mae/gemini-TpoUSWNs.md`
+- 🎙 **2026-05-14** · Weekly - [Change Management] → `_raw/reunioes/2026-05-14_weekly-change-management/gemini-4yFey9vg.md`
+- 🎙 **2026-05-14** · [Contracts] Daily → `_raw/reunioes/2026-05-14_contracts-daily/gemini-65qd7fOk.md`
+- 🎙 **2026-05-14** · [Trust] Daily → `_raw/reunioes/2026-05-14_trust-daily/gemini-PSEx2OaM.md`
+- 🎙 **2026-05-14** · [Trust] Retrospectiva → `_raw/reunioes/2026-05-14_trust-retrospectiva/gemini-XlXki6sc.md`
+- — **2026-05-14** · [User Account] Daily → `_raw/reunioes/2026-05-14_user-account-daily/gemini-C1U8fvZg.md`
+- — **2026-05-15** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-05-15_alinhamento-core-components-l-novo-auto-equity/gemini-deyOkBp4.md`
+- 🎙 **2026-05-15** · Alinhamento expansão modelo C2C → `_raw/reunioes/2026-05-15_alinhamento-expansao-modelo-c2c/gemini-xGXEKAew.md`
+- — **2026-05-15** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-15_daily-cj-tools-backoffice-platform-squad/gemini-yoFKfZwY.md`
+- — **2026-05-15** · GT Estratégico Novo AE → `_raw/reunioes/2026-05-15_gt-estrategico-novo-ae/gemini-jsgbixnU.md`
+- — **2026-05-15** · Sync Eng BUs → `_raw/reunioes/2026-05-15_sync-eng-bus/gemini-8Q4jVNlU.md`
+- 🎙 **2026-05-15** · [Contracts] Daily → `_raw/reunioes/2026-05-15_contracts-daily/gemini-A-m3IMOI.md`
+- 🎙 **2026-05-15** · [Trust] Daily → `_raw/reunioes/2026-05-15_trust-daily/gemini-PY022SPE.md`
+- 🎙 **2026-05-15** · [Trust] Daily → `_raw/reunioes/2026-05-15_trust-daily/gemini-sTAt9HLU.md`
+- — **2026-05-15** · [User Account] Daily → `_raw/reunioes/2026-05-15_user-account-daily/gemini-WatwidS4.md`
+- 🎙 **2026-05-18** · EnR-CCB Mãe+TopUp AE → `_raw/reunioes/2026-05-18_enr-ccb-mae-topup-ae/gemini-EYgTQv7M.md`
+- 🎙 **2026-05-18** · SALA 31 AI Factory - Software development → `_raw/reunioes/2026-05-18_sala-31-ai-factory-software-development/gemini-EH3dgeHI.md`
+- 🎙 **2026-05-18** · [Trust] Daily → `_raw/reunioes/2026-05-18_trust-daily/gemini-8h2B5yoQ.md`
+- — **2026-05-18** · [User Account] Daily → `_raw/reunioes/2026-05-18_user-account-daily/gemini-JTV2rUVE.md`
+- — **2026-05-19** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-05-19_alinhamento-novo-ae-prodtech-e-design/gemini-UChU9qYg.md`
+- 🎙 **2026-05-19** · CCB Mãe+TopUp AE - Casos de Uso → `_raw/reunioes/2026-05-19_ccb-mae-topup-ae-casos-de-uso/gemini-NcDwesqA.md`
+- 🎙 **2026-05-19** · Checkpoint - Programa Estruturação/Reestruturação → `_raw/reunioes/2026-05-19_checkpoint-programa-estruturacao-reestruturacao/gemini-IjU4_eSY.md`
+- 🎙 **2026-05-19** · Comitê Engineering Leadership → `_raw/reunioes/2026-05-19_comite-engineering-leadership/gemini-z7aF47hg.md`
+- — **2026-05-19** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-19_daily-cj-tools-backoffice-platform-squad/gemini-ew9QkXAw.md`
+- — **2026-05-19** · EnR-Checkpoint-Roadmap e dúvidas → `_raw/reunioes/2026-05-19_enr-checkpoint-roadmap-e-duvidas/gemini-dvb0CnNk.md`
+- — **2026-05-19** · Novo AE - crédito → `_raw/reunioes/2026-05-19_novo-ae-credito/gemini-UpLGkWGk.md`
+- 🎙 **2026-05-19** · Papo de desenho - AI Factory sales x Nova Arquitetura → `_raw/reunioes/2026-05-19_papo-de-desenho-ai-factory-sales-x-nova-arquitetura/gemini-JvLQz-ew.md`
+- 🎙 **2026-05-19** · [Contracts] Daily → `_raw/reunioes/2026-05-19_contracts-daily/gemini-BB7Y-xdk.md`
+- 🎙 **2026-05-19** · [Contracts] Planning → `_raw/reunioes/2026-05-19_contracts-planning/gemini-1Ikkpxh0.md`
+- 🎙 **2026-05-19** · [Trust] Daily → `_raw/reunioes/2026-05-19_trust-daily/gemini-ug-SyXH8.md`
+- — **2026-05-19** · [User Account] Daily → `_raw/reunioes/2026-05-19_user-account-daily/gemini-4N-B3IDY.md`
+- 🎙 **2026-05-20** · CCB Mãe+TopUp AE - Fluxo de Arquitetura → `_raw/reunioes/2026-05-20_ccb-mae-topup-ae-fluxo-de-arquitetura/gemini-j8uDS-uw.md`
+- 🎙 **2026-05-20** · Comitê FinOps - Sync → `_raw/reunioes/2026-05-20_comite-finops-sync/gemini-Qy-beaBI.md`
+- — **2026-05-20** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-20_daily-cj-tools-backoffice-platform-squad/gemini-q336nUBk.md`
+- 🎙 **2026-05-20** · Decisões Assistidas → `_raw/reunioes/2026-05-20_decisoes-assistidas/gemini-80CE_U54.md`
+- — **2026-05-20** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-05-20_semanal-cj-tools-business-platform/gemini-rylmrAh4.md`
+- 🎙 **2026-05-20** · [Contracts] Daily → `_raw/reunioes/2026-05-20_contracts-daily/gemini-s4U7oipg.md`
+- 🎙 **2026-05-20** · [Monografico] Portal de operações → `_raw/reunioes/2026-05-20_monografico-portal-de-operacoes/gemini-8I-gXbXM.md`
+- — **2026-05-20** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-05-20_ol-aah-refinamento-tecnico/gemini-KGcsbNZg.md`
+- 🎙 **2026-05-20** · [Trust] Daily → `_raw/reunioes/2026-05-20_trust-daily/gemini-ooYLSccA.md`
+- 🎙 **2026-05-20** · [Trust] Planning → `_raw/reunioes/2026-05-20_trust-planning/gemini-gbsdRIm0.md`
+- — **2026-05-20** · [User Account] Daily → `_raw/reunioes/2026-05-20_user-account-daily/gemini-jYerLrpo.md`
+- — **2026-05-21** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-21_daily-cj-tools-backoffice-platform-squad/gemini-vu6Lj2RU.md`
+- 🎙 **2026-05-21** · Novo AE <> AI Factory Backoffice → `_raw/reunioes/2026-05-21_novo-ae-ai-factory-backoffice/gemini-LQI6gdO4.md`
+- — **2026-05-21** · Novo AE <> dados → `_raw/reunioes/2026-05-21_novo-ae-dados/gemini-Q2EUBRtY.md`
+- 🎙 **2026-05-21** · Weekly - [Change Management] → `_raw/reunioes/2026-05-21_weekly-change-management/gemini-UBQV3OCk.md`
+- 🎙 **2026-05-21** · [Contracts] Daily → `_raw/reunioes/2026-05-21_contracts-daily/gemini-FRK1Fkvs.md`
+- 🎙 **2026-05-21** · [Trust] Daily → `_raw/reunioes/2026-05-21_trust-daily/gemini-aTslAA78.md`
+- — **2026-05-21** · [User Account] Daily → `_raw/reunioes/2026-05-21_user-account-daily/gemini-yW_veatI.md`
+- — **2026-05-22** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-05-22_alinhamento-core-components-l-novo-auto-equity/gemini-MFv9SZB0.md`
+- 🎙 **2026-05-22** · Checkpoint - Programa Estruturação/Reestruturação → `_raw/reunioes/2026-05-22_checkpoint-programa-estruturacao-reestruturacao/gemini-s3qw5mCo.md`
+- — **2026-05-22** · GT Estratégico Novo AE → `_raw/reunioes/2026-05-22_gt-estrategico-novo-ae/gemini-D_aVaYfU.md`
+- — **2026-05-22** · Sync Eng BUs → `_raw/reunioes/2026-05-22_sync-eng-bus/gemini-WLtVSwAA.md`
+- 🎙 **2026-05-22** · [Contracts] Daily → `_raw/reunioes/2026-05-22_contracts-daily/gemini-ekvD9i7A.md`
+- 🎙 **2026-05-22** · [Trust] Daily → `_raw/reunioes/2026-05-22_trust-daily/gemini-uEi-OtRA.md`
+- — **2026-05-22** · [User Account] Daily → `_raw/reunioes/2026-05-22_user-account-daily/gemini-m9miD2dk.md`
+- 🎙 **2026-05-25** · Alinhar material do all hands - rollout modelo C2C → `_raw/reunioes/2026-05-25_alinhar-material-do-all-hands-rollout-modelo-c2c/gemini-XV6eV9kQ.md`
+- 🎙 **2026-05-25** · Alinhar material do all hands - rollout modelo C2C → `_raw/reunioes/2026-05-25_alinhar-material-do-all-hands-rollout-modelo-c2c/gemini--J3wApa4.md`
+- — **2026-05-25** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-25_daily-cj-tools-backoffice-platform-squad/gemini-TFfOH9JQ.md`
+- 🎙 **2026-05-25** · [Contracts] Daily → `_raw/reunioes/2026-05-25_contracts-daily/gemini-YULtnEkQ.md`
+- 🎙 **2026-05-25** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-05-25_ol-aah-refinamento-tecnico/gemini-BvlDKVNg.md`
+- 🎙 **2026-05-25** · [Trust] Daily → `_raw/reunioes/2026-05-25_trust-daily/gemini-5OqCNfp0.md`
+- — **2026-05-25** · [User Account] Daily → `_raw/reunioes/2026-05-25_user-account-daily/gemini-ZJR1sLqk.md`
+- — **2026-05-25** · [Weekly] - User Account tática → `_raw/reunioes/2026-05-25_weekly-user-account-tatica/gemini-p0nY1NOM.md`
+- — **2026-05-26** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-05-26_alinhamento-novo-ae-prodtech-e-design/gemini-qpdfbRD8.md`
+- — **2026-05-26** · Alinhamento Semanal → `_raw/reunioes/2026-05-26_alinhamento-semanal/gemini-sNwPYhlI.md`
+- 🎙 **2026-05-26** · Apresentação MR Arquitetura → `_raw/reunioes/2026-05-26_apresentacao-mr-arquitetura/gemini-BdHHcV-M.md`
+- — **2026-05-26** · Aurelio / Eduardo → `_raw/reunioes/2026-05-26_aurelio-eduardo/gemini-ySaaJzBs.md`
+- 🎙 **2026-05-26** · B2B / Novo AutoEquity → `_raw/reunioes/2026-05-26_b2b-novo-autoequity/gemini-04TTCvDU.md`
+- — **2026-05-26** · Comitê ProdTech Leadership → `_raw/reunioes/2026-05-26_comite-prodtech-leadership/gemini-9Yd232iQ.md`
+- — **2026-05-26** · Comitê ProdTech Leadership → `_raw/reunioes/2026-05-26_comite-prodtech-leadership/gemini-pt7OF93c.md`
+- — **2026-05-26** · Novo AE - crédito → `_raw/reunioes/2026-05-26_novo-ae-credito/gemini-AGZv8s-E.md`
+- — **2026-05-26** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-05-26_semanal-cj-tools-business-platform/gemini-g60KO3YQ.md`
+- 🎙 **2026-05-26** · [Monografico] Estratégia CCB mãe AE → `_raw/reunioes/2026-05-26_monografico-estrategia-ccb-mae-ae/gemini-5r-j527M.md`
+- 🎙 **2026-05-26** · [Monografico] Estratégia CCB mãe AE → `_raw/reunioes/2026-05-26_monografico-estrategia-ccb-mae-ae/gemini-R3dZRCPY.md`
+- 🎙 **2026-05-26** · [Trust] Daily → `_raw/reunioes/2026-05-26_trust-daily/gemini--9hq61CQ.md`
+- 🎙 **2026-05-26** · [Trust] Planning → `_raw/reunioes/2026-05-26_trust-planning/gemini-rRfLpXq0.md`
+- — **2026-05-26** · [User Account] Daily → `_raw/reunioes/2026-05-26_user-account-daily/gemini-4ZEYiEzo.md`
+- 🎙 **2026-05-27** · CJ Tools → `_raw/reunioes/2026-05-27_cj-tools/gemini-4t9BnYRI.md`
+- 🎙 **2026-05-27** · [Contracts] Daily → `_raw/reunioes/2026-05-27_contracts-daily/gemini-QIDhX5pU.md`
+- 🎙 **2026-05-27** · [Contracts] Planning → `_raw/reunioes/2026-05-27_contracts-planning/gemini-DXxZNf4k.md`
+- — **2026-05-27** · [OL/AAH] Refinamento Técnico → `_raw/reunioes/2026-05-27_ol-aah-refinamento-tecnico/gemini-82CFzYFc.md`
+- 🎙 **2026-05-27** · [Trust] Daily → `_raw/reunioes/2026-05-27_trust-daily/gemini-zkwudIPU.md`
+- 🎙 **2026-05-27** · [Trust] Daily → `_raw/reunioes/2026-05-27_trust-daily/gemini-KRjBv9tc.md`
+- 🎙 **2026-05-27** · [Trust] Daily → `_raw/reunioes/2026-05-27_trust-daily/gemini-n5UgZ1XU.md`
+- 🎙 **2026-05-28** · Carteirização Decisão Assistidas → `_raw/reunioes/2026-05-28_carteirizacao-decisao-assistidas/gemini-6jVT2G1g.md`
+- — **2026-05-28** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-28_daily-cj-tools-backoffice-platform-squad/gemini-aiXJMw8c.md`
+- 🎙 **2026-05-28** · IQ Externo na NOVA e Antiga arquiteuta → `_raw/reunioes/2026-05-28_iq-externo-na-nova-e-antiga-arquiteuta/gemini-PwFRaw_k.md`
+- — **2026-05-28** · Novo AE <> dados → `_raw/reunioes/2026-05-28_novo-ae-dados/gemini-krzRNTcA.md`
+- 🎙 **2026-05-28** · Weekly - [Change Management] → `_raw/reunioes/2026-05-28_weekly-change-management/gemini-uPQjzadg.md`
+- 🎙 **2026-05-28** · [Contracts] Daily → `_raw/reunioes/2026-05-28_contracts-daily/gemini-PgnV9gzk.md`
+- 🎙 **2026-05-28** · [Orchestrator/Arq. AE/HE] Daily → `_raw/reunioes/2026-05-28_orchestrator-arq-ae-he-daily/gemini-5GgL3ifI.md`
+- 🎙 **2026-05-28** · [Trust] Daily → `_raw/reunioes/2026-05-28_trust-daily/gemini-4DAzShFo.md`
+- — **2026-05-28** · [User Account] Daily → `_raw/reunioes/2026-05-28_user-account-daily/gemini-t2blCcjs.md`
+- 🎙 **2026-05-29** · Alinhamentos Incentivadores Harness Tech Stack → `_raw/reunioes/2026-05-29_alinhamentos-incentivadores-harness-tech-stack/gemini-3xnEcLyA.md`
+- — **2026-05-29** · Checkpoint Core Components & Cross l Modernização Arquitetura → `_raw/reunioes/2026-05-29_checkpoint-core-components-cross-l-modernizacao-arquitetura/gemini-tM-lJSBY.md`
+- — **2026-05-29** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-05-29_daily-cj-tools-backoffice-platform-squad/gemini-R3AiK6CM.md`
+- 🎙 **2026-05-29** · Discussão sobre solicitação de pagamento → `_raw/reunioes/2026-05-29_discussao-sobre-solicitacao-de-pagamento/gemini-36gZxykE.md`
+- — **2026-05-29** · GT Estratégico Novo AE → `_raw/reunioes/2026-05-29_gt-estrategico-novo-ae/gemini-DsPJvDTM.md`
+- 🎙 **2026-05-29** · [Contracts] Daily → `_raw/reunioes/2026-05-29_contracts-daily/gemini-V6ITW-sI.md`
+- 🎙 **2026-05-29** · [Trust] Daily → `_raw/reunioes/2026-05-29_trust-daily/gemini-0WlWoNC4.md`
+- — **2026-05-29** · [User Account] Daily → `_raw/reunioes/2026-05-29_user-account-daily/gemini-YQEe8IF0.md`
+
+## 2026-04
+
+- 🎙 **2026-04-01** · CJ Tools → `_raw/reunioes/2026-04-01_cj-tools/gemini-0_ZF_gKQ.md`
+- — **2026-04-01** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-01_daily-cj-tools-backoffice-platform-squad/gemini-mbEKi-vI.md`
+- 🎙 **2026-04-01** · Formulários Jira - Funding, Billing, Loan → `_raw/reunioes/2026-04-01_formularios-jira-funding-billing-loan/gemini-jGAiVUmM.md`
+- — **2026-04-01** · GT Estratégico Novo AE → `_raw/reunioes/2026-04-01_gt-estrategico-novo-ae/gemini--cb18Uws.md`
+- 🎙 **2026-04-01** · [Contracts] Daily → `_raw/reunioes/2026-04-01_contracts-daily/gemini-qhPbov9c.md`
+- 🎙 **2026-04-01** · [Trust] Daily → `_raw/reunioes/2026-04-01_trust-daily/gemini-u8FGZPaU.md`
+- — **2026-04-01** · [User Account] Daily → `_raw/reunioes/2026-04-01_user-account-daily/gemini-fvDgMXxo.md`
+- — **2026-04-02** · Alinhamento Backoffice Seguros → `_raw/reunioes/2026-04-02_alinhamento-backoffice-seguros/gemini-tiuu12PM.md`
+- — **2026-04-02** · Arquitetura: Steering Committee → `_raw/reunioes/2026-04-02_arquitetura-steering-committee/gemini-5IVipwQk.md`
+- 🎙 **2026-04-02** · Biweekly - [Change Management] → `_raw/reunioes/2026-04-02_biweekly-change-management/gemini-KRkjHYpo.md`
+- 🎙 **2026-04-02** · Formulários chamados Jira → `_raw/reunioes/2026-04-02_formularios-chamados-jira/gemini-V2N7qczU.md`
+- 🎙 **2026-04-02** · Formulários chamados Jira - Beneftis → `_raw/reunioes/2026-04-02_formularios-chamados-jira-beneftis/gemini-f58dw5S0.md`
+- 🎙 **2026-04-02** · Formulários chamados Jira - MX - CJTools → `_raw/reunioes/2026-04-02_formularios-chamados-jira-mx-cjtools/gemini-qa-c3_F0.md`
+- 🎙 **2026-04-02** · [Contracts] Daily → `_raw/reunioes/2026-04-02_contracts-daily/gemini-w8hsbwWU.md`
+- 🎙 **2026-04-02** · [Trust] Daily → `_raw/reunioes/2026-04-02_trust-daily/gemini-DcZage7I.md`
+- — **2026-04-02** · [User Account] Daily → `_raw/reunioes/2026-04-02_user-account-daily/gemini-UimJrPhU.md`
+- — **2026-04-02** · [User Account] Daily → `_raw/reunioes/2026-04-02_user-account-daily/gemini-84iLM_Ws.md`
+- — **2026-04-06** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-06_daily-cj-tools-backoffice-platform-squad/gemini-3shS6ALc.md`
+- 🎙 **2026-04-06** · Integração com Pricing → `_raw/reunioes/2026-04-06_integracao-com-pricing/gemini-vytg4Mi8.md`
+- 🎙 **2026-04-06** · [Contracts] Daily → `_raw/reunioes/2026-04-06_contracts-daily/gemini-6wYbPdf0.md`
+- 🎙 **2026-04-06** · [Trust] Daily → `_raw/reunioes/2026-04-06_trust-daily/gemini-gQrcBGDQ.md`
+- — **2026-04-06** · [User Account] Daily → `_raw/reunioes/2026-04-06_user-account-daily/gemini-_yIDIuec.md`
+- — **2026-04-06** · [Weekly] - User Account tática → `_raw/reunioes/2026-04-06_weekly-user-account-tatica/gemini-M2zTQcVY.md`
+- — **2026-04-07** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-04-07_alinhamento-novo-ae-prodtech-e-design/gemini-zW1Hdo54.md`
+- — **2026-04-07** · Alinhamento Semanal → `_raw/reunioes/2026-04-07_alinhamento-semanal/gemini-tRpKbfAI.md`
+- — **2026-04-07** · Aurelio / Eduardo → `_raw/reunioes/2026-04-07_aurelio-eduardo/gemini-pqBxMdQE.md`
+- 🎙 **2026-04-07** · Comitê Engineering Leadership → `_raw/reunioes/2026-04-07_comite-engineering-leadership/gemini-eHubgh40.md`
+- 🎙 **2026-04-07** · Comitê Engineering Leadership → `_raw/reunioes/2026-04-07_comite-engineering-leadership/gemini-GvBSED3c.md`
+- 🎙 **2026-04-07** · Copy of Checkpoint - Programa Estruturação/Reestruturação → `_raw/reunioes/2026-04-07_copy-of-checkpoint-programa-estruturacao-reestruturacao/gemini-eGAhrT5E.md`
+- — **2026-04-07** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-07_daily-cj-tools-backoffice-platform-squad/gemini-HvGCwoWk.md`
+- — **2026-04-07** · Foco - nova esteira funcionando e2e → `_raw/reunioes/2026-04-07_foco-nova-esteira-funcionando-e2e/gemini-9-onu1_k.md`
+- — **2026-04-07** · Foco - nova esteira funcionando e2e → `_raw/reunioes/2026-04-07_foco-nova-esteira-funcionando-e2e/gemini-iyomGcPc.md`
+- — **2026-04-07** · Foco - nova esteira funcionando e2e → `_raw/reunioes/2026-04-07_foco-nova-esteira-funcionando-e2e/gemini-XbK29U2k.md`
+- — **2026-04-07** · Foco - nova esteira funcionando e2e → `_raw/reunioes/2026-04-07_foco-nova-esteira-funcionando-e2e/gemini-ryAtNXhY.md`
+- — **2026-04-07** · Novo AE - crédito → `_raw/reunioes/2026-04-07_novo-ae-credito/gemini-FYwM7GnI.md`
+- 🎙 **2026-04-07** · Portal de operações - Seguros → `_raw/reunioes/2026-04-07_portal-de-operacoes-seguros/gemini-gyOZhTlw.md`
+- — **2026-04-07** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-04-07_semanal-cj-tools-business-platform/gemini-OkW4mN84.md`
+- 🎙 **2026-04-07** · Tarefador - Portal de Operações → `_raw/reunioes/2026-04-07_tarefador-portal-de-operacoes/gemini-LTdE8nyg.md`
+- 🎙 **2026-04-07** · [Contracts] Daily → `_raw/reunioes/2026-04-07_contracts-daily/gemini-emzQ0Wlo.md`
+- 🎙 **2026-04-07** · [Trust] Daily → `_raw/reunioes/2026-04-07_trust-daily/gemini-HdPTgE1g.md`
+- — **2026-04-07** · [User Account] Daily → `_raw/reunioes/2026-04-07_user-account-daily/gemini-T_1LLKbI.md`
+- — **2026-04-08** · Comitê FinOps - Sync → `_raw/reunioes/2026-04-08_comite-finops-sync/gemini-07XZcTkA.md`
+- — **2026-04-08** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-08_daily-cj-tools-backoffice-platform-squad/gemini-v9GU2XIg.md`
+- 🎙 **2026-04-08** · [Contracts] Daily → `_raw/reunioes/2026-04-08_contracts-daily/gemini-EgfG87no.md`
+- 🎙 **2026-04-08** · [Contracts] Planning → `_raw/reunioes/2026-04-08_contracts-planning/gemini-w1UTTCH4.md`
+- 🎙 **2026-04-08** · [Trust] Daily → `_raw/reunioes/2026-04-08_trust-daily/gemini-ENFOVZ3Q.md`
+- — **2026-04-08** · [User Account] Daily → `_raw/reunioes/2026-04-08_user-account-daily/gemini-wNh6URQk.md`
+- — **2026-04-09** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-04-09_alinhamento-novo-ae-prodtech-e-design/gemini-8sYD5ggk.md`
+- 🎙 **2026-04-09** · Copy of Gestão de Dependências - Nova Arq Auto Equity → `_raw/reunioes/2026-04-09_copy-of-gestao-de-dependencias-nova-arq-auto-equity/gemini-Skd_ouZo.md`
+- 🎙 **2026-04-09** · Copy of Kickoff | POC Sierra → `_raw/reunioes/2026-04-09_copy-of-kickoff-poc-sierra/gemini-G0Q6pxLU.md`
+- — **2026-04-09** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-09_daily-cj-tools-backoffice-platform-squad/gemini-O0ZXpvdU.md`
+- 🎙 **2026-04-09** · Gestão de Dependências - Nova Arq Auto Equity → `_raw/reunioes/2026-04-09_gestao-de-dependencias-nova-arq-auto-equity/gemini-dj36J8_g.md`
+- 🎙 **2026-04-09** · [Contracts] Daily → `_raw/reunioes/2026-04-09_contracts-daily/gemini-hv-V_LfY.md`
+- — **2026-04-09** · [Orchestrator/Arq. AE/HE] Daily → `_raw/reunioes/2026-04-09_orchestrator-arq-ae-he-daily/gemini-4ZTHOfXE.md`
+- 🎙 **2026-04-09** · [Trust] Daily → `_raw/reunioes/2026-04-09_trust-daily/gemini-VSHp1SBU.md`
+- — **2026-04-09** · [User Account] Daily → `_raw/reunioes/2026-04-09_user-account-daily/gemini-d1tJZzkg.md`
+- 🎙 **2026-04-09** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-04-09_user-account-refinamento-tecnico/gemini-FR64yCkw.md`
+- — **2026-04-10** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-04-10_alinhamento-core-components-l-novo-auto-equity/gemini-CHgdT3-w.md`
+- — **2026-04-10** · Copy of Cartão - Checkpoint Quinzenal → `_raw/reunioes/2026-04-10_copy-of-cartao-checkpoint-quinzenal/gemini-8VE1h6Us.md`
+- 🎙 **2026-04-10** · Copy of EnR-Revisão Material Checkpoint → `_raw/reunioes/2026-04-10_copy-of-enr-revisao-material-checkpoint/gemini-jwgf5D8k.md`
+- — **2026-04-10** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-10_daily-cj-tools-backoffice-platform-squad/gemini-sQ68fYVw.md`
+- — **2026-04-10** · GT Estratégico Novo AE → `_raw/reunioes/2026-04-10_gt-estrategico-novo-ae/gemini-GFaxaqUI.md`
+- — **2026-04-10** · Sync Eng BUs → `_raw/reunioes/2026-04-10_sync-eng-bus/gemini-dy7EWSTI.md`
+- 🎙 **2026-04-10** · [Contracts] Daily → `_raw/reunioes/2026-04-10_contracts-daily/gemini-Vv4dhj1g.md`
+- 🎙 **2026-04-10** · [Trust] Daily → `_raw/reunioes/2026-04-10_trust-daily/gemini-1Vr06NO8.md`
+- — **2026-04-10** · [User Account] Daily → `_raw/reunioes/2026-04-10_user-account-daily/gemini-WbqaMJ_A.md`
+- — **2026-04-13** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-13_daily-cj-tools-backoffice-platform-squad/gemini-tIjbHlhw.md`
+- — **2026-04-13** · Foco - nova esteira funcionando e2e → `_raw/reunioes/2026-04-13_foco-nova-esteira-funcionando-e2e/gemini-8A-a3QZw.md`
+- 🎙 **2026-04-13** · Persons → `_raw/reunioes/2026-04-13_persons/gemini-pCSESz9c.md`
+- 🎙 **2026-04-13** · [Contracts] Daily → `_raw/reunioes/2026-04-13_contracts-daily/gemini--ZyR4f6c.md`
+- 🎙 **2026-04-13** · [Trust] Daily → `_raw/reunioes/2026-04-13_trust-daily/gemini-rZH_1AjM.md`
+- — **2026-04-13** · [User Account] Daily → `_raw/reunioes/2026-04-13_user-account-daily/gemini-jTI-5Vv8.md`
+- — **2026-04-13** · [Weekly] - User Account tática → `_raw/reunioes/2026-04-13_weekly-user-account-tatica/gemini-4JuO6CrA.md`
+- — **2026-04-14** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-04-14_alinhamento-novo-ae-prodtech-e-design/gemini-Kc_QYs0c.md`
+- — **2026-04-14** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-14_daily-cj-tools-backoffice-platform-squad/gemini-jJqOLcms.md`
+- — **2026-04-14** · Novo AE - crédito → `_raw/reunioes/2026-04-14_novo-ae-credito/gemini--pAcdkC0.md`
+- — **2026-04-14** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-04-14_semanal-cj-tools-business-platform/gemini-SHZUV5gs.md`
+- 🎙 **2026-04-14** · [Contracts] Daily → `_raw/reunioes/2026-04-14_contracts-daily/gemini-n5mHB2Qg.md`
+- 🎙 **2026-04-14** · [Monografico] CJ Tools → `_raw/reunioes/2026-04-14_monografico-cj-tools/gemini-CjKsM3f4.md`
+- — **2026-04-14** · [Monografico] CJ Tools → `_raw/reunioes/2026-04-14_monografico-cj-tools/gemini-omjYatjQ.md`
+- 🎙 **2026-04-14** · [Trust] Daily → `_raw/reunioes/2026-04-14_trust-daily/gemini-6NakADlM.md`
+- — **2026-04-14** · [User Account] Daily → `_raw/reunioes/2026-04-14_user-account-daily/gemini-x9vQ3dag.md`
+- 🎙 **2026-04-15** · AI Platform - Conectores MCP → `_raw/reunioes/2026-04-15_ai-platform-conectores-mcp/gemini-qHqbvzGw.md`
+- 🎙 **2026-04-15** · Decisões Assistidas - Nova Arquitetura (online) → `_raw/reunioes/2026-04-15_decisoes-assistidas-nova-arquitetura-online/gemini-dCakKsfc.md`
+- 🎙 **2026-04-15** · [Contracts] Daily → `_raw/reunioes/2026-04-15_contracts-daily/gemini-brB9rHHU.md`
+- 🎙 **2026-04-15** · [Contracts] Planning → `_raw/reunioes/2026-04-15_contracts-planning/gemini-59fTVQdg.md`
+- — **2026-04-15** · [User Account] Daily → `_raw/reunioes/2026-04-15_user-account-daily/gemini-shDMYNDo.md`
+- 🎙 **2026-04-16** · Biweekly - [Change Management] → `_raw/reunioes/2026-04-16_biweekly-change-management/gemini-3cg89vyE.md`
+- — **2026-04-16** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-16_daily-cj-tools-backoffice-platform-squad/gemini-TRC6t0Oc.md`
+- — **2026-04-16** · Teste nova esteira → `_raw/reunioes/2026-04-16_teste-nova-esteira/gemini-ZTKj0LrE.md`
+- 🎙 **2026-04-16** · [Contracts] Daily → `_raw/reunioes/2026-04-16_contracts-daily/gemini-gjAdHAN0.md`
+- 🎙 **2026-04-16** · [Trust] Daily → `_raw/reunioes/2026-04-16_trust-daily/gemini-wZeHqDvQ.md`
+- — **2026-04-16** · [User Account] Daily → `_raw/reunioes/2026-04-16_user-account-daily/gemini-FO7BDcPg.md`
+- — **2026-04-16** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-04-16_user-account-refinamento-tecnico/gemini-6ZMmYyUI.md`
+- — **2026-04-16** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-04-16_user-account-refinamento-tecnico/gemini-HKoaaF-M.md`
+- — **2026-04-17** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-04-17_alinhamento-core-components-l-novo-auto-equity/gemini-YPdw5pWU.md`
+- — **2026-04-17** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-17_daily-cj-tools-backoffice-platform-squad/gemini-V1OQAEZ4.md`
+- 🎙 **2026-04-17** · Evandro / Aurelio → `_raw/reunioes/2026-04-17_evandro-aurelio/gemini-TmweikRQ.md`
+- 🎙 **2026-04-17** · GT Estratégico Novo AE → `_raw/reunioes/2026-04-17_gt-estrategico-novo-ae/gemini-XMo30kqA.md`
+- — **2026-04-17** · Sync Eng BUs → `_raw/reunioes/2026-04-17_sync-eng-bus/gemini-kpGMhzto.md`
+- — **2026-04-17** · Teste nova esteira → `_raw/reunioes/2026-04-17_teste-nova-esteira/gemini-Hlru4sA8.md`
+- — **2026-04-17** · Teste nova esteira → `_raw/reunioes/2026-04-17_teste-nova-esteira/gemini-y_Ge86SY.md`
+- 🎙 **2026-04-17** · [Contracts] Daily → `_raw/reunioes/2026-04-17_contracts-daily/gemini-GMhQI_fM.md`
+- 🎙 **2026-04-17** · [Trust] Daily → `_raw/reunioes/2026-04-17_trust-daily/gemini-RtRuOZ9c.md`
+- — **2026-04-17** · [User Account] Daily → `_raw/reunioes/2026-04-17_user-account-daily/gemini-lUM0FhIk.md`
+- 🎙 **2026-04-20** · Comitê Engineering Leadership → `_raw/reunioes/2026-04-20_comite-engineering-leadership/gemini-1hXbSknw.md`
+- — **2026-04-20** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-20_daily-cj-tools-backoffice-platform-squad/gemini-vQqSmWzU.md`
+- — **2026-04-20** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-20_daily-cj-tools-backoffice-platform-squad/gemini-pg0K5eFw.md`
+- 🎙 **2026-04-20** · [Contracts] Daily → `_raw/reunioes/2026-04-20_contracts-daily/gemini-M_c1y6z4.md`
+- 🎙 **2026-04-20** · [Contracts] Daily → `_raw/reunioes/2026-04-20_contracts-daily/gemini-0NFlmSEs.md`
+- 🎙 **2026-04-20** · [Trust] Daily → `_raw/reunioes/2026-04-20_trust-daily/gemini-3C0DCNgE.md`
+- 🎙 **2026-04-22** · Agents environment (acquisition/products) → `_raw/reunioes/2026-04-22_agents-environment-acquisition-products/gemini-8RFo9MQU.md`
+- — **2026-04-22** · Alinhamento Assets v0 / v1 → `_raw/reunioes/2026-04-22_alinhamento-assets-v0-v1/gemini-Y6MtRtXg.md`
+- — **2026-04-22** · Comitê FinOps - Sync → `_raw/reunioes/2026-04-22_comite-finops-sync/gemini-8QEj_Hz0.md`
+- — **2026-04-22** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-22_daily-cj-tools-backoffice-platform-squad/gemini-BYN3blNU.md`
+- — **2026-04-22** · Foco: Testes nova esteira em produção e staging → `_raw/reunioes/2026-04-22_foco-testes-nova-esteira-em-producao-e-staging/gemini-KFzgl99U.md`
+- — **2026-04-22** · Foco: Testes nova esteira em produção e staging → `_raw/reunioes/2026-04-22_foco-testes-nova-esteira-em-producao-e-staging/gemini-sCdXtoqA.md`
+- 🎙 **2026-04-22** · [Contracts] Daily → `_raw/reunioes/2026-04-22_contracts-daily/gemini-luR9e7NY.md`
+- 🎙 **2026-04-22** · [Trust] Daily → `_raw/reunioes/2026-04-22_trust-daily/gemini-FTwIDn3o.md`
+- — **2026-04-22** · [User Account] Daily → `_raw/reunioes/2026-04-22_user-account-daily/gemini-RXyC1zzE.md`
+- — **2026-04-23** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-04-23_alinhamento-novo-ae-prodtech-e-design/gemini-Ulbaj68k.md`
+- — **2026-04-23** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-23_daily-cj-tools-backoffice-platform-squad/gemini-l-RJD5M4.md`
+- 🎙 **2026-04-23** · Meeting started → `_raw/reunioes/2026-04-23_meeting-started-2026-04-23-20-33-cest-notes-by-gemini/gemini-FPG7S6_Q.md`
+- 🎙 **2026-04-23** · Validação de dados bancários → `_raw/reunioes/2026-04-23_validacao-de-dados-bancarios/gemini-sBUYc2Po.md`
+- 🎙 **2026-04-23** · [Contracts] Daily → `_raw/reunioes/2026-04-23_contracts-daily/gemini-8R32OrZ4.md`
+- 🎙 **2026-04-23** · [Contracts] Planning → `_raw/reunioes/2026-04-23_contracts-planning/gemini-E66u8f9Q.md`
+- — **2026-04-23** · [Core Components] Troca de Conhecimento → `_raw/reunioes/2026-04-23_core-components-troca-de-conhecimento/gemini-pVhGJ9eM.md`
+- 🎙 **2026-04-23** · [Trust] Daily → `_raw/reunioes/2026-04-23_trust-daily/gemini-aNOqAslI.md`
+- — **2026-04-23** · [User Account] Daily → `_raw/reunioes/2026-04-23_user-account-daily/gemini-vSAxsRwY.md`
+- — **2026-04-23** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-04-23_user-account-refinamento-tecnico/gemini-bAG3qysU.md`
+- — **2026-04-24** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-04-24_alinhamento-core-components-l-novo-auto-equity/gemini-WbxDxVJA.md`
+- — **2026-04-24** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-24_daily-cj-tools-backoffice-platform-squad/gemini-kO4fq7QM.md`
+- 🎙 **2026-04-24** · Distribuição por agentes → `_raw/reunioes/2026-04-24_distribuicao-por-agentes/gemini-mQebj8Qs.md`
+- 🎙 **2026-04-24** · Distribuição por agentes → `_raw/reunioes/2026-04-24_distribuicao-por-agentes/gemini-aSv2ASYk.md`
+- — **2026-04-24** · GT Estratégico Novo AE → `_raw/reunioes/2026-04-24_gt-estrategico-novo-ae/gemini-4d6SIix0.md`
+- 🎙 **2026-04-24** · Gestão de Dependências - Nova Arq Auto Equity → `_raw/reunioes/2026-04-24_gestao-de-dependencias-nova-arq-auto-equity/gemini-OOsj1FZo.md`
+- 🎙 **2026-04-24** · Gestão de Dependências - Nova Arq Auto Equity → `_raw/reunioes/2026-04-24_gestao-de-dependencias-nova-arq-auto-equity/gemini-qNRIB5cc.md`
+- 🎙 **2026-04-24** · Gestão de Dependências - Nova Arq Insurance → `_raw/reunioes/2026-04-24_gestao-de-dependencias-nova-arq-insurance/gemini-_Hv31F2U.md`
+- 🎙 **2026-04-24** · Gestão de Dependências - Nova Arq Insurance → `_raw/reunioes/2026-04-24_gestao-de-dependencias-nova-arq-insurance/gemini-ff-iaPAY.md`
+- 🎙 **2026-04-24** · Review Material Monthly Arquitetura → `_raw/reunioes/2026-04-24_review-material-monthly-arquitetura/gemini-9uJsyoC4.md`
+- 🎙 **2026-04-24** · Validação Protótipo Portal de Operações → `_raw/reunioes/2026-04-24_validacao-prototipo-portal-de-operacoes/gemini-US2V3dqE.md`
+- 🎙 **2026-04-24** · [Contracts] Daily → `_raw/reunioes/2026-04-24_contracts-daily/gemini-0DfKM-dg.md`
+- 🎙 **2026-04-24** · [Trust] Daily → `_raw/reunioes/2026-04-24_trust-daily/gemini-6YmR0WSE.md`
+- — **2026-04-24** · [User Account] Daily → `_raw/reunioes/2026-04-24_user-account-daily/gemini-8wYewtSQ.md`
+- — **2026-04-27** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-27_daily-cj-tools-backoffice-platform-squad/gemini-N9K_QcFM.md`
+- 🎙 **2026-04-27** · [Contracts] Daily → `_raw/reunioes/2026-04-27_contracts-daily/gemini-TuhDNzkA.md`
+- 🎙 **2026-04-27** · [Orchestrator/Architecture] Planning → `_raw/reunioes/2026-04-27_orchestrator-architecture-planning/gemini-Zolg3GUk.md`
+- 🎙 **2026-04-27** · [Trust] Daily → `_raw/reunioes/2026-04-27_trust-daily/gemini-yNohG46w.md`
+- — **2026-04-27** · [User Account] Daily → `_raw/reunioes/2026-04-27_user-account-daily/gemini-tGjZGIMg.md`
+- — **2026-04-27** · [Weekly] - User Account tática → `_raw/reunioes/2026-04-27_weekly-user-account-tatica/gemini-bdslVKYw.md`
+- — **2026-04-28** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-04-28_alinhamento-novo-ae-prodtech-e-design/gemini-hWqjMipA.md`
+- 🎙 **2026-04-28** · Aurelio / Carol → `_raw/reunioes/2026-04-28_aurelio-carol/gemini-XRbcFHXE.md`
+- — **2026-04-28** · Aurelio / Eduardo → `_raw/reunioes/2026-04-28_aurelio-eduardo/gemini-sXs6I1_I.md`
+- 🎙 **2026-04-28** · Comitê ProdTech Leadership → `_raw/reunioes/2026-04-28_comite-prodtech-leadership/gemini-lpkJ1Nww.md`
+- — **2026-04-28** · Novo AE - crédito → `_raw/reunioes/2026-04-28_novo-ae-credito/gemini-dws0mMbg.md`
+- — **2026-04-28** · Orientações features com IA no backoffice-platform → `_raw/reunioes/2026-04-28_orientacoes-features-com-ia-no-backoffice-platform/gemini-FZQ7sWHk.md`
+- — **2026-04-28** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-04-28_semanal-cj-tools-business-platform/gemini-kYfkNXEw.md`
+- 🎙 **2026-04-28** · [Contracts] Daily → `_raw/reunioes/2026-04-28_contracts-daily/gemini-jwXrVe7U.md`
+- — **2026-04-28** · [Orch/Arch] Refinamento - Fallback Esteira Antiga → `_raw/reunioes/2026-04-28_orch-arch-refinamento-fallback-esteira-antiga/gemini-co-DNqr4.md`
+- 🎙 **2026-04-28** · [Trust] Daily → `_raw/reunioes/2026-04-28_trust-daily/gemini-HiB8SFmg.md`
+- 🎙 **2026-04-28** · [Trust] Daily → `_raw/reunioes/2026-04-28_trust-daily/gemini-91JSwZew.md`
+- 🎙 **2026-04-28** · [Trust] Planning → `_raw/reunioes/2026-04-28_trust-planning/gemini-gzjOYf1c.md`
+- — **2026-04-28** · [User Account] Daily → `_raw/reunioes/2026-04-28_user-account-daily/gemini-nPzyWiOI.md`
+- — **2026-04-28** · [User Account] Daily → `_raw/reunioes/2026-04-28_user-account-daily/gemini-VGByg-Wc.md`
+- 🎙 **2026-04-28** · revisão RFC redesenho contracts → `_raw/reunioes/2026-04-28_revisao-rfc-redesenho-contracts/gemini-09EYeadA.md`
+- 🎙 **2026-04-29** · Alinhamento Cartão de Crédito <> Novo AE → `_raw/reunioes/2026-04-29_alinhamento-cartao-de-credito-novo-ae/gemini-Eo8deA9g.md`
+- — **2026-04-29** · Comitê ProdTech Leadership → `_raw/reunioes/2026-04-29_comite-prodtech-leadership/gemini-sjgza_bY.md`
+- — **2026-04-29** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-29_daily-cj-tools-backoffice-platform-squad/gemini-3SHXUh3w.md`
+- 🎙 **2026-04-29** · Parcerias <> Novo AE → `_raw/reunioes/2026-04-29_parcerias-novo-ae/gemini-vV-ofvxU.md`
+- 🎙 **2026-04-29** · [Contracts] Daily → `_raw/reunioes/2026-04-29_contracts-daily/gemini-xXtU4GRY.md`
+- 🎙 **2026-04-29** · [Contracts] Planning → `_raw/reunioes/2026-04-29_contracts-planning/gemini-D6goo5kM.md`
+- 🎙 **2026-04-29** · [Entrevista] Engineering Manager - Marcelo Machado → `_raw/reunioes/2026-04-29_entrevista-engineering-manager-marcelo-machado/gemini-MR9PIYa0.md`
+- 🎙 **2026-04-29** · [Orchestrator/Arq. AE/HE] Daily → `_raw/reunioes/2026-04-29_orchestrator-arq-ae-he-daily/gemini-hWKaMiFE.md`
+- 🎙 **2026-04-29** · [Trust] Daily → `_raw/reunioes/2026-04-29_trust-daily/gemini-BSkF-TFk.md`
+- — **2026-04-29** · [User Account] Daily → `_raw/reunioes/2026-04-29_user-account-daily/gemini-WEbIDtIU.md`
+- — **2026-04-30** · Arquitetura: Steering Committee → `_raw/reunioes/2026-04-30_arquitetura-steering-committee/gemini-Emt4nd-s.md`
+- 🎙 **2026-04-30** · Biweekly - [Change Management] → `_raw/reunioes/2026-04-30_biweekly-change-management/gemini-wzbu2K4c.md`
+- — **2026-04-30** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-04-30_daily-cj-tools-backoffice-platform-squad/gemini-ZkrEpCLc.md`
+- 🎙 **2026-04-30** · Falando de I.A. → `_raw/reunioes/2026-04-30_falando-de-i-a/gemini-fSBC_Zfc.md`
+- — **2026-04-30** · GT Estratégico Novo AE → `_raw/reunioes/2026-04-30_gt-estrategico-novo-ae/gemini-HxWduMMA.md`
+- — **2026-04-30** · Nova Esteira - Rollout Produção (Para poucos clientes) → `_raw/reunioes/2026-04-30_nova-esteira-rollout-producao-para-poucos-clientes/gemini-K3O-8YlY.md`
+- — **2026-04-30** · Nova Esteira - Rollout Produção (Para poucos clientes) → `_raw/reunioes/2026-04-30_nova-esteira-rollout-producao-para-poucos-clientes/gemini-NYWE0SV4.md`
+- 🎙 **2026-04-30** · Rentals x Backoffice → `_raw/reunioes/2026-04-30_rentals-x-backoffice/gemini-PdZhiYxI.md`
+- 🎙 **2026-04-30** · [Contracts] Daily → `_raw/reunioes/2026-04-30_contracts-daily/gemini-_yGQuZoM.md`
+- 🎙 **2026-04-30** · [Contracts] Retrospectiva → `_raw/reunioes/2026-04-30_contracts-retrospectiva/gemini-JY4VXxv0.md`
+- 🎙 **2026-04-30** · [Trust] Daily → `_raw/reunioes/2026-04-30_trust-daily/gemini-iSsVRGgw.md`
+- — **2026-04-30** · [User Account] Daily → `_raw/reunioes/2026-04-30_user-account-daily/gemini-sWh6uejU.md`
+- — **2026-04-30** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-04-30_user-account-refinamento-tecnico/gemini-E1hi9ewc.md`
+
+## 2026-03
+
+- 🎙 **2026-03-02** · Alinhamento nova estrutura de dados AE → `_raw/reunioes/2026-03-02_alinhamento-nova-estrutura-de-dados-ae/gemini-KMV348Ms.md`
+- — **2026-03-02** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-02_daily-cj-tools-backoffice-platform-squad/gemini-WRMIB2Xo.md`
+- 🎙 **2026-03-02** · Métricas programa de Modernização de Arquitetura → `_raw/reunioes/2026-03-02_metricas-programa-de-modernizacao-de-arquitetura/gemini-GPolBV8A.md`
+- — **2026-03-02** · [Orchestrator] Refinamento Técnico → `_raw/reunioes/2026-03-02_orchestrator-refinamento-tecnico/gemini-g7W2zuHE.md`
+- 🎙 **2026-03-02** · [Refinamento] Refinamento OTP → `_raw/reunioes/2026-03-02_refinamento-refinamento-otp/gemini-QSvEmdGY.md`
+- — **2026-03-02** · [User Account] Daily → `_raw/reunioes/2026-03-02_user-account-daily/gemini-ny03_M3E.md`
+- — **2026-03-02** · [Weekly] - User Account tática → `_raw/reunioes/2026-03-02_weekly-user-account-tatica/gemini-aHjvu5Fc.md`
+- 🎙 **2026-03-03** · Alinhamento Semanal → `_raw/reunioes/2026-03-03_alinhamento-semanal/gemini-qUtXUYoU.md`
+- 🎙 **2026-03-03** · Assets <> AE → `_raw/reunioes/2026-03-03_assets-ae/gemini-dcwmD_Po.md`
+- — **2026-03-03** · Aurelio / Eduardo → `_raw/reunioes/2026-03-03_aurelio-eduardo/gemini-mnLCOZ0o.md`
+- — **2026-03-03** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-03_daily-cj-tools-backoffice-platform-squad/gemini-mcCPPihk.md`
+- — **2026-03-03** · Novo AE - crédito → `_raw/reunioes/2026-03-03_novo-ae-credito/gemini-hRXKbLuY.md`
+- — **2026-03-03** · [Novo Auto Equity] Troca de Conhecimento → `_raw/reunioes/2026-03-03_novo-auto-equity-troca-de-conhecimento/gemini-1Q5CkGjU.md`
+- — **2026-03-03** · [User Account] Daily → `_raw/reunioes/2026-03-03_user-account-daily/gemini-zYi728CQ.md`
+- 🎙 **2026-03-04** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-03-04_alinhamento-novo-ae-prodtech-e-design/gemini-_pyGc9YM.md`
+- 🎙 **2026-03-04** · Communication <> LoanApplication → `_raw/reunioes/2026-03-04_communication-loanapplication/gemini-kFW-RZxk.md`
+- 🎙 **2026-03-04** · Contract Overview Tecnico → `_raw/reunioes/2026-03-04_contract-overview-tecnico/gemini-A8uCtWcM.md`
+- 🎙 **2026-03-04** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-04_daily-cj-tools-backoffice-platform-squad/gemini-XR061APc.md`
+- — **2026-03-04** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-04_daily-cj-tools-backoffice-platform-squad/gemini-RfI5PLf8.md`
+- 🎙 **2026-03-04** · [Arquitetura AE/HE] Refinamento Técnico → `_raw/reunioes/2026-03-04_arquitetura-ae-he-refinamento-tecnico/gemini-atPOMwsY.md`
+- 🎙 **2026-03-04** · [Orchestrator] Refinamento Técnico → `_raw/reunioes/2026-03-04_orchestrator-refinamento-tecnico/gemini-D5JTc-zM.md`
+- 🎙 **2026-03-04** · [Trust] Daily → `_raw/reunioes/2026-03-04_trust-daily/gemini-7ORjJLaE.md`
+- 🎙 **2026-03-04** · [Trust] Daily → `_raw/reunioes/2026-03-04_trust-daily/gemini-LRwPbdaI.md`
+- — **2026-03-04** · [User Account] Daily → `_raw/reunioes/2026-03-04_user-account-daily/gemini-AVNnkQJo.md`
+- — **2026-03-05** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-05_daily-cj-tools-backoffice-platform-squad/gemini-a1Y-5cZc.md`
+- 🎙 **2026-03-05** · Estratégias AI-SD + C2C → `_raw/reunioes/2026-03-05_estrategias-ai-sd-c2c/gemini-wVc8xte4.md`
+- 🎙 **2026-03-05** · Novo AE <> dados → `_raw/reunioes/2026-03-05_novo-ae-dados/gemini-hjhLbqnQ.md`
+- 🎙 **2026-03-05** · [Contracts] Daily → `_raw/reunioes/2026-03-05_contracts-daily/gemini-_w0_MVJs.md`
+- 🎙 **2026-03-05** · [Trust] Daily → `_raw/reunioes/2026-03-05_trust-daily/gemini-PAoa05G0.md`
+- — **2026-03-05** · [User Account] Daily → `_raw/reunioes/2026-03-05_user-account-daily/gemini-oKtmpQ3w.md`
+- 🎙 **2026-03-05** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-03-05_user-account-refinamento-tecnico/gemini-kPgGieTM.md`
+- 🎙 **2026-03-05** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-03-05_user-account-refinamento-tecnico/gemini-Yeg4SsTU.md`
+- — **2026-03-06** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-03-06_alinhamento-core-components-l-novo-auto-equity/gemini-nqJmxl7M.md`
+- — **2026-03-06** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-06_daily-cj-tools-backoffice-platform-squad/gemini-gJws311c.md`
+- 🎙 **2026-03-06** · GT Estratégico Novo AE → `_raw/reunioes/2026-03-06_gt-estrategico-novo-ae/gemini-wF_DC7ws.md`
+- — **2026-03-06** · Sync Eng BUs → `_raw/reunioes/2026-03-06_sync-eng-bus/gemini-HdYGQQCY.md`
+- 🎙 **2026-03-06** · [Contracts] Daily → `_raw/reunioes/2026-03-06_contracts-daily/gemini-yOUBCcU8.md`
+- 🎙 **2026-03-06** · [Trust] Daily → `_raw/reunioes/2026-03-06_trust-daily/gemini-SZmcNA78.md`
+- — **2026-03-06** · [User Account] Daily → `_raw/reunioes/2026-03-06_user-account-daily/gemini-Q7_g6mJg.md`
+- — **2026-03-09** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-09_daily-cj-tools-backoffice-platform-squad/gemini-apGxVbZY.md`
+- 🎙 **2026-03-09** · [Contracts] Daily → `_raw/reunioes/2026-03-09_contracts-daily/gemini-eRsVZJYg.md`
+- — **2026-03-09** · [Orchestrator] Refinamento Técnico → `_raw/reunioes/2026-03-09_orchestrator-refinamento-tecnico/gemini-Z7gziN5c.md`
+- 🎙 **2026-03-09** · [Trust] Daily → `_raw/reunioes/2026-03-09_trust-daily/gemini-EBXDUW8U.md`
+- — **2026-03-09** · [User Account] Daily → `_raw/reunioes/2026-03-09_user-account-daily/gemini-PE_Jd9IU.md`
+- — **2026-03-09** · [Weekly] - User Account tática → `_raw/reunioes/2026-03-09_weekly-user-account-tatica/gemini-kY1Y1L00.md`
+- 🎙 **2026-03-10** · AE x Contracts - Ajustes para LAP → `_raw/reunioes/2026-03-10_ae-x-contracts-ajustes-para-lap/gemini-gOYk-Dvg.md`
+- — **2026-03-10** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-10_daily-cj-tools-backoffice-platform-squad/gemini-jdF1E6b4.md`
+- — **2026-03-10** · Novo AE - crédito → `_raw/reunioes/2026-03-10_novo-ae-credito/gemini-9BsH-Y5A.md`
+- 🎙 **2026-03-10** · [Contracts] Daily → `_raw/reunioes/2026-03-10_contracts-daily/gemini-jEQf5684.md`
+- 🎙 **2026-03-10** · [Trust] Daily → `_raw/reunioes/2026-03-10_trust-daily/gemini-_hYdXUkI.md`
+- — **2026-03-10** · [User Account] Daily → `_raw/reunioes/2026-03-10_user-account-daily/gemini-jZUYzP5I.md`
+- — **2026-03-11** · Comitê FinOps - Sync → `_raw/reunioes/2026-03-11_comite-finops-sync/gemini-ANSHRpX8.md`
+- — **2026-03-11** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-11_daily-cj-tools-backoffice-platform-squad/gemini-Z3k5iM_s.md`
+- — **2026-03-11** · Novo AE - crédito (2) → `_raw/reunioes/2026-03-11_novo-ae-credito-2/gemini-ZDlbJmUA.md`
+- 🎙 **2026-03-11** · [Contracts] Daily → `_raw/reunioes/2026-03-11_contracts-daily/gemini-aNp8Z6ck.md`
+- — **2026-03-11** · [Orchestrator] Refinamento Técnico → `_raw/reunioes/2026-03-11_orchestrator-refinamento-tecnico/gemini-dBxbyedE.md`
+- 🎙 **2026-03-11** · [Trust] Daily → `_raw/reunioes/2026-03-11_trust-daily/gemini-dyVgrim8.md`
+- — **2026-03-11** · [User Account] Daily → `_raw/reunioes/2026-03-11_user-account-daily/gemini-HRRKjAmQ.md`
+- — **2026-03-12** · [User Account] Daily → `_raw/reunioes/2026-03-12_user-account-daily/gemini-Mp047kQc.md`
+- — **2026-03-13** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-03-13_alinhamento-core-components-l-novo-auto-equity/gemini-PgXCJH2A.md`
+- — **2026-03-13** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-13_daily-cj-tools-backoffice-platform-squad/gemini-5zJBCndE.md`
+- — **2026-03-13** · Sync Eng BUs → `_raw/reunioes/2026-03-13_sync-eng-bus/gemini-MvtblAR0.md`
+- 🎙 **2026-03-13** · [Contracts] Daily → `_raw/reunioes/2026-03-13_contracts-daily/gemini-wEyTVZLY.md`
+- 🎙 **2026-03-13** · [Trust] Daily → `_raw/reunioes/2026-03-13_trust-daily/gemini-3U3FA-Ec.md`
+- — **2026-03-13** · [User Account] Daily → `_raw/reunioes/2026-03-13_user-account-daily/gemini-smY8B2qg.md`
+- — **2026-03-16** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-16_daily-cj-tools-backoffice-platform-squad/gemini-yURHmMDE.md`
+- 🎙 **2026-03-16** · [Contracts] Daily → `_raw/reunioes/2026-03-16_contracts-daily/gemini-lQjznJfk.md`
+- 🎙 **2026-03-16** · [Trust] Daily → `_raw/reunioes/2026-03-16_trust-daily/gemini-1mdDjUwI.md`
+- — **2026-03-16** · [User Account] Daily → `_raw/reunioes/2026-03-16_user-account-daily/gemini-_0EVPRLc.md`
+- — **2026-03-16** · [Weekly] - User Account tática → `_raw/reunioes/2026-03-16_weekly-user-account-tatica/gemini-B4piV0RQ.md`
+- — **2026-03-17** · Alinhamento Semanal → `_raw/reunioes/2026-03-17_alinhamento-semanal/gemini-viSyFQuo.md`
+- — **2026-03-17** · Aurelio / Eduardo → `_raw/reunioes/2026-03-17_aurelio-eduardo/gemini-V1SuD0Hk.md`
+- — **2026-03-17** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-17_daily-cj-tools-backoffice-platform-squad/gemini-KcT-TWnM.md`
+- — **2026-03-17** · Novo AE - crédito → `_raw/reunioes/2026-03-17_novo-ae-credito/gemini-RWEamEEk.md`
+- 🎙 **2026-03-17** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-03-17_semanal-cj-tools-business-platform/gemini-vwRd2hPI.md`
+- 🎙 **2026-03-17** · [Contracts] Daily → `_raw/reunioes/2026-03-17_contracts-daily/gemini-oVzxSTHQ.md`
+- 🎙 **2026-03-17** · [Trust] Daily → `_raw/reunioes/2026-03-17_trust-daily/gemini-Dlphzcr0.md`
+- — **2026-03-17** · [User Account] Daily → `_raw/reunioes/2026-03-17_user-account-daily/gemini-9TnBLzM4.md`
+- 🎙 **2026-03-18** · CJ Tools → `_raw/reunioes/2026-03-18_cj-tools/gemini-OJDKFJ8E.md`
+- — **2026-03-18** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-18_daily-cj-tools-backoffice-platform-squad/gemini-yn5igN4k.md`
+- — **2026-03-18** · Refinamento do SDK da CERTA → `_raw/reunioes/2026-03-18_refinamento-do-sdk-da-certa/gemini-3_Gee9NI.md`
+- — **2026-03-18** · [Orchestrator] Refinamento Técnico → `_raw/reunioes/2026-03-18_orchestrator-refinamento-tecnico/gemini-2-EjcP9w.md`
+- 🎙 **2026-03-18** · [Trust] Daily → `_raw/reunioes/2026-03-18_trust-daily/gemini-0-uxaXbc.md`
+- — **2026-03-18** · [User Account] Daily → `_raw/reunioes/2026-03-18_user-account-daily/gemini-gc716CGI.md`
+- — **2026-03-19** · Arquitetura: Steering Committee → `_raw/reunioes/2026-03-19_arquitetura-steering-committee/gemini-XNtgra_w.md`
+- 🎙 **2026-03-19** · Biweekly - [Change Management] → `_raw/reunioes/2026-03-19_biweekly-change-management/gemini-aEW91cjE.md`
+- — **2026-03-19** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-19_daily-cj-tools-backoffice-platform-squad/gemini-QKgyaVZ4.md`
+- 🎙 **2026-03-19** · Novo AE <> dados → `_raw/reunioes/2026-03-19_novo-ae-dados/gemini-GeWCSI9s.md`
+- 🎙 **2026-03-19** · Validação Dados Bancários → `_raw/reunioes/2026-03-19_validacao-dados-bancarios/gemini-JFXZ-Hn0.md`
+- 🎙 **2026-03-19** · [Contracts] Daily → `_raw/reunioes/2026-03-19_contracts-daily/gemini-GrAgnGU8.md`
+- 🎙 **2026-03-19** · [Trust] Daily → `_raw/reunioes/2026-03-19_trust-daily/gemini-KLvQkt14.md`
+- — **2026-03-19** · [User Account] Daily → `_raw/reunioes/2026-03-19_user-account-daily/gemini-9n7x7HxI.md`
+- — **2026-03-19** · [User Account] Refinamento Técnico → `_raw/reunioes/2026-03-19_user-account-refinamento-tecnico/gemini-CesK5lBY.md`
+- — **2026-03-20** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-03-20_alinhamento-core-components-l-novo-auto-equity/gemini-9yyxta3c.md`
+- — **2026-03-20** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-20_daily-cj-tools-backoffice-platform-squad/gemini-_5d1tu9M.md`
+- 🎙 **2026-03-20** · EnR-Roadmap e top up → `_raw/reunioes/2026-03-20_enr-roadmap-e-top-up/gemini-qkd-Gk0A.md`
+- — **2026-03-20** · Sync Eng BUs → `_raw/reunioes/2026-03-20_sync-eng-bus/gemini-Fy6bmAOg.md`
+- 🎙 **2026-03-20** · [Contracts] Daily → `_raw/reunioes/2026-03-20_contracts-daily/gemini-y-3SE2k8.md`
+- 🎙 **2026-03-20** · [Trust] Daily → `_raw/reunioes/2026-03-20_trust-daily/gemini-u49D21VA.md`
+- — **2026-03-20** · [User Account] Daily → `_raw/reunioes/2026-03-20_user-account-daily/gemini-yPvspH_8.md`
+- 🎙 **2026-03-23** · Alinhamento CJ Tools → `_raw/reunioes/2026-03-23_alinhamento-cj-tools/gemini-bRH2ii9Y.md`
+- — **2026-03-23** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-23_daily-cj-tools-backoffice-platform-squad/gemini-2QYCt-wc.md`
+- 🎙 **2026-03-23** · Overview da solução de Cartão → `_raw/reunioes/2026-03-23_overview-da-solucao-de-cartao/gemini-1C8C-IWU.md`
+- 🎙 **2026-03-23** · Overview solução Arquitetura CCB mãe → `_raw/reunioes/2026-03-23_overview-solucao-arquitetura-ccb-mae/gemini-UGar_nsg.md`
+- 🎙 **2026-03-23** · [Contracts] Daily → `_raw/reunioes/2026-03-23_contracts-daily/gemini-fwnnDers.md`
+- 🎙 **2026-03-23** · [Trust] Daily → `_raw/reunioes/2026-03-23_trust-daily/gemini-FNp5eNPk.md`
+- — **2026-03-23** · [User Account] Daily → `_raw/reunioes/2026-03-23_user-account-daily/gemini-qp0FToUQ.md`
+- — **2026-03-23** · [Weekly] - User Account tática → `_raw/reunioes/2026-03-23_weekly-user-account-tatica/gemini-_8V0mf40.md`
+- 🎙 **2026-03-23** · revisão solução nova arq + roteamento de contratos → `_raw/reunioes/2026-03-23_revisao-solucao-nova-arq-roteamento-de-contratos/gemini-wEFZJecE.md`
+- — **2026-03-24** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-03-24_alinhamento-novo-ae-prodtech-e-design/gemini-T48D46gA.md`
+- — **2026-03-24** · Aurelio / Eduardo → `_raw/reunioes/2026-03-24_aurelio-eduardo/gemini-_6aTE_as.md`
+- 🎙 **2026-03-24** · Comitê ProdTech Leadership → `_raw/reunioes/2026-03-24_comite-prodtech-leadership/gemini-c9kpilOM.md`
+- 🎙 **2026-03-24** · Contracts x Components - Passagem de Conhecimento → `_raw/reunioes/2026-03-24_contracts-x-components-passagem-de-conhecimento/gemini-GdbNbYGg.md`
+- — **2026-03-24** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-24_daily-cj-tools-backoffice-platform-squad/gemini-V-Kbj5SA.md`
+- — **2026-03-24** · Novo AE - crédito → `_raw/reunioes/2026-03-24_novo-ae-credito/gemini-E-8zmar0.md`
+- — **2026-03-24** · Padrão de eventos de CDP e Mapeamento de traces (Segment.identify) → `_raw/reunioes/2026-03-24_padrao-de-eventos-de-cdp-e-mapeamento-de-traces-segment-iden/gemini-ZptlxlUo.md`
+- 🎙 **2026-03-24** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-03-24_semanal-cj-tools-business-platform/gemini-cVqDAboo.md`
+- 🎙 **2026-03-24** · [Contracts] Daily → `_raw/reunioes/2026-03-24_contracts-daily/gemini-oYcCmlTs.md`
+- 🎙 **2026-03-24** · [Trust] Daily → `_raw/reunioes/2026-03-24_trust-daily/gemini-LqBry-mI.md`
+- — **2026-03-24** · [User Account] Daily → `_raw/reunioes/2026-03-24_user-account-daily/gemini-dJsMcyHw.md`
+- 🎙 **2026-03-25** · CJ Tools → `_raw/reunioes/2026-03-25_cj-tools/gemini-Y7k_g1BU.md`
+- — **2026-03-25** · Comitê FinOps - Sync → `_raw/reunioes/2026-03-25_comite-finops-sync/gemini-Xqlmpy-s.md`
+- — **2026-03-25** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-25_daily-cj-tools-backoffice-platform-squad/gemini-V2-A-Kgo.md`
+- 🎙 **2026-03-25** · [Contracts] Daily → `_raw/reunioes/2026-03-25_contracts-daily/gemini-EXeW1asU.md`
+- 🎙 **2026-03-25** · [Trust] Daily → `_raw/reunioes/2026-03-25_trust-daily/gemini-pwFZtYec.md`
+- 🎙 **2026-03-25** · [Trust] Daily → `_raw/reunioes/2026-03-25_trust-daily/gemini-txnQaHPM.md`
+- — **2026-03-25** · [User Account] Daily → `_raw/reunioes/2026-03-25_user-account-daily/gemini-nbf5aimY.md`
+- — **2026-03-26** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-03-26_alinhamento-novo-ae-prodtech-e-design/gemini-v5ntlB2E.md`
+- 🎙 **2026-03-26** · Apresentação MR Arquitetura → `_raw/reunioes/2026-03-26_apresentacao-mr-arquitetura/gemini-Dm6XmfVE.md`
+- — **2026-03-26** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-26_daily-cj-tools-backoffice-platform-squad/gemini-wqZTFFcc.md`
+- 🎙 **2026-03-26** · MCP - Server Strategy → `_raw/reunioes/2026-03-26_mcp-server-strategy/gemini-3D7GqXpo.md`
+- 🎙 **2026-03-26** · Tatiana / Felipe → `_raw/reunioes/2026-03-26_tatiana-felipe/gemini-iqWJvcFc.md`
+- 🎙 **2026-03-26** · [Contracts] Daily → `_raw/reunioes/2026-03-26_contracts-daily/gemini-h-G72JZw.md`
+- 🎙 **2026-03-26** · [Trust] Daily → `_raw/reunioes/2026-03-26_trust-daily/gemini-Hc08BN1E.md`
+- — **2026-03-26** · [User Account] Daily → `_raw/reunioes/2026-03-26_user-account-daily/gemini-_UuLvX9E.md`
+- — **2026-03-27** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-03-27_alinhamento-core-components-l-novo-auto-equity/gemini-7m0R1Cyg.md`
+- — **2026-03-27** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-27_daily-cj-tools-backoffice-platform-squad/gemini-Sx8hp80c.md`
+- 🎙 **2026-03-27** · GT Estratégico Novo AE → `_raw/reunioes/2026-03-27_gt-estrategico-novo-ae/gemini-JOcDt1HI.md`
+- 🎙 **2026-03-27** · Gestão de Dependências - Nova Arq Auto Equity → `_raw/reunioes/2026-03-27_gestao-de-dependencias-nova-arq-auto-equity/gemini-QN6b-fY4.md`
+- 🎙 **2026-03-27** · Gestão de Dependências - Nova Arq Auto Equity → `_raw/reunioes/2026-03-27_gestao-de-dependencias-nova-arq-auto-equity/gemini-Hfu2jwXc.md`
+- — **2026-03-27** · Gestão de Dependências - Nova Arq Insurance → `_raw/reunioes/2026-03-27_gestao-de-dependencias-nova-arq-insurance/gemini-v5GX8fOU.md`
+- 🎙 **2026-03-27** · Orq < > AE <> Contract → `_raw/reunioes/2026-03-27_orq-ae-contract/gemini-4CUXoEFY.md`
+- — **2026-03-27** · Sync Eng BUs → `_raw/reunioes/2026-03-27_sync-eng-bus/gemini-O0wMO2ns.md`
+- 🎙 **2026-03-27** · [Contracts] Daily → `_raw/reunioes/2026-03-27_contracts-daily/gemini-W8PI9j70.md`
+- 🎙 **2026-03-27** · [Trust] Daily → `_raw/reunioes/2026-03-27_trust-daily/gemini-vMds3_3c.md`
+- — **2026-03-27** · [User Account] Daily → `_raw/reunioes/2026-03-27_user-account-daily/gemini-QJIH-Qyg.md`
+- — **2026-03-30** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-30_daily-cj-tools-backoffice-platform-squad/gemini-d9-LT3NQ.md`
+- — **2026-03-30** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-30_daily-cj-tools-backoffice-platform-squad/gemini-cD0xRq_k.md`
+- 🎙 **2026-03-30** · Documentoscopia → `_raw/reunioes/2026-03-30_documentoscopia/gemini-KGNj17kY.md`
+- 🎙 **2026-03-30** · Formulário chamados Jira - Collections → `_raw/reunioes/2026-03-30_formulario-chamados-jira-collections/gemini-KRahaS2s.md`
+- 🎙 **2026-03-30** · [Contracts] Daily → `_raw/reunioes/2026-03-30_contracts-daily/gemini-66XsO1cE.md`
+- 🎙 **2026-03-30** · [Trust] Daily → `_raw/reunioes/2026-03-30_trust-daily/gemini-NXz1p23E.md`
+- — **2026-03-30** · [User Account] Daily → `_raw/reunioes/2026-03-30_user-account-daily/gemini-MY77cK7E.md`
+- — **2026-03-30** · [Weekly] - User Account tática → `_raw/reunioes/2026-03-30_weekly-user-account-tatica/gemini-mH80XH7k.md`
+- — **2026-03-31** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-03-31_alinhamento-core-components-l-novo-auto-equity/gemini-fhUxf1Pw.md`
+- — **2026-03-31** · Alinhamento Novo AE [prodtech e design] → `_raw/reunioes/2026-03-31_alinhamento-novo-ae-prodtech-e-design/gemini-wgnxhiHA.md`
+- — **2026-03-31** · Aurelio / Eduardo → `_raw/reunioes/2026-03-31_aurelio-eduardo/gemini-cD0hpVOo.md`
+- — **2026-03-31** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-03-31_daily-cj-tools-backoffice-platform-squad/gemini-he0w6r-g.md`
+- 🎙 **2026-03-31** · EnR-Checkpoint-Roadmap e dúvidas → `_raw/reunioes/2026-03-31_enr-checkpoint-roadmap-e-duvidas/gemini-YVedD5gU.md`
+- 🎙 **2026-03-31** · Formulários MeAjudaTech - Insurance → `_raw/reunioes/2026-03-31_formularios-meajudatech-insurance/gemini-tji8l2TQ.md`
+- 🎙 **2026-03-31** · Formulários chamados Jira → `_raw/reunioes/2026-03-31_formularios-chamados-jira/gemini-XGcwykiE.md`
+- 🎙 **2026-03-31** · Formulários chamados Jira - B2B → `_raw/reunioes/2026-03-31_formularios-chamados-jira-b2b/gemini--t4DoM5g.md`
+- 🎙 **2026-03-31** · Formulários chamados Jira - Components → `_raw/reunioes/2026-03-31_formularios-chamados-jira-components/gemini-zEuEIN8M.md`
+- — **2026-03-31** · Novo AE - crédito → `_raw/reunioes/2026-03-31_novo-ae-credito/gemini-bSAsgW38.md`
+- — **2026-03-31** · Pair programming (bff+graphql) → `_raw/reunioes/2026-03-31_pair-programming-bff-graphql/gemini-ogJU3bpU.md`
+- — **2026-03-31** · Semanal CJ Tools <> Business Platform → `_raw/reunioes/2026-03-31_semanal-cj-tools-business-platform/gemini-YJZhx7R4.md`
+- 🎙 **2026-03-31** · [Contracts] Daily → `_raw/reunioes/2026-03-31_contracts-daily/gemini-DqyBocjM.md`
+- 🎙 **2026-03-31** · [Trust] Daily → `_raw/reunioes/2026-03-31_trust-daily/gemini-M9lBXAvg.md`
+- 🎙 **2026-03-31** · [User Account] Daily → `_raw/reunioes/2026-03-31_user-account-daily/gemini-idgyzN8A.md`
+
+## 2026-02
+
+- 🎙 **2026-02-04** · Autofin C2C: Arquitetura - Zoho, Twilio Flex e Communication → `_raw/reunioes/2026-02-04_autofin-c2c-arquitetura-zoho-twilio-flex-e-communication/gemini-WLEj51eE.md`
+- 🎙 **2026-02-04** · Governança AI → `_raw/reunioes/2026-02-04_governanca-ai/gemini--ybtKo18.md`
+- 🎙 **2026-02-04** · Reboot loan-application → `_raw/reunioes/2026-02-04_reboot-loan-application/gemini-vzyMdbso.md`
+- 🎙 **2026-02-06** · All Hands - Kickoff 2026 → `_raw/reunioes/2026-02-06_all-hands-kickoff-2026/gemini-_Bmj9wxw.md`
+- 🎙 **2026-02-09** · Componente Estruturação/Reestruturação → `_raw/reunioes/2026-02-09_componente-estruturacao-reestruturacao/gemini-omxPQT4Q.md`
+- — **2026-02-10** · Aurelio / Eduardo → `_raw/reunioes/2026-02-10_aurelio-eduardo/gemini-aqxFjIBQ.md`
+- 🎙 **2026-02-10** · Creditas <> TransUnion → `_raw/reunioes/2026-02-10_creditas-transunion/gemini-nrG6NpnA.md`
+- 🎙 **2026-02-10** · Reestruturações → `_raw/reunioes/2026-02-10_reestruturacoes/gemini-OM1FCQiM.md`
+- 🎙 **2026-02-11** · Novo Auto Equity - Tech Discovery → `_raw/reunioes/2026-02-11_novo-auto-equity-tech-discovery/gemini-KiVPNgq8.md`
+- — **2026-02-12** · Arquitetura: Steering Committee → `_raw/reunioes/2026-02-12_arquitetura-steering-committee/gemini-tdQHFAjY.md`
+- — **2026-02-12** · Comitê FinOps - Sync → `_raw/reunioes/2026-02-12_comite-finops-sync/gemini-871XZpIQ.md`
+- 🎙 **2026-02-13** · Componente Estruturação/Reestruturação → `_raw/reunioes/2026-02-13_componente-estruturacao-reestruturacao/gemini-4fg1aD7A.md`
+- 🎙 **2026-02-13** · Hospedagem do Crivo → `_raw/reunioes/2026-02-13_hospedagem-do-crivo/gemini-mG5WBx8M.md`
+- 🎙 **2026-02-13** · Sync Eng BUs → `_raw/reunioes/2026-02-13_sync-eng-bus/gemini-wQpZFV2I.md`
+- 🎙 **2026-02-18** · Contexto de Assets e Vistoria → `_raw/reunioes/2026-02-18_contexto-de-assets-e-vistoria/gemini-pdig-mRA.md`
+- — **2026-02-18** · Novo Auto Equity - Tech Discovery → `_raw/reunioes/2026-02-18_novo-auto-equity-tech-discovery/gemini-kVP6Yd-M.md`
+- 🎙 **2026-02-19** · AI-Factory Code (Next Step) → `_raw/reunioes/2026-02-19_ai-factory-code-next-step/gemini-lRG6jWkI.md`
+- — **2026-02-19** · Arquitetura: Steering Committee → `_raw/reunioes/2026-02-19_arquitetura-steering-committee/gemini-kkWTwzs8.md`
+- 🎙 **2026-02-19** · Componente Estruturação/Reestruturação+Originação → `_raw/reunioes/2026-02-19_componente-estruturacao-reestruturacao-originacao/gemini-hSvt5gfs.md`
+- 🎙 **2026-02-19** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-02-19_daily-cj-tools-backoffice-platform-squad/gemini-EkwusznQ.md`
+- 🎙 **2026-02-19** · Novo Auto Equity - Tech Discovery → `_raw/reunioes/2026-02-19_novo-auto-equity-tech-discovery/gemini-q5NhVRTM.md`
+- — **2026-02-19** · [Novo Auto Equity] Troca de Conhecimento → `_raw/reunioes/2026-02-19_novo-auto-equity-troca-de-conhecimento/gemini-Rbiucn2o.md`
+- 🎙 **2026-02-20** · Acoplamento Antigo AE <> Novo AE <> IA factory → `_raw/reunioes/2026-02-20_acoplamento-antigo-ae-novo-ae-ia-factory/gemini-xXbFSy3I.md`
+- 🎙 **2026-02-20** · Contexto de Vistoria Digital / Vehicle / infocar-collector → `_raw/reunioes/2026-02-20_contexto-de-vistoria-digital-vehicle-infocar-collector/gemini-NmnWwxr8.md`
+- — **2026-02-20** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-02-20_daily-cj-tools-backoffice-platform-squad/gemini-dlm80IEg.md`
+- — **2026-02-20** · Sync Eng BUs → `_raw/reunioes/2026-02-20_sync-eng-bus/gemini-xMRuQ6a8.md`
+- 🎙 **2026-02-20** · [User Account] Daily → `_raw/reunioes/2026-02-20_user-account-daily/gemini-QR_ciCms.md`
+- 🎙 **2026-02-23** · Componente Estruturação/Reestruturação+Originação2 → `_raw/reunioes/2026-02-23_componente-estruturacao-reestruturacao-originacao2/gemini-VX9dlX4s.md`
+- — **2026-02-23** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-02-23_daily-cj-tools-backoffice-platform-squad/gemini-RN6toGW8.md`
+- 🎙 **2026-02-23** · Kick-off Novo AE → `_raw/reunioes/2026-02-23_kick-off-novo-ae/gemini-knsD4NOw.md`
+- 🎙 **2026-02-23** · Persons X Invoice X SGM → `_raw/reunioes/2026-02-23_persons-x-invoice-x-sgm/gemini-wRdXJ5is.md`
+- 🎙 **2026-02-23** · [Weekly] - User Account tática → `_raw/reunioes/2026-02-23_weekly-user-account-tatica/gemini-9K_dwNDc.md`
+- — **2026-02-24** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-02-24_daily-cj-tools-backoffice-platform-squad/gemini-eNjuWx2I.md`
+- 🎙 **2026-02-24** · Novo AE - crédito → `_raw/reunioes/2026-02-24_novo-ae-credito/gemini-oVYAxgpo.md`
+- — **2026-02-24** · Novo Auto Equity - Tech Discovery → `_raw/reunioes/2026-02-24_novo-auto-equity-tech-discovery/gemini-Jyy_cZw4.md`
+- 🎙 **2026-02-24** · Papo Arq. User and asset and CJ tools (desculpem a agenda atropelada) → `_raw/reunioes/2026-02-24_papo-arq-user-and-asset-and-cj-tools-desculpem-a-agenda-atro/gemini-bU6YrTl0.md`
+- — **2026-02-25** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-02-25_daily-cj-tools-backoffice-platform-squad/gemini-0zVVzZUQ.md`
+- 🎙 **2026-02-25** · Estruturação & Reestruturação[Escopo/Arquitetura] → `_raw/reunioes/2026-02-25_estruturacao-reestruturacao-escopo-arquitetura/gemini-w8tuzNAE.md`
+- — **2026-02-26** · Arquitetura: Steering Committee → `_raw/reunioes/2026-02-26_arquitetura-steering-committee/gemini-T6_WAUw0.md`
+- 🎙 **2026-02-26** · Comitê FinOps - Sync → `_raw/reunioes/2026-02-26_comite-finops-sync/gemini-BuEW-IwY.md`
+- — **2026-02-26** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-02-26_daily-cj-tools-backoffice-platform-squad/gemini-NwPRma4U.md`
+- 🎙 **2026-02-27** · Alinhamento Core Components l Novo Auto Equity → `_raw/reunioes/2026-02-27_alinhamento-core-components-l-novo-auto-equity/gemini-DMRVF4ig.md`
+- — **2026-02-27** · Daily CJ Tools - Backoffice Platform Squad → `_raw/reunioes/2026-02-27_daily-cj-tools-backoffice-platform-squad/gemini-2J9O0ukc.md`
+- — **2026-02-27** · Sync Eng BUs → `_raw/reunioes/2026-02-27_sync-eng-bus/gemini-Kh46SZYU.md`
+- 🎙 **2026-02-27** · [User Account] Daily → `_raw/reunioes/2026-02-27_user-account-daily/gemini-q3xjUX1U.md`
+
+## 2026-01
+
+- — **2026-01-05** · Kick-off - Cartão de Crédito → `_raw/reunioes/2026-01-05_kick-off-cartao-de-credito/gemini-0pEW3wPU.md`
+- 🎙 **2026-01-07** · CJ Tools → `_raw/reunioes/2026-01-07_cj-tools/gemini-DXhrPDRU.md`
+- — **2026-01-08** · Arquitetura: Steering Committee → `_raw/reunioes/2026-01-08_arquitetura-steering-committee/gemini-7t8ObBcw.md`
+- 🎙 **2026-01-12** · Aurelio / Eduardo → `_raw/reunioes/2026-01-12_aurelio-eduardo/gemini-gu2hnBm8.md`
+- 🎙 **2026-01-12** · Auto & Creditcard → `_raw/reunioes/2026-01-12_auto-creditcard/gemini-zWXfByrY.md`
+- 🎙 **2026-01-12** · Ownership do Workflow de Reestruturações → `_raw/reunioes/2026-01-12_ownership-do-workflow-de-reestruturacoes/gemini-R8A4KBVM.md`
+- 🎙 **2026-01-14** · Creditcard | Políticas em Auto Equity → `_raw/reunioes/2026-01-14_creditcard-politicas-em-auto-equity/gemini-ZULpI7gI.md`
+- 🎙 **2026-01-14** · [Parte 2] Ownership do Workflow de Reestruturações → `_raw/reunioes/2026-01-14_parte-2-ownership-do-workflow-de-reestruturacoes/gemini-KqVEju7c.md`
+- — **2026-01-15** · Arquitetura: Steering Committee → `_raw/reunioes/2026-01-15_arquitetura-steering-committee/gemini-NVbZF81s.md`
+- 🎙 **2026-01-15** · Arquitetura: Steering Committee → `_raw/reunioes/2026-01-15_arquitetura-steering-committee/gemini-6vd_IwhU.md`
+- 🎙 **2026-01-15** · Comitê FinOps - Sync → `_raw/reunioes/2026-01-15_comite-finops-sync/gemini-Xq4hRxj4.md`
+- 🎙 **2026-01-15** · Migração MDOs/Apps Portal - Aulão do Aurélio → `_raw/reunioes/2026-01-15_migracao-mdos-apps-portal-aulao-do-aurelio/gemini--H8gaAew.md`
+- 🎙 **2026-01-16** · Creditcard | BSP → `_raw/reunioes/2026-01-16_creditcard-bsp/gemini-YozHcTXY.md`
+- 🎙 **2026-01-20** · Arquitetura Creditas - Orquestração → `_raw/reunioes/2026-01-20_arquitetura-creditas-orquestracao/gemini-KF5geSNM.md`
+- — **2026-01-20** · Aurelio / Eduardo → `_raw/reunioes/2026-01-20_aurelio-eduardo/gemini-qOObAn3g.md`
+- — **2026-01-21** · Aurelio / Eduardo → `_raw/reunioes/2026-01-21_aurelio-eduardo/gemini-lvWcqg-4.md`
+- — **2026-01-22** · Arquitetura: Steering Committee → `_raw/reunioes/2026-01-22_arquitetura-steering-committee/gemini-XQ9_6YGE.md`
+- 🎙 **2026-01-22** · Nova Esteira Auto Equity → `_raw/reunioes/2026-01-22_nova-esteira-auto-equity/gemini-go5YuKEw.md`
+- 🎙 **2026-01-23** · Sync Eng BUs → `_raw/reunioes/2026-01-23_sync-eng-bus/gemini-MIGN3ObE.md`
+- — **2026-01-26** · Solução mobile cartão de crédito → `_raw/reunioes/2026-01-26_solucao-mobile-cartao-de-credito/gemini-3GCq2OdM.md`
+- — **2026-01-27** · Aurelio / Eduardo → `_raw/reunioes/2026-01-27_aurelio-eduardo/gemini-ImZxx1EQ.md`
+- — **2026-01-29** · Comitê FinOps - Sync → `_raw/reunioes/2026-01-29_comite-finops-sync/gemini-vdLbOtag.md`
+
+## 2025-12
+
+- 🎙 **2025-12-01** · Cartão de Crédito → `_raw/reunioes/2025-12-01_cartao-de-credito/gemini-ECMxtpdE.md`
+- 🎙 **2025-12-05** · Sync Eng BUs → `_raw/reunioes/2025-12-05_sync-eng-bus/gemini-DB9Udk_E.md`
+- 🎙 **2025-12-08** · Contexto segregação de acesso Portal de Operações → `_raw/reunioes/2025-12-08_contexto-segregacao-de-acesso-portal-de-operacoes/gemini-FDir0NUk.md`
+- 🎙 **2025-12-08** · [Weekly] - User Account tática → `_raw/reunioes/2025-12-08_weekly-user-account-tatica/gemini-jHXoex00.md`
+- 🎙 **2025-12-09** · Auditoria - Histórico de Alteração BACKOFFICE → `_raw/reunioes/2025-12-09_auditoria-historico-de-alteracao-backoffice/gemini-p_RsKbQ4.md`
+- — **2025-12-09** · Aurelio / Eduardo → `_raw/reunioes/2025-12-09_aurelio-eduardo/gemini-DjFQq_d8.md`
+- 🎙 **2025-12-10** · CJ Tools → `_raw/reunioes/2025-12-10_cj-tools/gemini-cMyL3Wbk.md`
+- — **2025-12-11** · Arquitetura: Steering Committee → `_raw/reunioes/2025-12-11_arquitetura-steering-committee/gemini-iXCLqwhQ.md`
+- 🎙 **2025-12-15** · [Weekly] - User Account tática → `_raw/reunioes/2025-12-15_weekly-user-account-tatica/gemini-XMImI87o.md`
+- 🎙 **2025-12-16** · Processo de cancelamento de conta → `_raw/reunioes/2025-12-16_processo-de-cancelamento-de-conta/gemini-0W2pfFPg.md`
+- — **2025-12-18** · Arquitetura: Steering Committee → `_raw/reunioes/2025-12-18_arquitetura-steering-committee/gemini-LzNs5DQY.md`
+- — **2025-12-18** · Comitê FinOps - Kick Off → `_raw/reunioes/2025-12-18_comite-finops-kick-off/gemini-bZs6q70c.md`
+- 🎙 **2025-12-19** · Portfólio 2026 - Round 2 → `_raw/reunioes/2025-12-19_portfolio-2026-round-2/gemini-MffrbHuI.md`
+- 🎙 **2025-12-22** · [Weekly] - User Account tática → `_raw/reunioes/2025-12-22_weekly-user-account-tatica/gemini-sgjV2zr4.md`
+- 🎙 **2025-12-29** · [Weekly] - User Account tática → `_raw/reunioes/2025-12-29_weekly-user-account-tatica/gemini-EgQWnbMI.md`
+
+## 2025-11
+
+- 🎙 **2025-11-03** · [Weekly] - User Account tática → `_raw/reunioes/2025-11-03_weekly-user-account-tatica/gemini-ljROlPV4.md`
+- — **2025-11-04** · 2025-11-04 Troca de contexto: Tickets Cards, Desembolso, Baixa → `_raw/reunioes/2025-11-04_2025-11-04-troca-de-contexto-tickets-cards-desembolso-baixa/gemini-08hJCodU.md`
+- 🎙 **2025-11-04** · Aurelio / Eduardo → `_raw/reunioes/2025-11-04_aurelio-eduardo/gemini-kglKal_s.md`
+- 🎙 **2025-11-04** · Migração Core → `_raw/reunioes/2025-11-04_migracao-core/gemini-kCKkfGgQ.md`
+- 🎙 **2025-11-04** · Roadmap Core Migration → `_raw/reunioes/2025-11-04_roadmap-core-migration/gemini-6LZhm4n8.md`
+- 🎙 **2025-11-04** · Tiger Team: Pivoting → `_raw/reunioes/2025-11-04_tiger-team-pivoting/gemini-E4BKUASg.md`
+- 🎙 **2025-11-05** · CJ Tools → `_raw/reunioes/2025-11-05_cj-tools/gemini--gaQLcyY.md`
+- 🎙 **2025-11-05** · Construção de produtos de dados a partir de dados das plataformas (Loan Application, Person...) → `_raw/reunioes/2025-11-05_construcao-de-produtos-de-dados-a-partir-de-dados-das-plataf/gemini-AqGOkwyk.md`
+- 🎙 **2025-11-05** · Construção de produtos de dados a partir de dados das plataformas (Loan Application, Person...) → `_raw/reunioes/2025-11-05_construcao-de-produtos-de-dados-a-partir-de-dados-das-plataf/gemini-8g4t3fOo.md`
+- 🎙 **2025-11-05** · Formalização Auto → `_raw/reunioes/2025-11-05_formalizacao-auto/gemini-_EGm2_gc.md`
+- 🎙 **2025-11-06** · Retorno apontamento de auditoria - MDO partners / AF → `_raw/reunioes/2025-11-06_retorno-apontamento-de-auditoria-mdo-partners-af/gemini-4pCsBMdw.md`
+- 🎙 **2025-11-10** · Novo AutoEquity → `_raw/reunioes/2025-11-10_novo-autoequity/gemini-m6G_fqK0.md`
+- 🎙 **2025-11-10** · [Weekly] - User Account tática → `_raw/reunioes/2025-11-10_weekly-user-account-tatica/gemini-l3c062aY.md`
+- 🎙 **2025-11-11** · Aurelio / Eduardo → `_raw/reunioes/2025-11-11_aurelio-eduardo/gemini-kA4G24aY.md`
+- 🎙 **2025-11-12** · CJ Tools → `_raw/reunioes/2025-11-12_cj-tools/gemini-Q_cpVwEc.md`
+- 🎙 **2025-11-17** · [Weekly] - User Account tática → `_raw/reunioes/2025-11-17_weekly-user-account-tatica/gemini-6-1UQFtc.md`
+- 🎙 **2025-11-19** · CJ Tools → `_raw/reunioes/2025-11-19_cj-tools/gemini-k1RPT3b0.md`
+- — **2025-11-21** · [Daily] Core Migration → `_raw/reunioes/2025-11-21_daily-core-migration/gemini-7Wsoen8c.md`
+- 🎙 **2025-11-24** · CJ Tools - ProdTech → `_raw/reunioes/2025-11-24_cj-tools-prodtech/gemini-hsoCvhMk.md`
+- 🎙 **2025-11-24** · [Weekly] - User Account tática → `_raw/reunioes/2025-11-24_weekly-user-account-tatica/gemini-_u9j8HBg.md`
+- 🎙 **2025-11-25** · Aurelio / Eduardo → `_raw/reunioes/2025-11-25_aurelio-eduardo/gemini-I8SY-9ls.md`
+- 🎙 **2025-11-26** · CJ Tools → `_raw/reunioes/2025-11-26_cj-tools/gemini-lRVaYgIA.md`
+- 🎙 **2025-11-27** · Arquitetura: Steering Committee → `_raw/reunioes/2025-11-27_arquitetura-steering-committee/gemini-HhDxnwgs.md`
+- 🎙 **2025-11-27** · Correção de vulnerabilidades utilizando IA: Checkpoint e próximos passos → `_raw/reunioes/2025-11-27_correcao-de-vulnerabilidades-utilizando-ia-checkpoint-e-prox/gemini-eNxhOoJk.md`
+
+## 2025-10
+
+- 🎙 **2025-10-01** · Sobre Ferramenta de CRM para C2C (Autofin) → `_raw/reunioes/2025-10-01_sobre-ferramenta-de-crm-para-c2c-autofin/gemini-ah-tyOsY.md`
+- 🎙 **2025-10-06** · Auto Equity - Foundation, Backlog → `_raw/reunioes/2025-10-06_auto-equity-foundation-backlog/gemini-4tllKrP4.md`
+- 🎙 **2025-10-06** · Foundation Auto → `_raw/reunioes/2025-10-06_foundation-auto/gemini-1TAGD5eM.md`
+- 🎙 **2025-10-06** · Lado a lado - Tudo sobre Sales Force → `_raw/reunioes/2025-10-06_lado-a-lado-tudo-sobre-sales-force/gemini-3N1eb79Q.md`
+- 🎙 **2025-10-06** · [Weekly] - User Account tática → `_raw/reunioes/2025-10-06_weekly-user-account-tatica/gemini-hZg_rPP4.md`
+- 🎙 **2025-10-07** · Aurelio / Eduardo → `_raw/reunioes/2025-10-07_aurelio-eduardo/gemini-7NZdbbRk.md`
+- — **2025-10-07** · Processo de cancelamento de conta → `_raw/reunioes/2025-10-07_processo-de-cancelamento-de-conta/gemini-5ISNAE0I.md`
+- — **2025-10-07** · Serverless Function - Creditas → `_raw/reunioes/2025-10-07_serverless-function-creditas/gemini-pN42QwAk.md`
+- 🎙 **2025-10-08** · CJ Tools → `_raw/reunioes/2025-10-08_cj-tools/gemini-6ZyPhlKQ.md`
+- 🎙 **2025-10-08** · Plano Arquitetura Auto → `_raw/reunioes/2025-10-08_plano-arquitetura-auto/gemini-bpJdG83s.md`
+- — **2025-10-09** · 2025-10-09 Troca de contexto: Baixas - Notes by Gemini → `_raw/reunioes/2025-10-09_2025-10-09-troca-de-contexto-baixas-notes-by-gemini/gemini-TzvSt6l0.md`
+- 🎙 **2025-10-09** · Alinhamento Novo Backoffice AF → `_raw/reunioes/2025-10-09_alinhamento-novo-backoffice-af/gemini-MyAoh-AU.md`
+- — **2025-10-09** · [Refinamento] Auto Foundation | Core Migration → `_raw/reunioes/2025-10-09_refinamento-auto-foundation-core-migration/gemini-c8TYtKVM.md`
+- 🎙 **2025-10-13** · [Weekly] - User Account tática → `_raw/reunioes/2025-10-13_weekly-user-account-tatica/gemini-U6CI2nPM.md`
+- — **2025-10-14** · 2025-10-14 Troca de contexto: Baixas - Notes by Gemini → `_raw/reunioes/2025-10-14_2025-10-14-troca-de-contexto-baixas-notes-by-gemini/gemini-xutoNTuU.md`
+- 🎙 **2025-10-14** · Aurelio / Eduardo → `_raw/reunioes/2025-10-14_aurelio-eduardo/gemini-7wmnBnS8.md`
+- 🎙 **2025-10-14** · Papo Sales Force Auto Fin --> Ops → `_raw/reunioes/2025-10-14_papo-sales-force-auto-fin-ops/gemini-KCT7ycGc.md`
+- 🎙 **2025-10-15** · CJ Tools → `_raw/reunioes/2025-10-15_cj-tools/gemini-1aJwgITA.md`
+- 🎙 **2025-10-15** · Carterização AutoFin - Zoho CRM → `_raw/reunioes/2025-10-15_carterizacao-autofin-zoho-crm/gemini-IW3RGyX4.md`
+- 🎙 **2025-10-16** · Arquitetura: Steering Committee → `_raw/reunioes/2025-10-16_arquitetura-steering-committee/gemini-SyTBJQj8.md`
+- — **2025-10-16** · [Auto Foundation] Refining → `_raw/reunioes/2025-10-16_auto-foundation-refining/gemini-MAA8dzRs.md`
+- 🎙 **2025-10-17** · Sync Eng BUs → `_raw/reunioes/2025-10-17_sync-eng-bus/gemini-2hUfq9yE.md`
+- 🎙 **2025-10-20** · Carterização Autofin - Formalização → `_raw/reunioes/2025-10-20_carterizacao-autofin-formalizacao/gemini-76sQcxXE.md`
+- 🎙 **2025-10-20** · [Weekly] - User Account tática → `_raw/reunioes/2025-10-20_weekly-user-account-tatica/gemini-j4m1EV1o.md`
+- 🎙 **2025-10-21** · Aurelio / Eduardo → `_raw/reunioes/2025-10-21_aurelio-eduardo/gemini-frROg6Vo.md`
+- 🎙 **2025-10-21** · Processo de cancelamento de conta → `_raw/reunioes/2025-10-21_processo-de-cancelamento-de-conta/gemini-nH04bh_A.md`
+- — **2025-10-21** · [Daily] Core Migration → `_raw/reunioes/2025-10-21_daily-core-migration/gemini-w1DhKHho.md`
+- — **2025-10-23** · 2025-10-23 Troca de contexto: Fechamentos, conciliação, boletos e boletões → `_raw/reunioes/2025-10-23_2025-10-23-troca-de-contexto-fechamentos-conciliacao-boletos/gemini-NI3B3vq4.md`
+- 🎙 **2025-10-23** · Arquitetura: Steering Committee → `_raw/reunioes/2025-10-23_arquitetura-steering-committee/gemini-ZXzepYP0.md`
+- 🎙 **2025-10-24** · Sync Eng BUs → `_raw/reunioes/2025-10-24_sync-eng-bus/gemini-H2Qu43wk.md`
+- 🎙 **2025-10-27** · [Weekly] - User Account tática → `_raw/reunioes/2025-10-27_weekly-user-account-tatica/gemini-tpOGHy_s.md`
+- 🎙 **2025-10-29** · Eduardo / Aurelio → `_raw/reunioes/2025-10-29_eduardo-aurelio/gemini-CazuFCKY.md`
+- 🎙 **2025-10-29** · Modernização Auto - Dependências Dados e Analytics → `_raw/reunioes/2025-10-29_modernizacao-auto-dependencias-dados-e-analytics/gemini-MLgFGW7Q.md`
+- — **2025-10-30** · 2025-10-30 Troca de contexto: IRPF → `_raw/reunioes/2025-10-30_2025-10-30-troca-de-contexto-irpf/gemini-iqsy2jUY.md`
+- 🎙 **2025-10-30** · Call sobre campos de people <--> person → `_raw/reunioes/2025-10-30_call-sobre-campos-de-people-person/gemini-K0Gu8Ro0.md`
+- 🎙 **2025-10-31** · Dúvidas Portal de Operações [design e desenvolvimento] → `_raw/reunioes/2025-10-31_duvidas-portal-de-operacoes-design-e-desenvolvimento/gemini-vN6JVbxE.md`
+
+## 2025-09
+
+- — **2025-09-01** · CJ Tools - RoadMap (WIP) → `_raw/reunioes/2025-09-01_cj-tools-roadmap-wip/gemini-5CPdAbHA.md`
+- 🎙 **2025-09-01** · [Weekly] - User Account tática → `_raw/reunioes/2025-09-01_weekly-user-account-tatica/gemini-pveVr8gE.md`
+- 🎙 **2025-09-02** · High Level Architecture - 2nd session - watch video before session → `_raw/reunioes/2025-09-02_high-level-architecture-2nd-session-watch-video-before-sessi/gemini-InOJhZb4.md`
+- 🎙 **2025-09-03** · CJ  Tools - Sync → `_raw/reunioes/2025-09-03_cj-tools-sync/gemini-6_RhHdu0.md`
+- 🎙 **2025-09-04** · CJ Tools → `_raw/reunioes/2025-09-04_cj-tools/gemini-HcYCWo7c.md`
+- 🎙 **2025-09-08** · Aurelio / Eduardo → `_raw/reunioes/2025-09-08_aurelio-eduardo/gemini-b-SUz1hw.md`
+- 🎙 **2025-09-08** · [Weekly] - User Account tática → `_raw/reunioes/2025-09-08_weekly-user-account-tatica/gemini-zRzNvOlA.md`
+- 🎙 **2025-09-10** · CJ Tools → `_raw/reunioes/2025-09-10_cj-tools/gemini-Hl4YXesA.md`
+- 🎙 **2025-09-10** · Gestão de CodeOwners → `_raw/reunioes/2025-09-10_gestao-de-codeowners/gemini-Q4gMuXYc.md`
+- 🎙 **2025-09-12** · Sync Eng BUs → `_raw/reunioes/2025-09-12_sync-eng-bus/gemini-9sDPIY2E.md`
+- 🎙 **2025-09-15** · [Weekly] - User Account tática → `_raw/reunioes/2025-09-15_weekly-user-account-tatica/gemini-P3ytZHWQ.md`
+- 🎙 **2025-09-16** · Aurelio / Eduardo → `_raw/reunioes/2025-09-16_aurelio-eduardo/gemini-PtxFZAU0.md`
+- 🎙 **2025-09-22** · [Weekly] - User Account tática → `_raw/reunioes/2025-09-22_weekly-user-account-tatica/gemini-8El2cPmE.md`
+- — **2025-09-25** · Papo sobre Portal de Operações → `_raw/reunioes/2025-09-25_papo-sobre-portal-de-operacoes/gemini-tSLOEsEA.md`
+- 🎙 **2025-09-26** · Sync Eng BUs → `_raw/reunioes/2025-09-26_sync-eng-bus/gemini-5s0DtQjs.md`
+- 🎙 **2025-09-29** · [Weekly] - User Account tática → `_raw/reunioes/2025-09-29_weekly-user-account-tatica/gemini-QtWpx41c.md`
+- 🎙 **2025-09-30** · Planejamento Q4 → `_raw/reunioes/2025-09-30_planejamento-q4/gemini-nx9pAiNs.md`
+
+## 2025-08
+
+- 🎙 **2025-08-01** · Sync Eng BUs → `_raw/reunioes/2025-08-01_sync-eng-bus/gemini-3P7knC5A.md`
+- 🎙 **2025-08-04** · Touchpoint Cross - Migração Compulsória → `_raw/reunioes/2025-08-04_touchpoint-cross-migracao-compulsoria/gemini-_c2IeH0Q.md`
+- 🎙 **2025-08-04** · [Weekly] - User Account tática → `_raw/reunioes/2025-08-04_weekly-user-account-tatica/gemini-mpdvJwmQ.md`
+- 🎙 **2025-08-08** · Sync Eng BUs → `_raw/reunioes/2025-08-08_sync-eng-bus/gemini-M7Oixofo.md`
+- 🎙 **2025-08-08** · Touchpoint Cross - Migração Compulsória → `_raw/reunioes/2025-08-08_touchpoint-cross-migracao-compulsoria/gemini-qKJGLv3k.md`
+- 🎙 **2025-08-11** · [Weekly] - User Account tática → `_raw/reunioes/2025-08-11_weekly-user-account-tatica/gemini-RzuJwHME.md`
+- 🎙 **2025-08-12** · North Star - User Account → `_raw/reunioes/2025-08-12_north-star-user-account/gemini-QeFyPLWU.md`
+- 🎙 **2025-08-15** · Sync Eng BUs → `_raw/reunioes/2025-08-15_sync-eng-bus/gemini-o7vY9p-s.md`
+- 🎙 **2025-08-18** · [Weekly] - User Account tática → `_raw/reunioes/2025-08-18_weekly-user-account-tatica/gemini-ns-8q8VM.md`
+- 🎙 **2025-08-19** · Touchpoint Cross - Migração Compulsória → `_raw/reunioes/2025-08-19_touchpoint-cross-migracao-compulsoria/gemini-2uSrZyc0.md`
+- 🎙 **2025-08-25** · [Weekly] - User Account tática → `_raw/reunioes/2025-08-25_weekly-user-account-tatica/gemini-QtvZw-ns.md`
+
+## 2025-07
+
+- 🎙 **2025-07-01** · Reestruturação / Continuação → `_raw/reunioes/2025-07-01_reestruturacao-continuacao/gemini-M0WMyogA.md`
+- 🎙 **2025-07-01** · [BiWeekly] Checkpoint liderança User Account → `_raw/reunioes/2025-07-01_biweekly-checkpoint-lideranca-user-account/gemini-mOjnKrNE.md`
+- — **2025-07-02** · Refinamento - User Account → `_raw/reunioes/2025-07-02_refinamento-user-account/gemini-6RhjGeT8.md`
+- 🎙 **2025-07-02** · User Account <> Collection → `_raw/reunioes/2025-07-02_user-account-collection/gemini-umJtDrt0.md`
+- — **2025-07-03** · Apresentação nova funcionalidade Jira (IA) - Time Engenharia → `_raw/reunioes/2025-07-03_apresentacao-nova-funcionalidade-jira-ia-time-engenharia/gemini-T4sK49jg.md`
+- 🎙 **2025-07-03** · Novo Backoffice AutoFin (Sinergia com Backoffice creditas) → `_raw/reunioes/2025-07-03_novo-backoffice-autofin-sinergia-com-backoffice-creditas/gemini-xi8ls3io.md`
+- 🎙 **2025-07-07** · [Weekly] - User Account tática → `_raw/reunioes/2025-07-07_weekly-user-account-tatica/gemini-Mvk5XN_0.md`
+- 🎙 **2025-07-10** · Meeting started → `_raw/reunioes/2025-07-10_meeting-started-2025-07-10-10-57-gmt-03-00-notes-by-gemini/gemini-l_o0yEAk.md`
+- 🎙 **2025-07-11** · Sync Eng BUs → `_raw/reunioes/2025-07-11_sync-eng-bus/gemini-cO4wH8Lc.md`
+- 🎙 **2025-07-14** · Aurelio / Eduardo → `_raw/reunioes/2025-07-14_aurelio-eduardo/gemini-gP8lotsc.md`
+- 🎙 **2025-07-14** · [Weekly] - User Account tática → `_raw/reunioes/2025-07-14_weekly-user-account-tatica/gemini-kgUmzHrw.md`
+- 🎙 **2025-07-15** · [BiWeekly] Checkpoint liderança User Account → `_raw/reunioes/2025-07-15_biweekly-checkpoint-lideranca-user-account/gemini-KPyPtrgs.md`
+- 🎙 **2025-07-17** · Renato / Aurelio → `_raw/reunioes/2025-07-17_renato-aurelio/gemini-dgDyR_Jc.md`
+- 🎙 **2025-07-18** · Reestruturações - Alinhamento ProdTech → `_raw/reunioes/2025-07-18_reestruturacoes-alinhamento-prodtech/gemini-dpfASgxE.md`
+- 🎙 **2025-07-18** · Sync Eng BUs → `_raw/reunioes/2025-07-18_sync-eng-bus/gemini-T4FPRE-g.md`
+- 🎙 **2025-07-21** · Discovery Cross Migração Compulsória de Contratos Consignado → `_raw/reunioes/2025-07-21_discovery-cross-migracao-compulsoria-de-contratos-consignado/gemini-IE7dtQdo.md`
+- 🎙 **2025-07-21** · Reestruturações - AS IS e revisão do TO BE → `_raw/reunioes/2025-07-21_reestruturacoes-as-is-e-revisao-do-to-be/gemini-3CCE1-wU.md`
+- 🎙 **2025-07-21** · [Weekly] - User Account tática → `_raw/reunioes/2025-07-21_weekly-user-account-tatica/gemini-aEUgqSnA.md`
+- 🎙 **2025-07-22** · Aurelio / Eduardo → `_raw/reunioes/2025-07-22_aurelio-eduardo/gemini-EjoLRX2I.md`
+- — **2025-07-22** · Overview Topup AE → `_raw/reunioes/2025-07-22_overview-topup-ae/gemini-24eLcCSA.md`
+- 🎙 **2025-07-22** · Parte 2 - Discovery Cross Migração Compulsória de Contratos Consignado → `_raw/reunioes/2025-07-22_parte-2-discovery-cross-migracao-compulsoria-de-contratos-co/gemini-ZVjAkZDE.md`
+- 🎙 **2025-07-22** · Reestruturações - Tech → `_raw/reunioes/2025-07-22_reestruturacoes-tech/gemini-VtfShEJg.md`
+- 🎙 **2025-07-23** · Parte 3 - Discovery Cross Migração Compulsória de Contratos Consignado → `_raw/reunioes/2025-07-23_parte-3-discovery-cross-migracao-compulsoria-de-contratos-co/gemini-6CybBTGI.md`
+- 🎙 **2025-07-23** · Reestruturações - Tech → `_raw/reunioes/2025-07-23_reestruturacoes-tech/gemini-nFyxOsvc.md`
+- 🎙 **2025-07-28** · [Weekly] - User Account tática → `_raw/reunioes/2025-07-28_weekly-user-account-tatica/gemini-q19Lklgg.md`
+- 🎙 **2025-07-29** · Aurelio / Eduardo → `_raw/reunioes/2025-07-29_aurelio-eduardo/gemini-muKYZftY.md`
+- — **2025-07-29** · Parte 4 - Discovery Cross Migração Compulsória de Contratos Consignado → `_raw/reunioes/2025-07-29_parte-4-discovery-cross-migracao-compulsoria-de-contratos-co/gemini-xws7ytPo.md`
+- 🎙 **2025-07-29** · [BiWeekly] Checkpoint liderança User Account → `_raw/reunioes/2025-07-29_biweekly-checkpoint-lideranca-user-account/gemini-BYM84YwY.md`
+
+## 2025-06
+
+- 🎙 **2025-06-03** · Papo sobre Kong Authz → `_raw/reunioes/2025-06-03_papo-sobre-kong-authz/gemini-cJlrgKl8.md`
+- 🎙 **2025-06-04** · Entrevista com Daniel Faria | Engineering VP → `_raw/reunioes/2025-06-04_entrevista-com-daniel-faria-engineering-vp/gemini-wCp-rFso.md`
+- 🎙 **2025-06-05** · Entrevista com Wander Cunha | Engineering VP → `_raw/reunioes/2025-06-05_entrevista-com-wander-cunha-engineering-vp/gemini-IEch-S54.md`
+- 🎙 **2025-06-06** · Entrevista com Sandra Lancellotti | Engineering VP → `_raw/reunioes/2025-06-06_entrevista-com-sandra-lancellotti-engineering-vp/gemini-dTcxo5J4.md`
+- 🎙 **2025-06-09** · Aurelio / Eduardo → `_raw/reunioes/2025-06-09_aurelio-eduardo/gemini-HHm0968A.md`
+- 🎙 **2025-06-09** · [Weekly] - User Account tática → `_raw/reunioes/2025-06-09_weekly-user-account-tatica/gemini-fF4sQ5Bw.md`
+- 🎙 **2025-06-10** · Alinhamento Semanal → `_raw/reunioes/2025-06-10_alinhamento-semanal/gemini-gC7ewA5U.md`
+- 🎙 **2025-06-12** · Alinhamento Semanal Tech → `_raw/reunioes/2025-06-12_alinhamento-semanal-tech/gemini--0Bao7iM.md`
+- 🎙 **2025-06-16** · Aurelio / Eduardo → `_raw/reunioes/2025-06-16_aurelio-eduardo/gemini-1n4x_dGQ.md`
+- 🎙 **2025-06-16** · [Weekly] - User Account tática → `_raw/reunioes/2025-06-16_weekly-user-account-tatica/gemini-n3Sf14ic.md`
+- 🎙 **2025-06-17** · Home (& Auto) Foundation → `_raw/reunioes/2025-06-17_home-auto-foundation/gemini--u1LtZ-c.md`
+- 🎙 **2025-06-18** · Decisioning - 2025 → `_raw/reunioes/2025-06-18_decisioning-2025/gemini-2CVlEUdc.md`
+- 🎙 **2025-06-18** · Decisioning - 2025 → `_raw/reunioes/2025-06-18_decisioning-2025/gemini-isICwjek.md`
+- 🎙 **2025-06-18** · Open Finance :: Data <> Fin Risk <> User Account → `_raw/reunioes/2025-06-18_open-finance-data-fin-risk-user-account/gemini-8b87eNS4.md`
+- 🎙 **2025-06-23** · Monográfico - User Account → `_raw/reunioes/2025-06-23_monografico-user-account/gemini-DxPPyalk.md`
+- 🎙 **2025-06-23** · [Weekly] - User Account tática → `_raw/reunioes/2025-06-23_weekly-user-account-tatica/gemini-bSqMa624.md`
+- 🎙 **2025-06-24** · Acquisition → `_raw/reunioes/2025-06-24_acquisition/gemini-sIXJApvQ.md`
+- 🎙 **2025-06-24** · Home Foundation → `_raw/reunioes/2025-06-24_home-foundation/gemini-8ZOS-0uk.md`
+- 🎙 **2025-06-24** · Kickoff :: User Account <> Collection → `_raw/reunioes/2025-06-24_kickoff-user-account-collection/gemini-E8VeFUpA.md`
+- 🎙 **2025-06-25** · Princípios de Engenharia e High-level Arquitetura - sala 32 → `_raw/reunioes/2025-06-25_principios-de-engenharia-e-high-level-arquitetura-sala-32/gemini-71_gqYOY.md`
+- — **2025-06-30** · Reestruturação / Solução Tecnica → `_raw/reunioes/2025-06-30_reestruturacao-solucao-tecnica/gemini-EX5umImk.md`
+- 🎙 **2025-06-30** · Reestruturação / Solução Tecnica → `_raw/reunioes/2025-06-30_reestruturacao-solucao-tecnica/gemini-5EKrdE24.md`
+- 🎙 **2025-06-30** · Reestruturação / Solução Técnica → `_raw/reunioes/2025-06-30_reestruturacao-solucao-tecnica/gemini-qq1QRA1Q.md`
+- 🎙 **2025-06-30** · [Weekly] - User Account tática → `_raw/reunioes/2025-06-30_weekly-user-account-tatica/gemini-7Xz_E1bk.md`
+
+## 2025-05
+
+- — **2025-05-02** · Sync Eng BUs → `_raw/reunioes/2025-05-02_sync-eng-bus/gemini-I_fZ9iek.md`
+- 🎙 **2025-05-12** · Aurelio / Eduardo → `_raw/reunioes/2025-05-12_aurelio-eduardo/gemini-cM_1_PkM.md`
+- 🎙 **2025-05-16** · Sync Eng BUs → `_raw/reunioes/2025-05-16_sync-eng-bus/gemini-f_3VDMP4.md`
+- 🎙 **2025-05-19** · Aurelio / Eduardo → `_raw/reunioes/2025-05-19_aurelio-eduardo/gemini-lbmPSgqI.md`
+- 🎙 **2025-05-20** · Alinhamento Semanal → `_raw/reunioes/2025-05-20_alinhamento-semanal/gemini-IvwkjbXQ.md`
+- — **2025-05-22** · Evolução modelo de gestão Prodtech → `_raw/reunioes/2025-05-22_evolucao-modelo-de-gestao-prodtech/gemini-601N2FPQ.md`
+- 🎙 **2025-05-23** · Sync Eng BUs → `_raw/reunioes/2025-05-23_sync-eng-bus/gemini-ViCXOgss.md`
+- 🎙 **2025-05-26** · Aurelio / Eduardo → `_raw/reunioes/2025-05-26_aurelio-eduardo/gemini-TzMEkthc.md`
+- 🎙 **2025-05-26** · Renegociações → `_raw/reunioes/2025-05-26_renegociacoes/gemini-RKomEhHk.md`
+- 🎙 **2025-05-27** · Alinhamento Semanal → `_raw/reunioes/2025-05-27_alinhamento-semanal/gemini-iX5K9Dwk.md`
+- 🎙 **2025-05-27** · Fornecedores de Segurança (App, Sec, Trust) → `_raw/reunioes/2025-05-27_fornecedores-de-seguranca-app-sec-trust/gemini-cDjsAokc.md`
+- 🎙 **2025-05-28** · Technology Leadership Sync → `_raw/reunioes/2025-05-28_technology-leadership-sync/gemini-FBemt3Ks.md`
+- 🎙 **2025-05-30** · Sync Eng BUs → `_raw/reunioes/2025-05-30_sync-eng-bus/gemini-8wnI7A0Q.md`
+
+## 2025-04
+
+- 🎙 **2025-04-08** · Minuto | Cartão de Crédito | Mitigação → `_raw/reunioes/2025-04-08_minuto-cartao-de-credito-mitigacao/gemini-Cr3_4z1k.md`
+- 🎙 **2025-04-16** · Aurelio / Eduardo → `_raw/reunioes/2025-04-16_aurelio-eduardo/gemini-LW26_9FY.md`
+
+## 2025-03
+
+- 🎙 **2025-03-20** · e-Consignado | Testes em produção → `_raw/reunioes/2025-03-20_e-consignado-testes-em-producao/gemini-5YMSHyyU.md`
+
+## 2025-02
+
+- — **2025-02-10** · Semanal - Originação Benefícios → `_raw/reunioes/2025-02-10_semanal-originacao-beneficios/gemini-0oXkTZM0.md`
+
+## 2024-12
+
+- — **2024-12-13** · [Reservado] Benefits Together 💚 → `_raw/reunioes/2024-12-13_reservado-benefits-together/gemini-NgpxES4o.md`
+
+## 2024-10
+
+- — **2024-10-14** · Semanal - Originação Benefícios → `_raw/reunioes/2024-10-14_semanal-originacao-beneficios/gemini-e_cF7wGs.md`

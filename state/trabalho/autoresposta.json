@@ -1,0 +1,7 @@
+{
+  "modo": "sombra",
+  "inicio_sombra": "2026-11-23",
+  "limite_dia": 15,
+  "limite_pessoa_dia": 3,
+  "max_chars": 600
+}

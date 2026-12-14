@@ -1,0 +1,347 @@
+{
+  "canais": {
+    "CHXCD3SKE": {
+      "nome": "home-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C02LQJZE8RL": {
+      "nome": "insurance-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C01MV6P2E5T": {
+      "nome": "acquisition-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C01KM3T4X9A": {
+      "nome": "fin_ops-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "CHZK095PX": {
+      "nome": "auto-equity-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "CP9PGBJ6N": {
+      "nome": "benefits-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C0CDGGTN0JF": {
+      "nome": "credit-card-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C09FY4LST38": {
+      "nome": "cjtools-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "CHG8U6T1R": {
+      "nome": "collections-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C04L97EK5DF": {
+      "nome": "autofin-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C07FJA3S1GE": {
+      "nome": "homefin-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C05ACA1KL94": {
+      "nome": "bsp-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C04AC5VTHPT": {
+      "nome": "financial-risk-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C0AJ9JH51T4": {
+      "nome": "core-components-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C017L9K9YAH": {
+      "nome": "mexico-auto-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C03ND2X02BD": {
+      "nome": "communication-channels-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C06NHQR9BJ4": {
+      "nome": "data-science-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C0A48T0ES90": {
+      "nome": "tech-cloud-finops-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C01B6AX50N7": {
+      "nome": "mobile-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C04H6LTUBQF": {
+      "nome": "corporate_infra_releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C0AK3TQ5L6N": {
+      "nome": "ktlo-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C049HJ8FZ32": {
+      "nome": "data-engineering-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C09ANHSJH5E": {
+      "nome": "user_account_releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C033F37PZSL": {
+      "nome": "mexico-finx-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C011BKKL8G7": {
+      "nome": "home-pre-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C05FK0QRY4D": {
+      "nome": "app-tribe-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C07NM3U5RLJ": {
+      "nome": "home-solutions-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "CJV4G0LFJ": {
+      "nome": "scd-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C018NJLDUGM": {
+      "nome": "store-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C0182P9PESV": {
+      "nome": "mexico-payroll-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C02KUREMH6V": {
+      "nome": "mexico-landing-pages-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C08A6UWB5PT": {
+      "nome": "marketing_releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C03EL05KPFF": {
+      "nome": "hackday-faster-and-cheaper-beta-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C019FBKDK39": {
+      "nome": "loja_home_releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C011BJ5J2DV": {
+      "nome": "real-estate-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C03EL3LNPB2": {
+      "nome": "releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C03549MFD4H": {
+      "nome": "b2b-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C01H4FWBD3J": {
+      "nome": "home-risk-pre-release",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": false,
+      "lido_em": "2026-12-11T19:54:30+00:00"
+    },
+    "C041MLYQQMV": {
+      "nome": "hackday-release-por-comentarios",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C010KHXSJA0": {
+      "nome": "pricing-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C0198DJKS7N": {
+      "nome": "unused-at-work-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C04NAAT74MN": {
+      "nome": "design-system-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C04F2E2STJ7": {
+      "nome": "mexico-credito-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C013F889HPS": {
+      "nome": "creditas-auto-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "CSKV7V6KZ": {
+      "nome": "funding_releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C02UKU2FDU4": {
+      "nome": "temp-b2b-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "CHT8Q813Q": {
+      "nome": "platform-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C01V46Y3RGE": {
+      "nome": "mexico-relex-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C017ULBLMKQ": {
+      "nome": "mexico-home-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C03JCH00P5E": {
+      "nome": "formz-tech-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C01FX980EUF": {
+      "nome": "payments-releases",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C02BU9UNS6L": {
+      "nome": "mobile-pre-release",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C041Z963MT7": {
+      "nome": "hackday-automatizar-release",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C02K04Q2GHH": {
+      "nome": "temp-release-app-mx",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C01FUDRRM09": {
+      "nome": "temp-release-creditcard-mobile",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "CJ0ENF09E": {
+      "nome": "autorrelease",
+      "desde": "2026-11-23T11:48:35+00:00",
+      "arquivado": true,
+      "lido_em": "2026-11-23T11:54:44+00:00"
+    },
+    "C030Z8JK1BM": {
+      "nome": "temp-bloqueio-releasegoogle",
+      "desde": "2026-12-07T19:53:59+00:00",
+      "arquivado": true,
+      "lido_em": "2026-12-07T19:54:49+00:00"
+    }
+  },
+  "atualizado_em": "2026-12-07T19:53:59+00:00"
+}
