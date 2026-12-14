@@ -1,0 +1,52 @@
+---
+title: <AF-SD> Planning
+date: 2026-12-04
+datetime_madrid: "2026-12-04 19:51"
+datetime_brt: "2026-12-04 15:51"
+source: gemini-meet-notes
+drive_id: 1Vgn0Iz72aDd0DOxoXW04Ypnq6gX2ypm1gV2jlYkPU3U
+drive_url: null
+owner: daniel.goncalves@creditas.com
+language: null
+guests: [Aleff Alves Porto, Aurelio Saraiva, Daniel Gonçalves, Manoel Jose De Freitas Neto, Mateus Teixeira Castro]
+absent: [Karoline Benatti]
+speakers: [Aleff Alves Porto]
+has_summary: true
+has_transcript: true
+transcript_words: 66
+transcript_duration: null
+raw: _raw/reunioes/2026-12-04_af-sd-planning/gemini-jlYkPU3U.md
+raw_id: reu-2026-12-04-af-sd-planning
+---
+
+# <AF-SD> Planning
+
+## Resumo
+
+O resumo desta reunião não foi gerado porque não havia conversas suficientes em um idioma aceito.
+
+Se ela foi transcrita, é possível revisar a transcrição vinculada na seção de registros da reunião deste documento.
+
+[Acesse a Central de Ajuda para ver informações de solução de problemas](https://support.google.com/meet?p=tnfm_troubleshooting)
+
+## Detalhes
+
+Os detalhes desta reunião não foram gerados.
+
+*Revise as anotações do Gemini para checar se estão corretas.* [*Confira dicas e saiba como o Gemini faz anotações*](https://support.google.com/meet/answer/14754931)
+
+*Como está a qualidade de* ***destas observações?*** [*Responda a uma breve pesquisa*](https://google.qualtrics.com/jfe/form/SV_5bXzKQfylMIhSXc?confid=MipVZwPw247sadpObkklDxIPOAIIigIgABgFCA&detailLevel=standard&hasImages=False&entryPoint=footerMain&isGoogler=False&lang=pt-BR) *para nos dar seu feedback, incluindo o quanto as observações foram úteis para o que você precisa.****
+***
+
+## Transcrição
+
+*
+
+ dez. 4, 2026
+
+## **\<AF-SD\> Planning - Transcrição**
+
+### **00:00:20**
+**Aleff Alves Porto:** Estranho aqui. Meu Deus do céu. demais deixando Угу. Ou eu vou ter uma cal agora, mas eu acho que não vai dar até mais 5 horas não. Acho, eu acho que eu consigo. Vergonha. Tô descendo com Osasco cabuloso agora e eu vou tentar resolver rapidão, mano.
+
+### **A transcrição foi encerrada após 00:03:34**
